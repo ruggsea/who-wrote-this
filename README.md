@@ -1,7 +1,7 @@
 # Who wrote this?
 
 A 90-minute guest lecture for *Generative AI and British Culture* (Master SE in Anglophone
-Cultures, ENM.03572UB, Institut für Anglistik, University of Graz). 42 slides, reveal.js, with
+Cultures, ENM.03572UB, Institut für Anglistik, University of Graz). 43 slides, reveal.js, with
 speaker notes on every content slide.
 
 **The argument:** every authenticity test ends up deciding which voices count as real, and that
@@ -26,7 +26,7 @@ The file cannot be opened from disk: the browser will not serve it from `file://
 | `SOURCES.md` | every number on every slide, its provenance, and the claims the lecture deliberately does not make |
 | `METHODS.md` | how the deck was made: house style, rubric, blind-review protocol, failure modes |
 | `deck-as-projected.md` | the slide text without notes, generated for the blind readers |
-| `out/who_wrote_this.pdf` | 42-page export |
+| `out/who_wrote_this.pdf` | 43-page export |
 | `qa/` | slide images at 100 dpi, for visual checks |
 | `export.js` | PDF export (puppeteer-core + Chrome) |
 | `audit.js`, `audit2.js` | layout checks: overflow, clipped text, escaping elements, uneven columns |
@@ -48,25 +48,25 @@ node export.js && pdftoppm -jpeg -r 100 out/who_wrote_this.pdf qa/s
 
 | | part | slides | minutes |
 |---|---|---|---|
-| 0 | Cold open: two passages, one vote | 2–4 | 7 |
+| 0 | Cold open: one passage, one vote | 2–4 | 7 |
 | I | The test is older than the machine (Ossian, Chatterton, Ireland; object vs pattern) | 5–7 | 7 |
 | II | A market that stopped noticing (Kindle, *Daggermouth*, readers, the AO3 tag) | 8–13 | 14 |
 | III | The scandal machine (the mechanism, six cases, Mertens, Falade, the canon of tells) | 14–19 | 18 |
-| IV | People are also making things (A Humument, Johnson, Vara, Marche, the survey, reading with it) | 20–25 | 10 |
-| V | How would you know (provenance, predictability, classifier, distribution; the threshold; the scale) | 26–36 | 20 |
-| VI | What the test does (consequences, the research agenda, three scenarios, close) | 37–41 | 14 |
+| IV | People are also making things (mediated authorship, A Humument, Johnson, Vara, Marche, the survey, reading with it) | 20–26 | 11 |
+| V | How would you know (provenance, predictability, classifier, distribution; the threshold; the scale) | 27–37 | 20 |
+| VI | What the test does (consequences, the research agenda, three scenarios, close) | 38–42 | 14 |
 
 Four moments where the room does something: the blind vote (slide 2), the editor's dilemma in
-pairs (slide 17), the threshold slider (slide 31), and the three authorship scenarios
-(slide 40).
+pairs (slide 18), the threshold slider (slide 32), and the three authorship scenarios
+(slide 41).
 
 ## Before teaching it
 
 1. Read `SOURCES.md`, especially the last section. Do not strengthen a claim under questioning.
 2. Slide 3 names a living author. Say the denial in the same breath as the score.
 3. The CBC prize body stands by its jury. Do not imply a finding of misconduct; there is none.
-4. Slide 31's percentages are drawn, not measured. If a student asks, say so before they do.
-5. Slide 39 is a research plan with no results. Say that plainly.
+4. Slide 32's percentages are drawn, not measured. If a student asks, say so before they do.
+5. Slide 40 is a research plan with no results. Say that plainly.
 
 ## Editing
 

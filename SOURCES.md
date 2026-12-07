@@ -160,3 +160,17 @@ Where a claim is contested, the slide says so; this file says why.
 - **The slider's numbers are not measurements.** The 2.0 % / 14.8 % pair is computed from two
   normal densities drawn on the slide to show the shape of a trade-off. The slide says so in its
   footer. Do not quote them as Pangram's operating point.
+
+## Part four, the authorship frame
+
+- **Barthes, "La mort de l'auteur", 1967** (English 1968); **Foucault, "Qu'est-ce qu'un auteur?",
+  1969** (English 1977). The slide uses Foucault's "author-function": the name classifies,
+  attributes and assigns liability. Both are named, neither is quoted.
+- **Pound and *The Waste Land*.** Pound's edits cut the manuscript by roughly half; Eliot's
+  dedication reads "il miglior fabbro", from Dante, *Purgatorio* 26. Collaboration with a named,
+  uncredited co-author is the ordinary case in literary history, which is the slide's argument.
+- **One 2026 study of reading with a model.** Beaufoy, Kjær et al., *Digital Scholarship in the
+  Humanities* 41(4), 2026; ninety novels set in Paris, 1838–1928. Named on the slide, cited here.
+- **The positive predictive value.** Not a source but a caveat the lecture owes its audience: a
+  false positive rate alone cannot say what share of flagged texts are innocent. That depends on
+  prevalence, and the slide now says so in its footer and its notes.

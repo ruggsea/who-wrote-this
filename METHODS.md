@@ -204,6 +204,17 @@ walk out. That is a real objection to the ending, and the deck answers it in the
 the slide. If it is raised in the room, the honest answer is the one in the notes: the proposal is
 a plan, not a result, and its whole point is that the output has to be contestable by a reader.
 
+**Added because of the fifth reader.** Gemini read the finished deck as a professor of English.
+Its verdict was 7/10, and its main finding was a hole in the middle of the argument: the deck
+attacks a Romantic idea of solitary authorship ("a book issues unmodified from one mind") without
+ever naming it, defending it or dating it. Every scandal in part three rests on that premise, and
+the Ezra Pound case on slide 41 arrives too late to be more than an ethical puzzle. Hence slide 21,
+on Foucault's author-function, ghostwriting, house styles and Pound's edit. The same read caught
+that the canon-of-tells slide was credited to Johnson's object test when it is Malone's pattern
+test, that "an old British genre" overstated two post-war avant-garde works, and that slide 25 was
+telling a literature department what its job was. All four are fixed. Its remaining objection, that
+the closing research agenda is a category error, is answered on the slide now, not only in the notes.
+
 **The one thing three of four readers said independently:** the burden-of-proof slide (15) and the
 "accusation costs a screenshot, a defence costs a career" line are the strongest material in the
 deck. If the talk has to be cut to thirty minutes, that is what survives.
