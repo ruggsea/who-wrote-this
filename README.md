@@ -25,8 +25,12 @@ The file cannot be opened from disk: the browser will not serve it from `file://
 | `index.html` | the deck. One hand-written `<section>` per slide, inline `<style>`, one slider script |
 | `SOURCES.md` | every number on every slide, its provenance, and the claims the lecture deliberately does not make |
 | `METHODS.md` | how the deck was made: house style, rubric, blind-review protocol, failure modes |
+| `IMAGES.md` | every image: what it is, who made it, the licence, where it is used, and how it was treated |
+| `assets/` | the plates and cutouts, all public domain or CC0, all recoloured to the deck ink |
+| `sourcing/` | find, download and treat the images; `provenance.json` is the machine record |
 | `deck-as-projected.md` | the slide text without notes, generated for the blind readers |
 | `out/who_wrote_this.pdf` | 43-page export |
+| `assets/` + `sourcing/` | images and the scripts that make them (see `IMAGES.md`) |
 | `qa/` | slide images at 100 dpi, for visual checks |
 | `export.js` | PDF export (puppeteer-core + Chrome) |
 | `audit.js`, `audit2.js` | layout checks: overflow, clipped text, escaping elements, uneven columns |
@@ -75,6 +79,14 @@ pairs (slide 18), the threshold slider (slide 32), and the three authorship scen
 - Numbers carry a source on the slide and the provenance in the note.
 - Palette in `:root`. Cards are 2px ink on paper; the coral is for the thing being argued.
 - After any edit: `node export.js`, then look at the changed pages in `qa/`, not at the markup.
+
+## Rebuilding an image
+
+```bash
+python3 sourcing/download.py     # re-fetch the originals (cached in sourcing/orig/)
+python3 sourcing/make_assets.py  # plates, cutouts, contact sheet
+node export.js                   # then look at the pages, not the markup
+```
 
 ## Known open items
 

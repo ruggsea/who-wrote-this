@@ -5,7 +5,8 @@ this?”
 AI in literary culture, and the authenticity tests we invented to answer the question.
 Ruggero Marino Lazzaroni · IDea_Lab, University of Graz
 Generative AI and British Culture · MA Anglophone Cultures · Winter 2026/27
-?
+Anonymous sitter, cut from paper, 18th century.
+The name on the frame is all we kept.
 
 ===== SLIDE 2 =====
 02 The test
@@ -53,6 +54,7 @@ Part one
 I
 The test is older
 than the machine.
+Henry Wallis, The Death of Chatterton , 1856. He was seventeen, and the poems were not medieval.
 
 ===== SLIDE 6 =====
 06 Britain, 1760–1796
@@ -66,7 +68,7 @@ Rowley
 1769–70
 Chatterton invents a
 15th-century monk
-killed by the test at 17
+dead at 17, the poems rejected
 Vortigern
 1796
 Ireland forges a
@@ -78,14 +80,12 @@ The canon was being assembled at the same time as the fakes. 6
 ===== SLIDE 7 =====
 07 The two proofs
 Johnson asked for the object. Malone asked for the pattern.
-Proof by object
+Proof by object · Johnson, 1773
 “Show me the manuscript.”
 The draft, the file, the watermark, the metadata. Presence settles it. Absence settles nothing: drafts get thrown away, and a writer in a chat window has no object at all.
-Johnson · 1773
-Proof by pattern
+Proof by pattern · Malone, 1796
 “Show me the anachronism.”
 Spelling, idiom, dates, things that did not exist yet. It travels without the object, and anyone who reads the pages can argue with it.
-Malone · 1796
 Every detector in this lecture is one of these two, wearing new clothes.
 Keep this fork in mind: it returns in part four. 7
 
@@ -119,6 +119,7 @@ of the Kindle genre catalogue is more than a quarter AI-written.
 of sales. Machine text is not a fringe: people buy it.
 10 %
 of genre bestsellers. The top is not immune either.
+The type case, Encyclopédie , 1762.
 14,419 self-published genre ebooks, 2023–2026, full-text detection. Chakrabarty et al., arXiv 2607.20349. 10
 
 ===== SLIDE 11 =====
@@ -239,6 +240,7 @@ Who writes like this
 Model prose. Also sermon rhetoric, Yorùbá oratory, Victorian essayists, and student creative writing.
 Which is why the test is political
 Each feature is a regional, classed or historical register, so the error lands unevenly, and it lands hardest on writers furthest from the middle.
+Physiognomy: character read off an outline.
 This is the pattern test, not the manuscript test. Malone could show his working; the detector cannot. 19
 
 ===== SLIDE 20 =====
@@ -340,6 +342,7 @@ Part five
 V
 How would
 you know?
+Hooke's Micrographia , 1665. A new instrument, promising to show you what the eye cannot.
 
 ===== SLIDE 28 =====
 28 The options
@@ -455,6 +458,7 @@ Elias, keeper
 51.2 %
 20,000 stories from four models, five prompts. The words: Elias, Mara, Elara, lighthouse, keeper, clockmaker, librarian, and three more.
 Almost nobody in published literature writes them. They are rare in pretraining data. They are common in preference data : the small set of comparisons that human raters used to tune the models.
+Bell Rock, after Turner. The story the models keep telling.
 Hamilton & Mimno, EMNLP 2026. Counts, not impressions: 20,000 stories, four models. 34
 
 ===== SLIDE 35 =====

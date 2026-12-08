@@ -2,3 +2,5 @@ node_modules
 qa/
 out/
 .DS_Store
+sourcing/orig/
+sourcing/_*.png

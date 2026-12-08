@@ -1,0 +1,80 @@
+{
+  "silhouette": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/6e/Silhouetportret_van_A._Voorduin%2C_RP-P-1907-2657.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "w": 3294,
+    "h": 5052,
+    "licence": "CC0",
+    "artist": "Rijksmuseum",
+    "page": "https://commons.wikimedia.org/wiki/File:Silhouetportret_van_A._Voorduin,_RP-P-1907-2657.jpg",
+    "title": "Silhouetportret van A. Voorduin, RP-P-1907-2657.jpg",
+    "file": "silhouette.jpg"
+  },
+  "johnson": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/20/Samuel_Johnson_by_Joshua_Reynolds.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "w": 1252,
+    "h": 1536,
+    "licence": "Public domain",
+    "artist": "<bdi><a href=\"https://en.wikipedia.org/wiki/en:Joshua_Reynolds\" class=\"extiw\" title=\"w:en:Joshua Reynolds\"><span title=\"English painter (1723–1792)\">Joshua Reynolds</span></a></bdi>",
+    "page": "https://commons.wikimedia.org/wiki/File:Samuel_Johnson_by_Joshua_Reynolds.jpg",
+    "title": "Samuel Johnson by Joshua Reynolds.jpg",
+    "file": "johnson.jpg"
+  },
+  "malone": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/3c/Portrait_of_Edmond_Malone.webp?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "w": 1314,
+    "h": 1600,
+    "licence": "Public domain",
+    "artist": "Joshua Reynolds",
+    "page": "https://commons.wikimedia.org/wiki/File:Portrait_of_Edmond_Malone.webp",
+    "title": "Portrait of Edmond Malone.webp",
+    "file": "malone.jpg"
+  },
+  "imprimerie": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/86/Planche_de_l%E2%80%99Encyclop%C3%A9die_de_Diderot_et_d%E2%80%99Alembert._Pl._1._Imprimerie_en_Lettres%2C_L%E2%80%99Op%C3%A9ration_de_la_casse%2C_G.33153.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "w": 3189,
+    "h": 4961,
+    "licence": "CC0",
+    "artist": "Goussier, dessinateur",
+    "page": "https://commons.wikimedia.org/wiki/File:Planche_de_l%E2%80%99Encyclop%C3%A9die_de_Diderot_et_d%E2%80%99Alembert._Pl._1._Imprimerie_en_Lettres,_L%E2%80%99Op%C3%A9ration_de_la_casse,_G.33153.jpg",
+    "title": "Planche de l’Encyclopédie de Diderot et d’Alembert. Pl. 1. Imprimerie en Lettres, L’Opération de la casse, G.33153.jpg",
+    "file": "imprimerie.jpg"
+  },
+  "micrographia": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/76/Micrographia_Schem_6.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "w": 2846,
+    "h": 4424,
+    "licence": "Public domain",
+    "artist": "Robert Hooke",
+    "page": "https://commons.wikimedia.org/wiki/File:Micrographia_Schem_6.png",
+    "title": "Micrographia Schem 6.png",
+    "file": "micrographia.jpg"
+  },
+  "chatterton": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d0/Henry_Wallis_-_Chatterton_-_Google_Art_Project.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "w": 2256,
+    "h": 1506,
+    "licence": "Public domain",
+    "artist": "<bdi><a href=\"https://en.wikipedia.org/wiki/en:Henry_Wallis\" class=\"extiw\" title=\"w:en:Henry Wallis\"><span title=\"English Pre-Raphaelite painter, writer and collector (1830–1916)\">Henry Wallis</span></a></bdi>",
+    "page": "https://commons.wikimedia.org/wiki/File:Henry_Wallis_-_Chatterton_-_Google_Art_Project.jpg",
+    "title": "Henry Wallis - Chatterton - Google Art Project.jpg",
+    "file": "chatterton.jpg"
+  },
+  "lighthouse": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/07/Bell_Rock_light_house_during_a_storm_from_the_North_East_-_drawn_by_J.M._W._Turner%2C_R.A.%3B_engraved_by_J._Horsburgh._LCCN2005688383.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "w": 3858,
+    "h": 3053,
+    "licence": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Bell_Rock_light_house_during_a_storm_from_the_North_East_-_drawn_by_J.M._W._Turner,_R.A.;_engraved_by_J._Horsburgh._LCCN2005688383.jpg",
+    "title": "Bell Rock light house during a storm from the North East - drawn by J.M. W. Turner, R.A.; engraved by J. Horsburgh. LCCN2005688383.jpg",
+    "file": "lighthouse.jpg"
+  },
+  "macpherson": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/bf/James_Macpherson_by_George_Romney.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "w": 2400,
+    "h": 2926,
+    "licence": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:James_Macpherson_by_George_Romney.jpg",
+    "title": "James Macpherson by George Romney.jpg",
+    "file": "macpherson.jpg"
+  }
+}

@@ -55,8 +55,11 @@ svg .coral{fill:var(--coral)}
 svg .cyan{fill:var(--cyan)}
 
 /* divider */
-.divider .wrap{align-items:flex-start;justify-content:center;padding:86px 96px}
-.divider .num{font:500 190px/0.8 var(--display);color:var(--coral);opacity:.9;letter-spacing:-.06em}
+.divider .wrap{align-items:flex-start;justify-content:center;padding:86px 96px;z-index:2}
+.bleed{position:absolute;inset:0;z-index:0;overflow:hidden}
+.bleed img{width:100%;height:100%;object-fit:cover;object-position:center 32%;opacity:.52;filter:contrast(1.12) brightness(1.05)}
+.bleed:after{content:'';position:absolute;inset:0;background:linear-gradient(90deg,rgba(23,48,51,.93) 0%,rgba(23,48,51,.68) 44%,rgba(23,48,51,.28) 100%)}
+.divider .num{font:400 italic 200px/0.82 var(--serif);color:var(--coral);opacity:.92}
 .divider h2{font-size:58px;margin-top:26px;max-width:1050px}
 .divider .kicker{margin-bottom:6px}
 
@@ -134,6 +137,14 @@ ol.steps li.hot{border-color:var(--coral)}
 .spine:nth-child(4n){background:#3C5E60}
 .spine.hot{background:var(--coral)}
 
+.exhibit{position:relative}
+.exhibit img{display:block;width:100%;height:auto;filter:drop-shadow(10px 12px 0 rgba(23,48,51,.13))}
+.exhibit .cap{font:14px var(--mono);color:var(--muted);margin-top:12px;line-height:1.35}
+.sticker{position:absolute;right:72px;bottom:150px;width:146px;filter:drop-shadow(6px 7px 0 rgba(23,48,51,.14))}
+.cameo{display:flex;align-items:center;gap:16px;margin-bottom:6px}
+.cameo img{width:106px;height:auto;flex:none}
+.cameo .label{margin:0}
+
 .note-big{font:400 26px/1.35 var(--serif);font-style:italic;color:var(--ink)}
 .src{font:15px var(--mono);color:#5E6B69}
 </style>
@@ -142,7 +153,7 @@ ol.steps li.hot{border-color:var(--coral)}
 <div class="reveal"><div class="slides">
 
 <!-- 01 · Title -->
-<section class="on-dark">
+<section class="on-dark title">
   <div class="wrap">
     <div>
       <div class="kicker" style="color:var(--cyan)">Guest lecture</div>
@@ -150,20 +161,9 @@ ol.steps li.hot{border-color:var(--coral)}
       <div class="tagline">AI in literary culture, and the authenticity tests we invented to answer the question.</div>
       <div class="tiny" style="margin-top:34px;font-size:16px">Ruggero Marino Lazzaroni · IDea_Lab, University of Graz<br>Generative AI and British Culture · MA Anglophone Cultures · Winter 2026/27</div>
     </div>
-    <div style="display:flex;flex-direction:column;justify-content:center;gap:18px">
-      <svg viewBox="0 0 420 420" style="width:100%;max-height:450px">
-        <!-- a page, a magnifier, a hand: drawn, not photographed -->
-        <rect x="58" y="40" width="250" height="330" fill="#1F3D40" stroke="#67C6C8" stroke-width="2"/>
-        <g stroke="#3C5E60" stroke-width="7">
-          <line x1="86" y1="86" x2="280" y2="86"/><line x1="86" y1="112" x2="280" y2="112"/>
-          <line x1="86" y1="138" x2="248" y2="138"/><line x1="86" y1="186" x2="280" y2="186"/>
-          <line x1="86" y1="212" x2="262" y2="212"/><line x1="86" y1="238" x2="280" y2="238"/>
-          <line x1="86" y1="264" x2="210" y2="264"/><line x1="86" y1="310" x2="280" y2="310"/>
-        </g>
-        <circle cx="300" cy="268" r="66" fill="none" stroke="#E45F4D" stroke-width="8"/>
-        <line x1="348" y1="316" x2="392" y2="362" stroke="#E45F4D" stroke-width="14" stroke-linecap="round"/>
-        <text x="300" y="286" text-anchor="middle" font-size="54" font-weight="600" style="fill:#E45F4D">?</text>
-      </svg>
+    <div class="exhibit" style="display:flex;flex-direction:column;justify-content:center;align-items:center">
+      <img src="assets/silhouette-inverse.png" alt="Eighteenth-century cut-paper silhouette of an anonymous sitter, in an oval frame with a label" style="width:78%;max-height:600px;object-fit:contain;filter:drop-shadow(12px 14px 0 rgba(0,0,0,.22))">
+      <p class="cap" style="color:#8FA6A2;text-align:center;margin-top:14px">Anonymous sitter, cut from paper, 18th century.<br>The name on the frame is all we kept.</p>
     </div>
   </div>
   <aside class="notes">
@@ -273,10 +273,12 @@ ol.steps li.hot{border-color:var(--coral)}
 
 <!-- 05 · Divider I -->
 <section class="on-dark divider">
+  <div class="bleed"><img src="assets/chatterton.jpg" alt="Henry Wallis, The Death of Chatterton, 1856"></div>
   <div class="wrap">
     <div class="kicker" style="color:var(--cyan)">Part one</div>
     <div class="num">I</div>
     <h2>The test is older<br>than the machine.</h2>
+    <p class="cap" style="color:#9FB3AF;margin-top:26px;max-width:520px;font:15px var(--mono);line-height:1.4">Henry Wallis, <i>The Death of Chatterton</i>, 1856. He was seventeen, and the poems were not medieval.</p>
   </div>
   <aside class="notes">
     <p>Seven minutes. The point of this section is that the question "is this text really by whom it claims?" is a founding problem of English literary culture, and that the method of answering it has been contested since the beginning.</p>
@@ -305,7 +307,7 @@ ol.steps li.hot{border-color:var(--coral)}
           <text x="720" y="176" text-anchor="middle" class="mono muted" font-size="16">1769–70</text>
           <text x="720" y="285" text-anchor="middle" font-size="17">Chatterton invents a</text>
           <text x="720" y="308" text-anchor="middle" font-size="17">15th-century monk</text>
-          <text x="720" y="345" text-anchor="middle" class="mono" font-size="16" style="fill:#5E6B69">killed by the test at 17</text>
+          <text x="720" y="345" text-anchor="middle" class="mono" font-size="16" style="fill:#5E6B69">dead at 17, the poems rejected</text>
         </g>
         <g>
           <circle cx="1220" cy="240" r="11" fill="#E45F4D"/>
@@ -336,17 +338,15 @@ ol.steps li.hot{border-color:var(--coral)}
     <div class="stage" style="flex-direction:column;gap:30px">
       <div class="two tight">
         <div class="card" style="border-width:3px">
-          <div class="label">Proof by object</div>
+          <div class="cameo"><img src="assets/johnson.png" alt="Samuel Johnson, after Joshua Reynolds"><div class="label">Proof by object · Johnson, 1773</div></div>
           <h3>“Show me the manuscript.”</h3>
           <p style="margin-top:12px">The draft, the file, the watermark, the metadata. Presence settles it. Absence settles nothing: drafts get thrown away, and a writer in a chat window has no object at all.</p>
-          <p class="mono" style="margin-top:16px;color:#5E6B69;font-size:15px">Johnson · 1773</p>
-        </div>
+                  </div>
         <div class="card" style="border-width:3px">
-          <div class="label">Proof by pattern</div>
+          <div class="cameo"><img src="assets/malone.png" alt="Edmond Malone, after Sir Joshua Reynolds"><div class="label">Proof by pattern · Malone, 1796</div></div>
           <h3>“Show me the anachronism.”</h3>
           <p style="margin-top:12px">Spelling, idiom, dates, things that did not exist yet. It travels without the object, and anyone who reads the pages can argue with it.</p>
-          <p class="mono" style="margin-top:16px;color:#5E6B69;font-size:15px">Malone · 1796</p>
-        </div>
+                  </div>
       </div>
       <p class="note-big" style="text-align:center;font-size:28px">Every detector in this lecture is one of these two, wearing new clothes.</p>
     </div>
@@ -405,15 +405,23 @@ ol.steps li.hot{border-color:var(--coral)}
   <div class="wrap">
     <div class="topline"><span class="idx">10</span><span class="kicker">The flood</span></div>
     <h2>The market added books twice as fast as it added money.</h2>
-    <div class="stage" style="flex-direction:column;gap:34px">
-      <div class="bars" style="max-width:1180px">
-        <div class="bar"><div class="lab">books with sales,<br>quarterly</div><div class="track"><div class="fill" style="width:100%"></div></div><div class="val">×19.2</div></div>
-        <div class="bar"><div class="lab">revenue,<br>quarterly</div><div class="track"><div class="fill" style="width:46.4%;background:var(--teal)"></div></div><div class="val">×8.9</div></div>
-      </div>
-      <div class="stats" style="max-width:1180px">
-        <div class="stat coral"><div class="n">20<small>%</small></div><div class="t">of the Kindle genre catalogue is more than a quarter AI-written.</div></div>
-        <div class="stat"><div class="n">12<small>%</small></div><div class="t">of sales. Machine text is not a fringe: people buy it.</div></div>
-        <div class="stat"><div class="n">10<small>%</small></div><div class="t">of genre bestsellers. The top is not immune either.</div></div>
+    <div class="stage">
+      <div class="two" style="grid-template-columns:1.35fr .65fr;align-items:center;gap:56px">
+        <div style="display:flex;flex-direction:column;gap:34px">
+          <div class="bars">
+            <div class="bar" style="grid-template-columns:150px 1fr 90px"><div class="lab">books with sales,<br>quarterly</div><div class="track"><div class="fill" style="width:100%"></div></div><div class="val">×19.2</div></div>
+            <div class="bar" style="grid-template-columns:150px 1fr 90px"><div class="lab">revenue,<br>quarterly</div><div class="track"><div class="fill" style="width:46.4%;background:var(--teal)"></div></div><div class="val">×8.9</div></div>
+          </div>
+          <div class="stats">
+            <div class="stat coral"><div class="n">20<small>%</small></div><div class="t">of the Kindle genre catalogue is more than a quarter AI-written.</div></div>
+            <div class="stat"><div class="n">12<small>%</small></div><div class="t">of sales. Machine text is not a fringe: people buy it.</div></div>
+            <div class="stat"><div class="n">10<small>%</small></div><div class="t">of genre bestsellers. The top is not immune either.</div></div>
+          </div>
+        </div>
+        <div class="exhibit">
+          <img src="assets/imprimerie.png" alt="Plate: the operation of the type case, Diderot and d'Alembert's Encyclopédie" style="max-height:560px;width:auto;margin:0 auto">
+          <p class="cap" style="text-align:center">The type case, <i>Encyclopédie</i>, 1762.</p>
+        </div>
       </div>
     </div>
     <div class="foot"><span>14,419 self-published genre ebooks, 2023–2026, full-text detection. Chakrabarty et al., arXiv 2607.20349.</span><span>10</span></div>
@@ -646,8 +654,10 @@ ol.steps li.hot{border-color:var(--coral)}
   <div class="wrap">
     <div class="topline"><span class="idx">19</span><span class="kicker">The canon</span></div>
     <h2>The list of “AI tells” is a syllabus of banned style.</h2>
-    <div class="stage" style="flex-direction:column;gap:26px">
-      <div class="canon">
+    <div class="stage">
+      <div class="two" style="grid-template-columns:1fr 292px;align-items:center;gap:56px;padding-right:10px">
+      <div style="display:flex;flex-direction:column;gap:26px">
+      <div class="canon" style="grid-template-columns:repeat(3,1fr)">
         <div>The em dash<span>typography</span></div>
         <div>“Not X, but Y”<span>antithesis</span></div>
         <div>Three-item lists<span>tricolon</span></div>
@@ -661,6 +671,12 @@ ol.steps li.hot{border-color:var(--coral)}
       <div class="two tight" style="margin-top:10px">
         <div class="card" style="border-color:var(--line)"><div class="label">Who writes like this</div><p>Model prose. Also sermon rhetoric, Yorùbá oratory, Victorian essayists, and student creative writing.</p></div>
         <div class="card" style="border-color:var(--coral)"><div class="label">Which is why the test is political</div><p>Each feature is a regional, classed or historical register, so the error lands unevenly, and it lands hardest on writers furthest from the middle.</p></div>
+      </div>
+      </div>
+      <div class="exhibit">
+        <img src="assets/silhouette.png" alt="Cut-paper silhouette of an anonymous sitter in an oval frame, labelled A. Voorduin">
+        <p class="cap">Physiognomy: character read off an outline.</p>
+      </div>
       </div>
     </div>
     <div class="foot"><span>This is the pattern test, not the manuscript test. Malone could show his working; the detector cannot.</span><span>19</span></div>
@@ -849,10 +865,16 @@ ol.steps li.hot{border-color:var(--coral)}
 
 <!-- 26 · Divider V -->
 <section class="on-dark divider">
-  <div class="wrap">
-    <div class="kicker" style="color:var(--cyan)">Part five</div>
-    <div class="num">V</div>
-    <h2>How would<br>you know?</h2>
+  <div class="wrap" style="flex-direction:row;align-items:center;justify-content:flex-start;gap:90px">
+    <div>
+      <div class="kicker" style="color:var(--cyan)">Part five</div>
+      <div class="num">V</div>
+      <h2>How would<br>you know?</h2>
+    </div>
+    <div class="exhibit" style="width:280px;flex:none">
+      <img src="assets/micrographia.png" alt="Plate from Robert Hooke's Micrographia, 1665" style="filter:drop-shadow(10px 12px 0 rgba(0,0,0,.25))">
+      <p class="cap" style="color:#8FA6A2">Hooke's <i>Micrographia</i>, 1665. A new instrument, promising to show you what the eye cannot.</p>
+    </div>
   </div>
   <aside class="notes"><p>Twenty minutes, the technical core. Build it as a ladder: each method is better than the last at some things and worse at others, and none of them produces a verdict. The room must leave able to ask a publisher one question: "what is its false positive rate, measured on what?"</p></aside>
 </section>
@@ -862,7 +884,7 @@ ol.steps li.hot{border-color:var(--coral)}
   <div class="wrap">
     <div class="topline"><span class="idx">28</span><span class="kicker">The options</span></div>
     <h2>Four ways to answer, and they do not answer the same question.</h2>
-    <div class="stage" style="flex-direction:column;gap:22px">
+    <div class="stage" style="flex-direction:column;gap:18px">
       <div class="fam">
         <div class="card"><div class="label">needs the object</div><h3>Provenance</h3><p>A tag, a watermark, a file, a draft. Proof that a machine touched the text.</p><div class="grade">decisive when present</div></div>
         <div class="card"><div class="label">needs a model</div><h3>Predictability</h3><p>Was this text easy to guess? Machine text is often less surprising.</p><div class="grade">weak, and era-bound</div></div>
@@ -1068,7 +1090,7 @@ ol.steps li.hot{border-color:var(--coral)}
     <div class="topline"><span class="idx">34</span><span class="kicker">Four methods · 4 of 4</span></div>
     <h2>Eleven words in eighty-eight per cent of the stories.</h2>
     <div class="stage">
-      <div class="two" style="grid-template-columns:1fr 1fr;align-items:center">
+      <div class="two" style="grid-template-columns:1.02fr .98fr;align-items:center;gap:48px">
         <div class="bars">
           <div class="bar" style="grid-template-columns:150px 1fr 90px"><div class="lab">any of<br>11 words</div><div class="track"><div class="fill" style="width:88.3%;background:var(--coral)"></div></div><div class="val">88.3 %</div></div>
           <div class="bar" style="grid-template-columns:150px 1fr 90px"><div class="lab">lighthouse,<br>Elias, keeper</div><div class="track"><div class="fill" style="width:66.6%"></div></div><div class="val">66.6 %</div></div>
@@ -1077,6 +1099,10 @@ ol.steps li.hot{border-color:var(--coral)}
         <div>
           <p style="font-size:20px;line-height:1.45">20,000 stories from four models, five prompts. The words: <span style="font-weight:600">Elias, Mara, Elara, lighthouse, keeper, clockmaker, librarian,</span> and three more.</p>
           <p style="font-size:20px;line-height:1.45;margin-top:18px">Almost nobody in published literature writes them. They are rare in pretraining data. They are common in <i>preference data</i>: the small set of comparisons that human raters used to tune the models.</p>
+          <div class="exhibit" style="margin-top:22px;max-width:330px">
+            <img src="assets/lighthouse.png" alt="Bell Rock lighthouse during a storm, after J. M. W. Turner, engraved by J. Horsburgh">
+            <p class="cap">Bell Rock, after Turner. The story the models keep telling.</p>
+          </div>
         </div>
       </div>
     </div>
@@ -1271,6 +1297,7 @@ ol.steps li.hot{border-color:var(--coral)}
       </div>
       <p class="note-big fragment" style="text-align:center;font-size:26px">A detector answers a question about tokens. You are asking a question about labour.</p>
     </div>
+    <img class="sticker" src="assets/manicule-right.png" alt="printer's fist pointing at the exercise">
     <div class="foot"><span>Two minutes in pairs. Pick one to allow and one to refuse, and say what goes on the cover page.</span><span>41</span></div>
     <aside class="notes">
       <p>Do not reveal the fragments until they have argued. The three cases are deliberately not on one scale: A is a tool touching the text, B is a tool touching the composition, C is a human touching the composition.</p>

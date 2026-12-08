@@ -76,6 +76,54 @@ A guest lecture in a literature seminar is one argument, so it uses the **talk s
 - **Cutouts** only on title and closing, public domain, transparent background, checked
   against the actual paper colour.
 
+## 3b. Images: sourcing, treatment, placement
+
+Added 2026-12-08. The deck had diagrams and no pictures; a lecture on literary culture that shows
+no artefacts is arguing about books without ever showing one.
+
+**The workflow, in four steps.**
+
+1. **Find by meaning, not by search term.** Ask what the slide needs to do, then look for the
+   object that does it. Johnson needed a face to head the "proof by object" card; a search for
+   "portrait engraving" returns thousands of irrelevant faces, a search for the argument returns
+   two. `sourcing/lead.py` pulls the lead image of the relevant Wikipedia articles, which is a
+   fast way to the canonical object for a named thing.
+2. **Check the licence in the file's own metadata**, never in a blog that reused it.
+   `sourcing/download.py` reads `LicenseShortName` from Commons and refuses anything not public
+   domain or CC0.
+3. **Treat every asset the same way.** Two devices only: a *plate* (duotone print with a hairline
+   border, transparent outside) and a *cutout* (ink with the paper removed). Both are recoloured
+   to the deck's ink. This is what makes a Turner mezzotint, a Diderot line engraving and a
+   Reynolds portrait read as one family.
+4. **Place one exhibit per slide,** and only where it does a job the words cannot. If the slide
+   already has a diagram, it has an image.
+
+**What went wrong, and is now a rule.** The first pass mapped ink to paper and produced a deck of
+photographic negatives: every plate came out as a dark rectangle with white lines. Pillow's
+`Image.composite` argument order is the trap; `ImageOps.colorize(g, black=INK, white=PAPER)` says
+what it does. Second, quantising an RGBA plate to 32 colours turned the transparent surround into
+a black rectangle, which showed as a panel behind an oval. The build now tests the corner pixel
+after quantising and falls back to full RGBA if transparency was lost. Third, a plate placed on a
+dark divider showed a rectangle of *slightly wrong ink*, because the scan's paper maps to
+near-ink rather than ink; the fix is to clamp the scan's whites to exactly the target paper before
+colorising.
+
+**Placement, in one sentence each.** Title: the anonymous silhouette, because the lecture is about
+judging a person from an outline. Part one: Wallis's Chatterton, full bleed, because a forger died
+and that is the cost the whole argument is about. Two proofs: Johnson and Malone as matching
+cameos, because they are the two methods with two faces. The flood: Diderot's type case, because
+the flood is a printing problem before it is a machine problem. Part five: Hooke's microscope,
+because detection is an instrument that promises to show what the eye cannot. Eleven words: Bell
+Rock after Turner, because the models keep writing lighthouses and the room should see one.
+
+**Deliberate deviations from the course style guide.** STYLE.md allows cutouts on statement, lab
+and reading slides only, at most one per slide. This deck puts a plate on a divider, a plate on a
+content slide, and a full-bleed painting behind a divider. The reason is that the deck is about
+objects and evidence, and a lecture that never shows an object is making a claim it does not
+illustrate. The restraint that matters is kept: one image per slide, one palette, two devices,
+nothing decorative.
+
+
 ## 4. Interaction budget
 
 One room-does-something moment per 20 minutes, and each must produce a *decision*, not a
