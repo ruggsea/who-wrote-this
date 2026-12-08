@@ -13,14 +13,14 @@ The scripts that produced them are in `sourcing/` (`find.py`, `download.py`, `ma
 | file | slide | what it does | licence |
 |---|---|---|---|
 | `silhouette-inverse.png` | 1, title | an anonymous sitter, cut from paper, mounted on the dark wall | CC0 |
-| `chatterton.jpg` | 5, part one divider | Wallis's *Death of Chatterton*, full bleed, veiled | PD |
-| `johnson.png` | 7 | the cameo on the "proof by object" card | PD |
-| `malone.png` | 7 | the cameo on the "proof by pattern" card | PD |
-| `imprimerie.png` | 10 | Diderot's type case: the shop that produced the flood | CC0 |
-| `silhouette.png` | 19 | physiognomy: character read off an outline | CC0 |
-| `micrographia.png` | 27, part five divider | Hooke's instrument, promising to show what the eye cannot | PD |
-| `lighthouse.png` | 34 | Bell Rock after Turner: the story the models keep telling | PD |
-| `manicule-right.png` | 41 | printer's fist pointing at the exercise | PD (from the course sticker set) |
+| `chatterton.jpg` | 12, part two divider | Wallis's *Death of Chatterton*, full bleed, veiled | PD |
+| `johnson.png` | 20 | the cameo on the "proof by object" card | PD |
+| `malone.png` | 20 | the cameo on the "proof by pattern" card | PD |
+| `imprimerie.png` | 5, part one divider | Diderot's type case: the shop that produced the flood | CC0 |
+| `silhouette.png` | 37 | physiognomy: character read off an outline | CC0 |
+| `micrographia.png` | 41, part six divider | Hooke's instrument, promising to show what the eye cannot | PD |
+| `lighthouse.png` | 25 | Bell Rock after Turner: the story the models keep telling | PD |
+| `manicule-right.png` | — | printer's fist; kept for a discussion slide, not placed in this cut | PD (from the course sticker set) |
 | `macpherson.png` | — | Romney's Macpherson; built, not placed | PD |
 
 ## Credits

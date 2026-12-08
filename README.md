@@ -1,7 +1,7 @@
 # Who wrote this?
 
 A 90-minute guest lecture for *Generative AI and British Culture* (Master SE in Anglophone
-Cultures, ENM.03572UB, Institut für Anglistik, University of Graz). 43 slides, reveal.js, with
+Cultures, ENM.03572UB, Institut für Anglistik, University of Graz). 45 slides, reveal.js, with
 speaker notes on every content slide.
 
 **The argument:** every authenticity test ends up deciding which voices count as real, and that
@@ -29,7 +29,7 @@ The file cannot be opened from disk: the browser will not serve it from `file://
 | `assets/` | the plates and cutouts, all public domain or CC0, all recoloured to the deck ink |
 | `sourcing/` | find, download and treat the images; `provenance.json` is the machine record |
 | `deck-as-projected.md` | the slide text without notes, generated for the blind readers |
-| `out/who_wrote_this.pdf` | 43-page export |
+| `out/who_wrote_this.pdf` | 45-page export |
 | `assets/` + `sourcing/` | images and the scripts that make them (see `IMAGES.md`) |
 | `qa/` | slide images at 100 dpi, for visual checks |
 | `export.js` | PDF export (puppeteer-core + Chrome) |
@@ -58,11 +58,11 @@ anyone tells, then the tool, then what it does to us, then the research.
 | 0 | Blind read, the vote, the result | 2–4 | 8 |
 | I | It came in from below: Kindle, *Daggermouth*, readers, fan fiction | 5–11 | 14 |
 | II | The scandals: six cases, Shy Girl, Granta, eleven drafts, Falade | 12–18 | 17 |
-| III | So how would you tell: the older test, four methods, the threshold, the scale | 19–27 | 18 |
-| IV | One company: Pangram, the errors, the humanizers | 28–32 | 11 |
-| V | What it does to us: the burden, the list, the market, the seminar | 33–38 | 12 |
-| VI | What I am trying to build | 39–41 | 8 |
-| | Close and reading | 42–43 | 2 |
+| III | So how would you tell: the older test, four methods, the evidence, the threshold, the scale | 19–29 | 20 |
+| IV | One company: Pangram, the errors, the humanizers | 30–34 | 11 |
+| V | What it does to us: the burden, the list, the market, the seminar | 35–40 | 12 |
+| VI | What I am trying to build | 41–43 | 8 |
+| | Close and reading | 44–45 | 2 |
 
 Six discussion slides, about three minutes each: after the vote, after fan fiction, after the
 scandals, after the methods, after Pangram, and after the market. They are the parts that

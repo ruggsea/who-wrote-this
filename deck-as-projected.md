@@ -17,7 +17,7 @@ Our town is the kind the news skips unless there’s a grassfire or a vandalized
 Machine.
 Person.
 Not sure.
-Vote before you say why. Write your reason down. 02
+Vote before you say why. Write your reason down. 2
 
 ===== SLIDE 3 =====
 03 The result
@@ -33,20 +33,22 @@ and a residency at Banff, for a first published story.
 The author 2026
 “I wrote this myself.” The prize body says it trusts its jury and the waiver it asks entrants to sign.
 Two claims in the same room. Neither one is a finding.
-Sources: CBC Books; Discordia Review, 2026. The story was not withdrawn. 03
+Sources: CBC Books; Discordia Review, 2026. The story was not withdrawn. 3
 
 ===== SLIDE 4 =====
 Before we go on
 You just voted. Would you have bet money on it?
 Two minutes with the person next to you. What would it take for you to be sure, and who would you want to do the checking?
 01
-Keep the answer. It comes back at the end. 04
+Keep the answer. It comes back at the end. 4
 
 ===== SLIDE 5 =====
 Part one
 I
-It came in from below.
+It came in
+from below.
 Kindle, then fan fiction, then the bestseller list. None of it asked permission.
+The type case, Encyclopédie , 1762.
 
 ===== SLIDE 6 =====
 06 The bottom of the market
@@ -59,7 +61,7 @@ maxread.substack.com
 No birth record under that name, and no book with it before 2023.
 Ask GPT, Claude, Gemini, Llama, DeepSeek or Grok for a character name and the same names keep coming back: Elara, Elias, Aris. The name was not chosen by anybody. It is what the models produce when a prompt leaves the name open.
 A promptonym.
-Max Read, 2025. The name is not a pseudonym: a pseudonym is chosen. 06
+Max Read, 2025. The name is not a pseudonym: a pseudonym is chosen. 6
 
 ===== SLIDE 7 =====
 07 The volume
@@ -80,7 +82,7 @@ The Atlantic July 2026
 Is “Daggermouth” the First Bestselling AI Novel?
 “New-book releases nearly tripled from 2022 to 2025. That’s probably not because humans suddenly dedicated themselves en masse to the written word.”
 theatlantic.com/technology/2026/07
-14,419 self-published genre ebooks, 2023–2026. Chakrabarty et al., arXiv 2607.20349. 07
+14,419 self-published genre ebooks, 2023–2026. Chakrabarty et al., arXiv 2607.20349. 7
 
 ===== SLIDE 8 =====
 08 The top of the market
@@ -98,7 +100,7 @@ theatlantic.com/technology/2026/07
 The overlap Chapter 27
 “They collapsed together, a tangle of sweat-slicked limbs and racing hearts.”
 The same sentence is in a self-published ebook by a different author.
-This is the one piece of evidence on the slide that needs no instrument. 08
+This is the one piece of evidence on the slide that needs no instrument. 8
 
 ===== SLIDE 9 =====
 09 The readers
@@ -113,7 +115,7 @@ Wired 2026
 ‘I Like My Big Rat Wife’: Meet the People Using Chatbots to Write Custom Fiction
 “They know the stories are produced by an AI model, and they don’t care. In fact, that seems to be a big part of the attraction.”
 wired.com
-Not a degraded version of publishing. A thing publishing never sold. 09
+Not a degraded version of publishing. A thing publishing never sold. 9
 
 ===== SLIDE 10 =====
 10 Fan fiction
@@ -329,7 +331,40 @@ theatlantic.com/technology/2026/05
 A model that learned “style not in my human sample” will flag any style not in that sample. 24
 
 ===== SLIDE 25 =====
-25 The number
+25 Method three, the evidence
+Eleven words turn up in eighty-eight per cent of the stories.
+any of
+11 words
+88.3 %
+lighthouse,
+Elias, keeper
+66.6 %
+“lighthouse”
+51.2 %
+20,000 stories from four models, five prompts. The words: Elias, Mara, Elara, lighthouse, keeper, clockmaker, librarian , and three more. Rare in published fiction. Rare in the training data. Common in the preference data.
+404 Media 2026
+Chatbots keep telling stories about lighthouse keeper “Elias Thorne”
+The name was barely searched before late 2025. Then it was everywhere.
+Bell Rock, after Turner. The story the models keep telling.
+Hamilton & Mimno, EMNLP 2026. Counts, not impressions. 25
+
+===== SLIDE 26 =====
+26 Method three, the shape
+Post-training flattens fiction, and it flattens literature most.
+three kinds of fiction
+variation
+web fiction
+prompted
+The New Yorker
+post-trained model
+human
+Four checkpoints of one 32B model, differing only in post-training: base, SFT, DPO, RLVR. The same continuation task across three corpora.
+Every step compressed thematic movement, emotion and stylistic range. The gap is widest against professional literary fiction, narrowest against web fiction.
+Li et al., EMNLP 2026. Schematic: the direction and the ordering are theirs, the heights are not.
+The flattening is not a bug in the model. It is what the objective rewards. 26
+
+===== SLIDE 27 =====
+27 The number
 Every detector is a line someone chose to draw.
 texts that look clearly human
 texts that look clearly machine
@@ -339,10 +374,10 @@ human texts flagged wrongly
 machine texts let through
 no setting
 zeroes both, at any accuracy
-Two distributions, drawn. The trade-off is real; these numbers are not Pangram’s. 25
+Two distributions, drawn. The trade-off is real; these numbers are not Pangram’s. 27
 
-===== SLIDE 26 =====
-26 The scale
+===== SLIDE 28 =====
+28 The scale
 Both published rates are excellent. Both are a factory.
 300,000,000 pieces of student writing, a year
 30,000
@@ -353,23 +388,23 @@ Both rates are the company’s own, six weeks apart. The students are hypothetic
 And no rate holds uniformly. It was measured on a benchmark the company built.
 The cases that go wrong sit outside it: translated prose, non-standard Englishes, formal poetry, prose written to a genre formula.
 And the number an accused writer wants is a different one: of those flagged, how many are innocent?
-Pangram’s chief executive: it should “never be the ending arbiter”. It has flagged a journalist, three op-eds and a papal encyclical. 26
+Pangram’s chief executive: it should “never be the ending arbiter”. It has flagged a journalist, three op-eds and a papal encyclical. 28
 
-===== SLIDE 27 =====
+===== SLIDE 29 =====
 Discussion
 What would change your mind about a text?
 Pick the one piece of evidence you would accept. A tag, a score, a shared sentence, a draft, a confession, or nothing at all. Then say who should be allowed to ask for it.
 04
-“Nothing at all” is a defensible answer. Try to make it. 27
+“Nothing at all” is a defensible answer. Try to make it. 29
 
-===== SLIDE 28 =====
+===== SLIDE 30 =====
 Part four
 IV
 One company, and what it got wrong.
 Nearly every high-profile accusation of the last year started with the same tool.
 
-===== SLIDE 29 =====
-29 The tool
+===== SLIDE 31 =====
+31 The tool
 The most accurate detector we have, and nobody can read it.
 0.0041 %
 false positives on its own benchmark. About one in twenty-four thousand.
@@ -381,10 +416,10 @@ Pangram 4 July 2026
 Rewrite the topic, keep the style
 The training set pairs a human document with a model’s rewrite of the same topic. Topic cancels, style stays. Repeat a million times.
 arxiv.org/abs/2607.27183
-A detector trained on its own mirrors inherits the mirrors’ idea of normal. 29
+A detector trained on its own mirrors inherits the mirrors’ idea of normal. 31
 
-===== SLIDE 30 =====
-30 The errors
+===== SLIDE 32 =====
+32 The errors
 It has flagged a journalist, three op-eds and a papal encyclical.
 Journalist May 2026
 Taylor Lorenz, accused on X of using AI for a magazine story
@@ -399,10 +434,10 @@ The Atlantic May 2026
 America Has a Pangram Problem
 “A detector that is mostly reliable might in some ways be more dangerous than a broken one.”
 theatlantic.com/technology/2026/05/pangram-ai-detection-accuracy
-Three errors, three different causes: editing, house style, and prose written by committee. 30
+Three errors, three different causes: editing, house style, and prose written by committee. 32
 
-===== SLIDE 31 =====
-31 The other direction
+===== SLIDE 33 =====
+33 The other direction
 Paste machine text through a humanizer and it reads as human.
 A journalist at The Atlantic had ChatGPT and Claude write short articles, then ran them through a service that advertises itself as making text undetectable.
 The output kept the meaning and changed the transitions. The detector called it human, every time.
@@ -412,23 +447,23 @@ The Atlantic May 2026
 became, after one pass through a humanizer: “The sheer size of these usage figures can no longer be ignored”.
 Both versions scored human.
 theatlantic.com/technology/2026/05
-The arms race is between two products, and the writer is the terrain. 31
+The arms race is between two products, and the writer is the terrain. 33
 
-===== SLIDE 32 =====
+===== SLIDE 34 =====
 Discussion
 Should a publisher act on one score?
 The number is one in twenty-four thousand. The book is one book. You are the editor, and the author is on the phone.
 05
-This is the decision that actually happened, six times, in one year. 32
+This is the decision that actually happened, six times, in one year. 34
 
-===== SLIDE 33 =====
+===== SLIDE 35 =====
 Part five
 V
 What it does to us.
 To writers, to readers, to a seminar room with forty people in it.
 
-===== SLIDE 34 =====
-34 The consequence
+===== SLIDE 36 =====
+36 The consequence
 An accusation costs a screenshot. A defence costs a career.
 Five steps, and only one of them involves a writer.
 Someone reads a book and finds it smooth.
@@ -442,10 +477,10 @@ He had the timestamp. It made no difference.
 kathleenschmidt.substack.com
 Jane Friedman November 2026
 Publishers have said openly that they use AI detection. No author has yet won a legal challenge to a score.
-The burden sits on the person with no instrument. 34
+The burden sits on the person with no instrument. 36
 
-===== SLIDE 35 =====
-35 The list
+===== SLIDE 37 =====
+37 The list
 The list of AI tells is a list of banned styles.
 The em dash typography
 “Not X, but Y” antithesis
@@ -461,10 +496,10 @@ Model prose. Also sermon rhetoric, Yorùbá oratory, Victorian essayists and stu
 Which is why it is political
 Each feature is a regional, classed or historical register, so the error lands hardest on writers furthest from the middle.
 Physiognomy: character read off an outline.
-This is the pattern test, not the manuscript test. Malone could show his working. 35
+This is the pattern test, not the manuscript test. Malone could show his working. 37
 
-===== SLIDE 36 =====
-36 The market
+===== SLIDE 38 =====
+38 The market
 Two shelves, and nobody has asked about the middle one.
 Cheap, abundant, machine-written
 sold by volume, read for the evening, priced by the page
@@ -473,10 +508,10 @@ the mid-list
 neither cheap enough to ignore nor certified enough to treasure
 and above it, a small certified-human shelf, sold as an assurance.
 The tiering is already happening in self-publishing. It is not a forecast.
-Walsh et al. describe it as a possible end state. In genre fiction it is the present. 36
+Walsh et al. describe it as a possible end state. In genre fiction it is the present. 38
 
-===== SLIDE 37 =====
-37 In the room
+===== SLIDE 39 =====
+39 In the room
 What a seminar can do that a detector cannot.
 one
 Read the draft history
@@ -487,24 +522,24 @@ Name the register
 three
 Grade the writing
 If the prose is bad, fail the prose. The origin of a bad sentence is not the interesting question.
-None of this is detection. All of it is what the discipline already knows how to do. 37
+None of this is detection. All of it is what the discipline already knows how to do. 39
 
-===== SLIDE 38 =====
+===== SLIDE 40 =====
 Discussion
 Write the rule you would put on your own course.
 One sentence. It has to survive a student who used a model for one paragraph and a student who used none and writes like a model.
 06
-If the rule needs a detector to enforce it, it is not a rule, it is a checkpoint. 38
+If the rule needs a detector to enforce it, it is not a rule, it is a checkpoint. 40
 
-===== SLIDE 39 =====
+===== SLIDE 41 =====
 Part six
 VI
 What I am
 trying to build.
 Hooke, Micrographia , 1665. A new instrument, promising to show what the eye cannot.
 
-===== SLIDE 40 =====
-40 The proposal
+===== SLIDE 42 =====
+42 The proposal
 Malone showed his working. A detector should have to.
 Five things I want a report to contain
 1. A comparison against the author’s own earlier work.
@@ -515,10 +550,10 @@ Five things I want a report to contain
 The first one changes the question. “Is a machine in this?” is hard. “Is this the person who wrote their last book?” is easier, and it is what a publisher actually has.
 The fifth is the research problem. Almost every contested case is mixed: a human plot, a machine paragraph, an editor’s rewrite. One label cannot hold that.
 Author-relative stylometry is not new. Burrows’ Delta is from 2002. Nobody has calibrated it against a frontier model.
-A plan, not a result. It cannot help a first book, and for those cases the answer is disclosure, not detection. 40
+A plan, not a result. It cannot help a first book, and for those cases the answer is disclosure, not detection. 42
 
-===== SLIDE 41 =====
-41 Honestly
+===== SLIDE 43 =====
+43 Honestly
 What exists, and what does not.
 Built
 A pipeline that compares a fiction manuscript against the same author’s earlier books, with a per-genre calibration, and a report that shows its passages.
@@ -526,16 +561,16 @@ A reading of the corpus that the detectors were trained on, to see which styles 
 Not built
 Any evaluation I would show you. The threshold is not fixed, the calibration set is not finished, and I do not yet know how it behaves on translated prose.
 No result on the question you care about: whether it can tell a machine-assisted paragraph from a heavily edited one.
-If you want a thesis, this is where the work is: nobody has calibrated any of this on World Englishes. 41
+If you want a thesis, this is where the work is: nobody has calibrated any of this on World Englishes. 43
 
-===== SLIDE 42 =====
+===== SLIDE 44 =====
 The one thing
 Nobody can tell authorship from a text alone.
 That leaves the decision where it started: with readers, and with the institutions that pay them.
 Ruggero Marino Lazzaroni · rmlazza@gmail.com · IDea_Lab, University of Graz
 
-===== SLIDE 43 =====
-43 Reading
+===== SLIDE 45 =====
+45 Reading
 Eight things, in the order I would read them.
 Hamilton & Mimno, “Elias in the Lighthouse, Again?”
 EMNLP 2026. Twenty thousand stories and eleven words.
@@ -553,4 +588,4 @@ The Atlantic, “America Has a Pangram Problem”
 May 2026. The errors, and the scale.
 Vara, “Ghosts”
 The Believer, 2021. The good version of the practice.
-Every link, and the provenance of every number: SOURCES.md in the repository. 43
+Every link, and the provenance of every number: SOURCES.md in the repository. 45
