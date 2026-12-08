@@ -23,6 +23,22 @@ interchangeable.
 
 A guest lecture in a literature seminar is one argument, so it uses the **talk style**.
 
+## 0b. The shape this deck actually uses
+
+The lecturer's brief, said plainly: literature and AI are already mixing, in published fiction and
+in fan fiction; there are scandals about both; then a very small technical excursion into how you
+would tell; then the Pangram trouble; then what it means for us; then his own work on detection in
+fiction. One narrative, ninety minutes, no jumping.
+
+That is the order in the deck, and it is a better order than the one I built first. So the rule
+that comes out of it:
+
+**Build the acts in the order the lecturer would say them out loud**, then check that the headings
+alone tell the same story. My first version had a defensible intellectual order (history, market,
+scandal, practice, method, consequence) and it was not the lecturer's order, which means it was not
+the lecture. The literary history did not disappear; it shrank to one slide inside part three,
+where the question "how would you tell" needs a precedent.
+
 ## 1. Narrative before pixels
 
 1. **One claim for the whole talk, written as a sentence you could disagree with.** If you

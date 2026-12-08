@@ -50,19 +50,30 @@ node export.js && pdftoppm -jpeg -r 100 out/who_wrote_this.pdf qa/s
 
 ## The six parts
 
+The order is the one the lecturer asked for: it is already here, then the scandals, then how
+anyone tells, then the tool, then what it does to us, then the research.
+
 | | part | slides | minutes |
 |---|---|---|---|
-| 0 | Cold open: one passage, one vote | 2–4 | 7 |
-| I | The test is older than the machine (Ossian, Chatterton, Ireland; object vs pattern) | 5–7 | 7 |
-| II | A market that stopped noticing (Kindle, *Daggermouth*, readers, the AO3 tag) | 8–13 | 14 |
-| III | The scandal machine (the mechanism, six cases, Mertens, Falade, the canon of tells) | 14–19 | 18 |
-| IV | People are also making things (mediated authorship, A Humument, Johnson, Vara, Marche, the survey, reading with it) | 20–26 | 11 |
-| V | How would you know (provenance, predictability, classifier, distribution; the threshold; the scale) | 27–37 | 20 |
-| VI | What the test does (consequences, the research agenda, three scenarios, close) | 38–42 | 14 |
+| 0 | Blind read, the vote, the result | 2–4 | 8 |
+| I | It came in from below: Kindle, *Daggermouth*, readers, fan fiction | 5–11 | 14 |
+| II | The scandals: six cases, Shy Girl, Granta, eleven drafts, Falade | 12–18 | 17 |
+| III | So how would you tell: the older test, four methods, the threshold, the scale | 19–27 | 18 |
+| IV | One company: Pangram, the errors, the humanizers | 28–32 | 11 |
+| V | What it does to us: the burden, the list, the market, the seminar | 33–38 | 12 |
+| VI | What I am trying to build | 39–41 | 8 |
+| | Close and reading | 42–43 | 2 |
 
-Four moments where the room does something: the blind vote (slide 2), the editor's dilemma in
-pairs (slide 18), the threshold slider (slide 32), and the three authorship scenarios
-(slide 41).
+Six discussion slides, about three minutes each: after the vote, after fan fiction, after the
+scandals, after the methods, after Pangram, and after the market. They are the parts that
+cannot be delivered from the front.
+
+## The slides are clippings
+
+Most evidence in this deck is a *clipping*: a card with the outlet, the date, the article's own
+headline, one quoted sentence and the address. They are typeset, not screenshots, so the deck
+can be published without reproducing anyone's page. Every address is on the slide. The table of
+all of them is in `SOURCES.md`.
 
 ## Before teaching it
 

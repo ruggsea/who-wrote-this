@@ -174,3 +174,35 @@ Where a claim is contested, the slide says so; this file says why.
 - **The positive predictive value.** Not a source but a caveat the lecture owes its audience: a
   false positive rate alone cannot say what share of flagged texts are innocent. That depends on
   prevalence, and the slide now says so in its footer and its notes.
+
+## The clippings on the slides
+
+Every clipping on a slide is typeset from the article: masthead-style outlet name, date, the
+article's own headline, one short quoted sentence, and the URL. None of them is a screenshot.
+A screenshot would reproduce a layout I have no licence for; a quotation with the link lets
+anyone in the room check the sentence in ten seconds. The headline is the newspaper's, not mine.
+
+| slide | outlet | date | headline as printed | link |
+|---|---|---|---|---|
+| 03 | Discordia Review | 2026 | CBC Prize-winning poem and short story flag as 100% AI | discordiareview.com/p/cbc-prize-winning-poem-story-ai-pangram |
+| 06 | Read Max | 2025 | Who is Elara Voss? | maxread.substack.com/p/who-is-elara-voss |
+| 07 | The Atlantic | July 2026 | Is “Daggermouth” the First Bestselling AI Novel? | theatlantic.com/technology/2026/07/daggermouth-novel-bestseller-ai |
+| 08 | The Atlantic | July 2026 | statement from the author, quoted in the same piece | theatlantic.com/technology/2026/07 |
+| 09 | Wired | 2026 | ‘I Like My Big Rat Wife’: Meet the People Using Chatbots to Write Custom Fiction | wired.com/story/chatbot-generated-fiction-i-like-my-big-rat-wife |
+| 10 | The Verge | July 2026 | The fanfiction community is at war with AI — and itself | theverge.com/tech/960854 |
+| 13 | The Guardian | 20 March 2026 | Hachette pulls horror novel Shy Girl after suspected AI use | theguardian.com/books/2026/mar/20/hachette-horror-novel-shy-girl-suspected-ai-use-mia-ballard |
+| 13/15 | The Guardian | 20 June 2026 | Granta stops publishing short story award winners over AI controversy | theguardian.com/books/2026/jun/20/granta-magazine-commonwealth-short-story-prize-ai |
+| 13 | Discordia Review | 2026 | CBC Prize-winning poem and short story flag as 100% AI | as above |
+| 13 | The Guardian | 25 September 2026 | Thelyson Orelien and the Prix Goncourt | theguardian.com/books/2026/sep/25/thelyson-orelien-goncourt-prize-france |
+| 13/17 | Kathleen Schmidt | November 2026 | Author Jerry Falade Reflects on Losing His Book Deal and Being Accused of Using AI | kathleenschmidt.substack.com/p/exclusive-author-jerry-falade-reflects |
+| 13/16 | Jane Friedman | November 2026 | Early Drafts and Process Notes Prove Little to Nothing About Authors’ AI Use | janefriedman.com/early-drafts-and-process-notes-prove-little-to-nothing-about-authors-ai-use |
+| 15 | Associated Press | 22 May 2026 | AI controversy swirls around Trinidadian writer who won a prestigious prize | apnews.com/article/ai-short-story-jamir-nazir-commonwealth-prize-won |
+| 24/29 | Pangram 4 technical report | July 2026 | — (not a clipping; the report) | arxiv.org/abs/2607.27183 |
+| 26/30/31 | The Atlantic | May 2026 | America Has a Pangram Problem | theatlantic.com/technology/2026/05/pangram-ai-detection-accuracy/687381 |
+
+Two headlines are shortened on slide 13 to fit a card: the Granta and Falade lines. The full
+headlines are in the table above, and the slides say the same thing.
+
+The quotations are single sentences, kept short, with the outlet named on the slide and the
+address underneath, which is what quotation for teaching allows. If this deck is ever published
+outside a classroom, replace the quotations with links and put the sentence in the notes.
