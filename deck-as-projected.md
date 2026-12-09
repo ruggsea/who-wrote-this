@@ -156,7 +156,15 @@ Source: Kathleen Schmidt, November 2026, carrying Falade’s essay.
 13
 
 ===== SLIDE 14 =====
-14 · 1760
+Part three
+III
+There are four
+ways to tell.
+Cheapest first. None of them answers on its own.
+Hooke, Micrographia , 1665.
+
+===== SLIDE 15 =====
+15 · 1760
 The same argument, without a machine.
 Macpherson
 James Macpherson publishes poems he says he translated from a Gaelic epic by Ossian, a blind bard. Europe reads it as a national literature recovered from oral tradition.
@@ -170,15 +178,7 @@ If the file is there, the question is closed. If it is missing, nothing is close
 Spelling, idiom, dates. Anyone who reads the pages can argue with it.
 Every detector in the rest of this lecture is one of these two.
 Sources: Macpherson, Ossian , 1760–63; Malone, Inquiry , 1796.
-14
-
-===== SLIDE 15 =====
-Part three
-III
-There are four
-ways to tell.
-Cheapest first. None of them answers on its own.
-Hooke, Micrographia , 1665.
+15
 
 ===== SLIDE 16 =====
 16 · The options
