@@ -1,0 +1,17 @@
+Make four PNG cut-paper MARKS for a lecture deck. Working directory: /Users/ruggsea/Projects/ai-british-culture-lecture.
+
+READ FIRST: sourcing/skills/paper-cutout/SKILL.md and sourcing/skills/paper-cutout/GUIDE.md. That skill is installed only locally, and it is a stop-motion video engine. You do not need a video: use its look and material vocabulary (paper, card, kraft; scissor edges and torn edges; soft shadow; warm lamp) for STILL PNGs. Python/Pillow is fine if the engine is too heavy for stills.
+
+Do NOT touch these files, another agent is writing them: assets/paper/magnifier.png, folder.png, lighthouse.png, label.png, _sheet.png.
+
+Deliver exactly four marks, transparent background, 1000 px on the long side, into assets/paper/:
+1. arrow.png - thick paper arrow pointing right, vermilion card, torn tail, clean head, baked -4 degree rotation.
+2. asterisk.png - six-armed hand-cut asterisk, ink card, arms slightly irregular.
+3. banner.png - ribbon banner with notched ends and a slight sag, gold card, blank.
+4. stamp.png - small square stamp with a perforated edge (semicircular bites on all four sides), cream, vermilion inner rule, blank.
+
+Palette: paper #F7F2E4, cream #FCF8EC, kraft #C8A97E, ink #1C1A16, vermilion #B4392C, slate #2E4A5C, gold #C89A3C.
+
+Then build assets/paper/_sheet2.png: the four on #F7F2E4 at 300 px each, labelled.
+
+Open every PNG with the read tool before finishing. Check alpha, tight bounding box, long side <= 1000 px, file <= 300 KB. Report paths, sizes, what you verified. Do not modify index.html or any other file.

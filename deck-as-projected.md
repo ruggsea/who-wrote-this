@@ -12,20 +12,27 @@ in literature.
 2
 
 ===== SLIDE 3 =====
-The novels
-14,419 books.
-arXiv 2607.20349 · Chakrabarty, Liu, Ginsburg, Dhillon
+Shy Girl
+The Guardian 20 March 2026
+Hachette pulls horror novel Shy Girl after suspected AI use
+theguardian.com/books/2026/mar/20
 3
 
 ===== SLIDE 4 =====
+The novels
+14,419 books.
+arXiv 2607.20349 · Chakrabarty, Liu, Ginsburg & Dhillon
+4
+
+===== SLIDE 5 =====
 The write-up
 The Atlantic July 2026
 Is “Daggermouth” the First Bestselling AI Novel?
 “Within a few years AI fiction has gone from slop nobody would buy to a seven-figure deal.”
 theatlantic.com/technology/2026/07
-4
+5
 
-===== SLIDE 5 =====
+===== SLIDE 6 =====
 Daggermouth
 “The suggestion that I used generative AI to write Daggermouth is wholly untrue.”
 She says the tool is unreliable, and that accusations have consequences. Her publisher says the book went through the usual editorial process.
@@ -33,23 +40,15 @@ Chapter 27 the overlap
 “They collapsed together, a tangle of sweat-slicked limbs and racing hearts.”
 The same sentence is in a self-published ebook by a different author.
 Sources: The Atlantic, July 2026; Chakrabarty et al., arXiv 2607.20349.
-5
+6
 
-===== SLIDE 6 =====
+===== SLIDE 7 =====
 What we learn from it
 A fifth of the catalogue, an eighth of the sales.
 20 % of self-published genre books carry more than a quarter machine text.
 12 % of sales.
 10 % of genre bestsellers.
 Chakrabarty et al., arXiv 2607.20349. “Detected” means one tool’s score.
-6
-
-===== SLIDE 7 =====
-Shy Girl
-The Guardian 20 March 2026
-Hachette pulls horror novel Shy Girl after suspected AI use
-theguardian.com/books/2026/mar/20
-Withdrawn in the UK, cancelled in the US, days before release. It had been self-published first.
 7
 
 ===== SLIDE 8 =====
@@ -177,7 +176,8 @@ Li et al., EMNLP 2026 · 2026.emnlp-main.2433
 18
 
 ===== SLIDE 19 =====
-What post-training is
+Post-training
+Two lines, and then the cost.
 Pretraining read the internet. The model learns to continue any text.
 Post-training show it pairs of answers and say which one a person preferred. It learns to be preferred.
 The cost what gets preferred is the middle: the smooth arc, the familiar name, the emotion that arrives on time.
@@ -228,10 +228,7 @@ The same dataset, one level down
 Every path at once.
 “In all fiction, when a man is faced with alternatives he chooses one at the expense of the others. In the almost unfathomable Ts’ui Pên, he chooses — simultaneously — all of them.”
 Borges, The Garden of Forking Paths , 1941
-24,291 edit trees, from 275,635 story prompts, all of it WildChat.
-67 % of a power user’s prompts are near-identical to the last.
-plot most edits change it; characters get the most attention.
-Antoniak, Benedict, Walsh & Deshmukh, COLM 2026
+24,291 edit trees from 275,635 story prompts, all of it WildChat. Most edits change the plot; characters get the attention.
 Same corpus as the previous slide: WildChat. ai-fiction-wild.com
 24
 

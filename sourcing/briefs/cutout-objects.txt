@@ -1,0 +1,15 @@
+Make four PNG cut-paper assets for a lecture deck. Working directory: /Users/ruggsea/Projects/ai-british-culture-lecture.
+
+READ FIRST: sourcing/skills/paper-cutout/SKILL.md and sourcing/skills/paper-cutout/GUIDE.md. That skill is installed only locally, and it is a stop-motion video engine. You do not need to make a video: use its look and its material vocabulary (paper, card, kraft; scissor edges and torn edges; soft shadow; warm lamp) to produce STILL PNGs. You may scaffold a paper-cutout project and render single frames, or reproduce the same look directly with Python/Pillow if the engine is too heavy for stills.
+
+Deliver exactly four pieces, transparent background, 1200 px on the long side, into assets/paper/:
+1. magnifier.png - magnifying glass from kraft card: ring plus handle, lens interior fully transparent so it can sit over text.
+2. folder.png - manila folder with a tab, scissor-cut, slightly rotated, a cream sheet peeking out.
+3. lighthouse.png - paper lighthouse: tapered tower, three bands (one vermilion), lantern room, a torn-paper sea strip at the base.
+4. label.png - scalloped blank label, cream with a vermilion inner rule, no text.
+
+Palette: paper #F7F2E4, cream #FCF8EC, kraft #C8A97E, ink #1C1A16, vermilion #B4392C, gold #C89A3C.
+
+Then build assets/paper/_sheet.png: the four on #F7F2E4 at 320 px each, labelled.
+
+Open every PNG you produce with the read tool before finishing. Check that alpha exists, the bounding box is tight, long side <= 1200 px, file <= 400 KB. Report the paths, sizes, and what you verified. Do not modify index.html or any other file.
