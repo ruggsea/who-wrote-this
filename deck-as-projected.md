@@ -3,19 +3,19 @@ Before anything
 Have you ever
 heard of Pangram?
 Then the second question: who has followed this year’s accusations against writers?
-01
+1
 
 ===== SLIDE 2 =====
 The claim
 AI is already
 in literature.
-02
+2
 
 ===== SLIDE 3 =====
 The novels
 14,419 books.
 arXiv 2607.20349 · Chakrabarty, Liu, Ginsburg, Dhillon
-03
+3
 
 ===== SLIDE 4 =====
 The write-up
@@ -23,7 +23,7 @@ The Atlantic July 2026
 Is “Daggermouth” the First Bestselling AI Novel?
 “Within a few years AI fiction has gone from slop nobody would buy to a seven-figure deal.”
 theatlantic.com/technology/2026/07
-04
+4
 
 ===== SLIDE 5 =====
 Daggermouth
@@ -33,7 +33,7 @@ Chapter 27 the overlap
 “They collapsed together, a tangle of sweat-slicked limbs and racing hearts.”
 The same sentence is in a self-published ebook by a different author.
 Sources: The Atlantic, July 2026; Chakrabarty et al., arXiv 2607.20349.
-05
+5
 
 ===== SLIDE 6 =====
 What we learn from it
@@ -42,7 +42,7 @@ A fifth of the catalogue, an eighth of the sales.
 12 % of sales.
 10 % of genre bestsellers.
 Chakrabarty et al., arXiv 2607.20349. “Detected” means one tool’s score.
-06
+6
 
 ===== SLIDE 7 =====
 Shy Girl
@@ -50,7 +50,7 @@ The Guardian 20 March 2026
 Hachette pulls horror novel Shy Girl after suspected AI use
 theguardian.com/books/2026/mar/20
 Withdrawn in the UK, cancelled in the US, days before release. It had been self-published first.
-07
+7
 
 ===== SLIDE 8 =====
 The deal
@@ -59,7 +59,7 @@ Early Drafts and Process Notes Prove Little to Nothing About Authors’ AI Use
 janefriedman.com
 An author was dropped by her agent after Penguin Random House UK ran the manuscript through Pangram. Eleven drafts, character notes, plotting plans.
 Sources: Jane Friedman, November 2026; Publishers Marketplace.
-08
+8
 
 ===== SLIDE 9 =====
 Fan fiction
@@ -72,8 +72,10 @@ The Verge July 2026
 The fanfiction community is at war with AI — and itself
 “Fanfic communities have quickly mobilized to publicly name and shame writers whose published works were flagged by the tool.”
 theverge.com/tech/960854
-Sources: The Verge, July 2026; The New York Times, July 2026.
-09
+The New York Times 30 July 2026
+When A.I. Invaded ‘Heated Rivalry’ Fan Fiction, the Meltdown Was Epic
+Sources: The Verge, July 2026; The New York Times, 30 July 2026; 404 Media, 2026.
+9
 
 ===== SLIDE 10 =====
 The prizes
@@ -91,6 +93,20 @@ Sources: Discordia Review; The Guardian; Associated Press. All 2026. These are a
 10
 
 ===== SLIDE 11 =====
+1760
+This already happened once.
+Macpherson
+Macpherson publishes poems he says he translated from a Gaelic epic by Ossian, a blind bard. Europe reads it as a national literature recovered from oral tradition.
+Samuel Johnson asks for the manuscripts. He never gets one.
+Johnson
+“Show me the manuscript.” If the file is there, the question is closed. If it is missing, nothing is closed.
+Malone
+“Show me the anachronism.” Spelling, idiom, dates. Anyone who reads the pages can argue with it.
+The test was whether it sounded like the tradition it claimed. That is a test of style, applied by critics in London to a text from the Highlands.
+Sources: Macpherson, Ossian , 1760–63; Johnson, A Journey to the Western Islands , 1775; Malone, Inquiry , 1796.
+11
+
+===== SLIDE 12 =====
 The uncomfortable version
 Either the tool is right, and a machine won a literary prize.
 Or the tool is wrong, and the jury preferred machine prose to the human prose in front of it.
@@ -99,24 +115,27 @@ Woman of Letters 2026
 Expert judges prefer AI writing
 “If that was true, then it would indicate that AI is now the equal of a skilled human being when it comes to writing fiction and poetry.”
 woman-of-letters.com/p/expert-judges-prefer-ai-writers-over
-11
-
-===== SLIDE 12 =====
-And it will get weirder
-It is going
-to get weirder.
 12
 
 ===== SLIDE 13 =====
+And it will get weirder
+It is going
+to get weirder.
+13
+
+===== SLIDE 14 =====
 The same words
 Twenty thousand stories, eleven words.
 Elias, Mara, Elara, lighthouse, keeper, clockmaker, librarian
 At least one of them in eighty-eight per cent of the stories. Half of all the stories have a lighthouse.
 Rare in published fiction. Rare in the training data. Common in the preference data.
 arXiv 2605.26492 · Hamilton & Mimno, EMNLP 2026
-13
+404 Media 2026
+Chatbots keep telling stories about lighthouse keeper “Elias Thorne”
+404media.co
+14
 
-===== SLIDE 14 =====
+===== SLIDE 15 =====
 The name
 Sixty-two books by a name nobody chose.
 Read Max 2025
@@ -124,24 +143,24 @@ Who is Elara Voss?
 “There are, as of this writing, 62 books credited to an ‘Elara Voss’ available on Amazon.”
 maxread.substack.com
 No birth record under that name, and no book with it before 2023. Ask any model for a character name and the same handful returns.
-14
+15
 
-===== SLIDE 15 =====
+===== SLIDE 16 =====
 The narrowing
 Post-training compresses the range.
 Four checkpoints of one 32B model. The only difference is post-training. Every step flattened thematic movement, emotion and style — and it flattens professional literary fiction most.
 The gap is widest against The New Yorker , narrowest against web fiction.
 Li et al., EMNLP 2026 · 2026.emnlp-main.2433
-15
+16
 
-===== SLIDE 16 =====
+===== SLIDE 17 =====
 What post-training is
 Pretraining read the internet. The model learns to continue any text.
 Post-training show it pairs of answers and say which one a person preferred. It learns to be preferred.
 The cost what gets preferred is the middle: the smooth arc, the familiar name, the emotion that arrives on time.
-16
+17
 
-===== SLIDE 17 =====
+===== SLIDE 18 =====
 Across families
 Different companies, the same names.
 one prompt
@@ -152,21 +171,40 @@ a keeper named Elias
 a clockmaker
 the same three answers
 Sources: Hamilton & Mimno, 2026; Read Max, 2025.
-17
-
-===== SLIDE 18 =====
-What this means
-The market floods at the bottom while the space of stories narrows at the top.
-More books, fewer kinds of book. And the detectors we built to tell them apart are mostly measuring style, against a centre somebody chose.
 18
 
 ===== SLIDE 19 =====
-What I want to study
-How much of the fan fiction is AI-written, and does the narrowing show up in the space of stories?
-A proposal, not a result. The corpus is there, the embedding tools are there, and nobody has measured this.
+What this means
+The market floods at the bottom while the space of stories narrows at the top.
+More books, fewer kinds of book. And the detectors we built to tell them apart are mostly measuring style, against a centre somebody chose.
 19
 
 ===== SLIDE 20 =====
+The readers
+Wired 2026
+‘I Like My Big Rat Wife’: Meet the People Using Chatbots to Write Custom Fiction
+“They know the stories are produced by an AI model, and they don’t care. In fact, that seems to be a big part of the attraction.”
+wired.com/story/chatbot-generated-fiction-i-like-my-big-rat-wife
+20
+
+===== SLIDE 21 =====
+The paper
+A third of half a million conversations.
+⅓ of 500,000 ChatGPT conversations are people writing fiction: stories, role-play, fan fiction, erotica.
+7 % of users do it, and a small group does most of it.
+loops the heaviest ask for variations of the same story for months. The authors call them infinite story demanders.
+They call the result a solipsistic reader-writer: one person writes and reads, in a loop, with a machine.
+arXiv 2606.22748 · Walsh et al.
+Walsh et al., “AI Fiction in the Wild”. OpenAI’s own estimate for fiction prompts alone is 1.4 %, without role-play.
+21
+
+===== SLIDE 22 =====
+What I want to study
+How much of the fan fiction is AI-written, and does the narrowing show up in the space of stories?
+A proposal, not a result. The corpus is there, the embedding tools are there, and nobody has measured this.
+22
+
+===== SLIDE 23 =====
 References
 Everything cited, with the links.
 Chakrabarty, Liu, Ginsburg & Dhillon. “Generative AI floods and dilutes the market for books.” 2026. arxiv.org/abs/2607.20349
@@ -185,4 +223,4 @@ Read Max. “Who is Elara Voss?” 2025. maxread.substack.com/p/who-is-elara-vos
 The Verge. “The fanfiction community is at war with AI — and itself.” July 2026. theverge.com/tech/960854
 Woman of Letters. “Expert judges prefer AI writing.” 2026. woman-of-letters.com
 Images: public domain or CC0; credits in IMAGES.md.
-20
+23
