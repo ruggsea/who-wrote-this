@@ -303,3 +303,36 @@ deck. If the talk has to be cut to thirty minutes, that is what survives.
 | Accusation slide feels unfair | Detector score presented as verdict | State it as an allegation, name who disputes it, give the counter-evidence |
 | Last 15 minutes vanish | Act times not budgeted | Put the clock in the act list, cut an act, not a sentence |
 | Slides read like AI | Defaults: triads, "not X but Y", verdict headers | Declauding pass, then a blind reader |
+
+## 12. Rebranding for a literature seminar (2026-12-08)
+
+The deck had been built in the visual language of the talks (Space Grotesk, cards, stat rows,
+bar charts). It was legible and it was wrong for the room: a lecture for literature students that
+looks like a consulting deck teaches them to read numbers as evidence and to distrust the page.
+
+**What changed, and why.**
+
+| old | new | reason |
+|---|---|---|
+| Space Grotesk display, Inter labels | EB Garamond throughout, mono only for folios and addresses | a book face, not a product face; the room reads Garamond for three years |
+| teal ink `#173033` | warm near-black `#1C1A16`, paper `#F7F2E4` | ink on stock, not a brand palette |
+| coral accent | vermilion `#B4392C` | rubrication, the red a scribe uses for the word that matters |
+| cards with borders and rules | prose in a measured column | nothing on the page should look like a container |
+| stat rows, bar charts, "×19.2" | numbers as sentences: "Books grew nineteen times. Money grew nine." | a chart is an argument by assertion; a sentence can be argued with |
+| footer bar with commentary | a citation line, small, bottom left; folio bottom right | the foot of a page holds the citation and nothing else |
+| 42 slides | 34 | fewer, and each one lighter |
+
+**The rules that came out of it.**
+
+1. No chart on any slide. If a number matters, it goes in a sentence, or alone in Garamond.
+2. Every image is either a pasted slip (journalism), a first page (research), or an engraving
+   (public domain). Nothing decorative.
+3. The foot of the page carries the source. Commentary goes in the notes.
+4. Cutouts must mean something. A manicule means "now you". A silhouette means physiognomy.
+   A type case means the press. If the object has no job, it is out.
+5. No scheduled discussion slides. The lecturer decides when the room talks; one slide of
+   questions exists at the end in case the clock leaves a gap.
+
+**What was kept from the old decks.** The use of public-domain engravings as cutouts, and the
+habit of typesetting evidence as a clipping with its address. Everything else was rebuilt.
+

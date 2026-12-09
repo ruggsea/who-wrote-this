@@ -1,11 +1,11 @@
-# Who wrote this?
+# Machine writing is already in the library
 
 A 90-minute guest lecture for *Generative AI and British Culture* (Master SE in Anglophone
-Cultures, ENM.03572UB, Institut für Anglistik, University of Graz). 45 slides, reveal.js, with
+Cultures, ENM.03572UB, Institut für Anglistik, University of Graz). 34 slides, reveal.js,
 speaker notes on every content slide.
 
-**The argument:** every authenticity test ends up deciding which voices count as real, and that
-decision is the one thing a detector cannot make for us.
+**The argument:** nobody can tell authorship from a text alone, so the decision stays where it
+started, with readers and the institutions that pay them.
 
 ## Open it
 
@@ -15,93 +15,45 @@ python3 -m http.server 8765
 # then http://localhost:8765/
 ```
 
-`F` fullscreen, `S` speaker notes (source, numbers, what to say), `O` grid, `?` all keys.
-The file cannot be opened from disk: the browser will not serve it from `file://`.
+`S` speaker notes, `O` grid, `F` fullscreen. It will not open from `file://`.
 
 ## What is here
 
 | file | what it is |
 |---|---|
-| `index.html` | the deck. One hand-written `<section>` per slide, inline `<style>`, one slider script |
-| `SOURCES.md` | every number on every slide, its provenance, and the claims the lecture deliberately does not make |
-| `METHODS.md` | how the deck was made: house style, rubric, blind-review protocol, failure modes |
-| `IMAGES.md` | every image: what it is, who made it, the licence, where it is used, and how it was treated |
-| `assets/` | the plates and cutouts, all public domain or CC0, all recoloured to the deck ink |
-| `sourcing/` | find, download and treat the images; `provenance.json` is the machine record |
-| `deck-as-projected.md` | the slide text without notes, generated for the blind readers |
-| `out/who_wrote_this.pdf` | 45-page export |
-| `assets/` + `sourcing/` | images and the scripts that make them (see `IMAGES.md`) |
-| `qa/` | slide images at 100 dpi, for visual checks |
-| `export.js` | PDF export (puppeteer-core + Chrome) |
-| `audit.js`, `audit2.js` | layout checks: overflow, clipped text, escaping elements, uneven columns |
-| `vendor/` | reveal.js and the three fonts, vendored so the deck works offline |
+| `index.html` | the deck: one `<section>` per slide, inline CSS, one slider script |
+| `SOURCES.md` | every number and every clipping, with provenance and the claims not made |
+| `IMAGES.md` | every image, its maker, its licence, and where it sits |
+| `METHODS.md` | how the deck was made: brand, rubric, blind review, failure modes |
+| `deck-as-projected.md` | the slide text without the notes, for blind readers |
+| `out/who_wrote_this.pdf` | 34-page export |
+| `assets/`, `sourcing/` | the plates, cutouts, paper pages, and the scripts that make them |
 
-Regenerate the text extract after editing slides (the input to blind review):
+## The six movements
 
-```bash
-python3 extract.py
-```
+| | | slides |
+|---|---|---|
+| | The room's own answers, the passage, the vote, the result | 2–4 |
+| I | It came in from below: the name nobody chose, the seven-figure deal, the loops, the browser skin | 5–9 |
+| II | The scandals: six cases, two institutions, eleven drafts, the Yorùbá tells, 1760 | 10–15 |
+| III | There are four ways to tell: provenance, predictability, classifier, distribution, and the line | 16–21 |
+| IV | Pangram, properly: the tool, and its failures in both directions | 22–24 |
+| V | What it does to us: the burden, the list of tells, the seminar | 25–28 |
+| VI | What I am trying to build: Malone's method, what exists, what does not | 29–31 |
 
-Export a PDF and check every page as an image:
+Then the close, four questions for the room, and the references.
 
-```bash
-node export.js && pdftoppm -jpeg -r 100 out/who_wrote_this.pdf qa/s
-```
+## The design
 
-## The six parts
-
-The order is the one the lecturer asked for: it is already here, then the scandals, then how
-anyone tells, then the tool, then what it does to us, then the research.
-
-| | part | slides | minutes |
-|---|---|---|---|
-| 0 | Blind read, the vote, the result | 2–4 | 8 |
-| I | It came in from below: Kindle, *Daggermouth*, readers, fan fiction | 5–11 | 14 |
-| II | The scandals: six cases, Shy Girl, Granta, eleven drafts, Falade | 12–18 | 17 |
-| III | So how would you tell: the older test, four methods, the evidence, the threshold, the scale | 19–29 | 20 |
-| IV | One company: Pangram, the errors, the humanizers | 30–34 | 11 |
-| V | What it does to us: the burden, the list, the market, the seminar | 35–40 | 12 |
-| VI | What I am trying to build | 41–43 | 8 |
-| | Close and reading | 44–45 | 2 |
-
-Six discussion slides, about three minutes each: after the vote, after fan fiction, after the
-scandals, after the methods, after Pangram, and after the market. They are the parts that
-cannot be delivered from the front.
-
-## The slides are clippings
-
-Most evidence in this deck is a *clipping*: a card with the outlet, the date, the article's own
-headline, one quoted sentence and the address. They are typeset, not screenshots, so the deck
-can be published without reproducing anyone's page. Every address is on the slide. The table of
-all of them is in `SOURCES.md`.
+Cream stock, near-black ink, one vermilion accent, EB Garamond for everything, mono only for
+folios and addresses. No charts: where a number matters it is set as a sentence or a single
+numeral. Evidence is carried as pasted slips (outlet, date, headline, one quoted line, address)
+or as the first page of the paper itself. Engravings are public domain, treated as ink on paper.
 
 ## Before teaching it
 
 1. Read `SOURCES.md`, especially the last section. Do not strengthen a claim under questioning.
-2. Slide 3 names a living author. Say the denial in the same breath as the score.
-3. The CBC prize body stands by its jury. Do not imply a finding of misconduct; there is none.
-4. Slide 32's percentages are drawn, not measured. If a student asks, say so before they do.
-5. Slide 40 is a research plan with no results. Say that plainly.
-
-## Editing
-
-- One message per slide; the heading is the message and ends with a full stop.
-- Body copy under about 25 words. The paragraph goes in the note.
-- Numbers carry a source on the slide and the provenance in the note.
-- Palette in `:root`. Cards are 2px ink on paper; the coral is for the thing being argued.
-- After any edit: `node export.js`, then look at the changed pages in `qa/`, not at the markup.
-
-## Rebuilding an image
-
-```bash
-python3 sourcing/download.py     # re-fetch the originals (cached in sourcing/orig/)
-python3 sourcing/make_assets.py  # plates, cutouts, contact sheet
-node export.js                   # then look at the pages, not the markup
-```
-
-## Known open items
-
-- No literature-side reader has reviewed it yet; four blind readers (cold student, cold technical,
-  hostile, fact-checker) did, and their findings are logged in `METHODS.md` §9.
-- Timing in the table above is a plan, not a measurement. Rehearse against a clock.
-- Slide 25 cites one study as an example of a direction; it is not a survey of the field.
+2. Slide 4 names a living author. Say the denial in the same breath as the score.
+3. The CBC prize body stands by its jury. There is no finding of misconduct.
+4. Slide 21's percentages are drawn, not measured. Say so before a student does.
+5. Slide 31 is a plan with no results. Say that plainly.
