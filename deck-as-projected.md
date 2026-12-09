@@ -158,9 +158,9 @@ Source: Kathleen Schmidt, November 2026, carrying Falade’s essay.
 ===== SLIDE 14 =====
 Part three
 III
-There are four
-ways to tell.
-Cheapest first. None of them answers on its own.
+What a test
+can do.
+Two old ones first, then the four we have now. None of them answers on its own.
 Hooke, Micrographia , 1665.
 
 ===== SLIDE 15 =====
