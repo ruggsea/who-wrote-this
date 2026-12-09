@@ -224,12 +224,26 @@ Walsh et al., “AI Fiction in the Wild”. OpenAI’s own estimate for fiction 
 23
 
 ===== SLIDE 24 =====
-What I want to study
-How much of the fan fiction is AI-written, and does the narrowing show up in the space of stories?
-A proposal, not a result. The corpus is there, the embedding tools are there, and nobody has measured this.
+What the readers want
+The same story, a little different, every night.
+2 % of users account for over 70 % of the fiction chats.
+67 % of a power user’s prompts are near-identical to the last.
+tropes familiar ones, the way genre romance works. A magical scarf, a romance, more dialogue.
+edits 25,000 edit trees: most change the plot, and characters get the most attention.
+“The people who are generating these stories must be finding some value in them. And that’s enough for me to be interested in what they’re doing.”
+Maria Antoniak, Berkeley, October 2026
+ai-fiction-wild.com
+The Garden of Forking Prompts
+Antoniak, Benedict, Walsh & Deshmukh, “The Garden of Forking Prompts”, COLM 2026; talk at Berkeley, October 2026.
 24
 
 ===== SLIDE 25 =====
+What I want to study
+How much of the fan fiction is AI-written, and does the narrowing show up in the space of stories?
+A proposal, not a result. The corpus is there, the embedding tools are there, and nobody has measured this.
+25
+
+===== SLIDE 26 =====
 References
 Everything cited, with the links.
 Chakrabarty, Liu, Ginsburg & Dhillon. “Generative AI floods and dilutes the market for books.” 2026. arxiv.org/abs/2607.20349
@@ -252,4 +266,4 @@ The New York Times. “When A.I. Invaded ‘Heated Rivalry’ Fan Fiction.” 30
 404 Media. “Chatbots Keep Telling Stories About Lighthouse Keeper ‘Elias Thorne’.” 2026. 404media.co
 The New York Times. “Hachette pulls horror novel Shy Girl .” 19 March 2026. nytimes.com/2026/03/19/books
 Images: public domain or CC0; credits in IMAGES.md.
-25
+26
