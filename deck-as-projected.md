@@ -45,10 +45,8 @@ Sources: The Atlantic, July 2026; Chakrabarty et al., arXiv 2607.20349.
 ===== SLIDE 7 =====
 What we learn from it
 A fifth of the catalogue, an eighth of the sales.
-20 % of self-published genre books carry more than a quarter machine text.
-12 % of sales.
-10 % of genre bestsellers.
-Chakrabarty et al., arXiv 2607.20349. “Detected” means one tool’s score.
+Books with machine text are 20 % of the catalogue, 12 % of sales, 11 % of revenue. Books without it: 63 %, 72 %, 73 %.
+Chakrabarty et al., Fig. 1c, arXiv 2607.20349.
 7
 
 ===== SLIDE 8 =====
@@ -185,14 +183,10 @@ The cost what gets preferred is the middle: the smooth arc, the familiar name, t
 ===== SLIDE 20 =====
 Across families
 Different companies, the same names.
-one prompt
-“tell me a story”
-GPT Claude Gemini Llama
-a lighthouse
-a keeper named Elias
-a clockmaker
-the same three answers
-Sources: Hamilton & Mimno, 2026; Read Max, 2025.
+Every dot a story. The red ones are the lighthouse stories, and they are spread across the fan fiction, the anime and the erotica.
+The word “Elias” appears 52.7 times per million in this model’s stories, 2.7 in a corpus of published literature.
+Only 3.8 % of the stories the model met in training left the mark, and that was enough.
+Hamilton & Mimno, Fig. 3 and §5, EMNLP 2026.
 20
 
 ===== SLIDE 21 =====
@@ -223,21 +217,37 @@ Walsh et al., “AI Fiction in the Wild”. OpenAI’s own estimate for fiction 
 23
 
 ===== SLIDE 24 =====
+One reader, three days
+She kept the story, and changed it.
+The same prompt, three times over nine days. Green is what she added, red is what she struck out.
+A magical scarf. School changed to Fresno. A father brought back, then a killer revealed.
+This is what revision looks like when the writer is also the reader, and the machine does the pages.
+Walsh et al., Fig. 1, arXiv 2606.22748.
+24
+
+===== SLIDE 25 =====
 The same dataset, one level down
 Every path at once.
 “In all fiction, when a man is faced with alternatives he chooses one at the expense of the others. In the almost unfathomable Ts’ui Pên, he chooses — simultaneously — all of them.”
 Borges, The Garden of Forking Paths , 1941
 24,291 edit trees from 275,635 story prompts, all of it WildChat. Most edits change the plot; characters get the attention.
 Antoniak, Benedict, Walsh & Deshmukh, COLM 2026
-24
-
-===== SLIDE 25 =====
-What I want to study
-How much of the fan fiction is AI-written, and does the narrowing show up in the space of stories?
-A proposal, not a result. The corpus is there, the embedding tools are there, and nobody has measured this.
 25
 
 ===== SLIDE 26 =====
+The same measurement, drawn
+Each training stage pushes the peak left.
+Per-continuation variety of topic jumps. Human mean 0.104; base 0.096; SFT 0.089; DPO and RLVR 0.081. The distribution narrows at every stage, and moves away from the human one.
+Li et al., Fig. 2b, EMNLP 2026.
+26
+
+===== SLIDE 27 =====
+What I want to study
+How much of the fan fiction is AI-written, and does the narrowing show up in the space of stories?
+A proposal, not a result. The corpus is there, the embedding tools are there, and nobody has measured this.
+27
+
+===== SLIDE 28 =====
 References
 Everything cited, with the links.
 Chakrabarty, Liu, Ginsburg & Dhillon. “Generative AI floods and dilutes the market for books.” 2026. arxiv.org/abs/2607.20349
@@ -260,4 +270,4 @@ The New York Times. “When A.I. Invaded ‘Heated Rivalry’ Fan Fiction.” 30
 404 Media. “Chatbots Keep Telling Stories About Lighthouse Keeper ‘Elias Thorne’.” 2026. 404media.co
 The New York Times. “Hachette pulls horror novel Shy Girl .” 19 March 2026. nytimes.com/2026/03/19/books
 Images: public domain or CC0; credits in IMAGES.md.
-26
+28

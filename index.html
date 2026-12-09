@@ -33,6 +33,8 @@ body{background:var(--paper)}
 .paper{background:#fff;padding:7px;border:1px solid rgba(28,26,22,.45);box-shadow:8px 10px 0 rgba(28,26,22,.10)}
 .paper img{display:block;width:100%;height:auto}
 .paper .ref{font:12px var(--mono);color:var(--faded);margin-top:6px}
+.figure img{display:block;width:100%;height:auto;max-height:560px;object-fit:contain;background:#fff}
+.figure{background:#fff;padding:14px;border:1px solid rgba(28,26,22,.45);box-shadow:8px 10px 0 rgba(28,26,22,.10)}
 
 /* a pasted slip */
 .slip{background:var(--cream);border:1px solid rgba(28,26,22,.5);padding:18px 20px 14px;position:relative;
@@ -194,15 +196,14 @@ dl.q dd{margin:0}
 <section>
   <div class="wrap">
     <div class="rhead">What we learn from it</div>
-    <h2 style="margin-bottom:26px">A fifth of the catalogue, an eighth of the sales.</h2>
+    <h2 style="margin-bottom:22px">A fifth of the catalogue, an eighth of the sales.</h2>
     <div class="stage">
-      <dl class="q" style="font-size:28px;gap:22px 40px;max-width:1150px">
-        <dt>20 %</dt><dd>of self-published genre books carry more than a quarter machine text.</dd>
-        <dt>12 %</dt><dd>of sales.</dd>
-        <dt>10 %</dt><dd>of genre bestsellers.</dd>
-      </dl>
+      <div class="figure">
+        <img src="assets/figures/chak-fig1c.png" alt="Panel C of Figure 1: the share of books, sales and revenue held by each band, over the launch window">
+        <p class="cap" style="margin-top:10px">Books with machine text are 20 % of the catalogue, 12 % of sales, 11 % of revenue. Books without it: 63 %, 72 %, 73 %.</p>
+      </div>
     </div>
-    <div class="cite">Chakrabarty et al., arXiv 2607.20349. “Detected” means one tool’s score.</div>
+    <div class="cite">Chakrabarty et al., Fig. 1c, arXiv 2607.20349.</div>
     <div class="folio">7</div>
     <aside class="notes">
       <p>The point is not that AI sells badly. It is that a fifth of the catalogue exists and it takes an eighth of the money, and the top of the list is not immune.</p>
@@ -553,27 +554,20 @@ dl.q dd{margin:0}
 <section>
   <div class="wrap">
     <div class="rhead">Across families</div>
-    <h2 style="margin-bottom:20px">Different companies, the same names.</h2>
+    <h2 style="margin-bottom:18px">Different companies, the same names.</h2>
     <div class="stage">
-      <svg viewBox="0 0 1180 300" style="width:100%;height:300px">
-        <text x="10" y="30" font-size="19" style="fill:#6E6A5E">one prompt</text>
-        <g stroke="#8C8574" stroke-width="1.5" fill="none">
-          <path d="M300 96 L420 40"/><path d="M300 96 L420 116"/><path d="M300 96 L420 190"/><path d="M300 96 L420 262"/>
-        </g>
-        <text x="10" y="102" font-size="22">“tell me a story”</text>
-        <g font-size="19">
-          <text x="436" y="46">GPT</text><text x="436" y="122">Claude</text><text x="436" y="196">Gemini</text><text x="436" y="268">Llama</text>
-        </g>
-        <g stroke="#B4392C" stroke-width="1.4" fill="none">
-          <path d="M540 40 L840 150"/><path d="M540 116 L840 160"/><path d="M540 190 L840 176"/><path d="M540 262 L840 192"/>
-        </g>
-        <text x="866" y="132" font-size="18" style="fill:#B4392C">a lighthouse</text>
-        <text x="866" y="164" font-size="18" style="fill:#B4392C">a keeper named Elias</text>
-        <text x="866" y="196" font-size="18" style="fill:#B4392C">a clockmaker</text>
-        <text x="866" y="232" font-size="15" style="fill:#6E6A5E">the same three answers</text>
-      </svg>
+      <div style="display:grid;grid-template-columns:500px 1fr;gap:48px;width:100%;align-items:center">
+        <div class="figure">
+          <img src="assets/figures/hm-fig3.png" alt="t-SNE of topic model over all stories: the lighthouse stories in red, spread across many topics">
+          <p class="cap" style="margin-top:10px">Every dot a story. The red ones are the lighthouse stories, and they are spread across the fan fiction, the anime and the erotica.</p>
+        </div>
+        <div>
+          <p class="line sm">The word “Elias” appears 52.7 times per million in this model’s stories, 2.7 in a corpus of published literature.</p>
+          <p class="line sm" style="margin-top:16px">Only 3.8 % of the stories the model met in training left the mark, and that was enough.</p>
+        </div>
+      </div>
     </div>
-    <div class="cite">Sources: Hamilton &amp; Mimno, 2026; Read Max, 2025.</div>
+    <div class="cite">Hamilton &amp; Mimno, Fig. 3 and §5, EMNLP 2026.</div>
     <div class="folio">20</div>
     <aside class="notes">
       <p>The point the room usually misses: this is not one company's quirk. Four different models, four different training runs, the same names. That is what a shared preference distribution looks like.</p>
@@ -654,6 +648,32 @@ dl.q dd{margin:0}
   </div>
 </section>
 
+<!-- walsh figure -->
+<section>
+  <div class="wrap">
+    <div class="rhead">One reader, three days</div>
+    <h2 style="margin-bottom:16px;max-width:900px">She kept the story, and changed it.</h2>
+    <div class="stage">
+      <div style="display:grid;grid-template-columns:640px 1fr;gap:48px;width:100%;align-items:center">
+        <div class="figure">
+          <img src="assets/figures/walsh-fig1.png" alt="Figure 1: one WildChat user revising the same Meredith Lexington prompt over days, additions in green and deletions struck in red">
+        </div>
+        <div>
+          <p class="line sm">The same prompt, three times over nine days. Green is what she added, red is what she struck out.</p>
+          <p class="line sm" style="margin-top:16px">A magical scarf. School changed to Fresno. A father brought back, then a killer revealed.</p>
+          <p class="line sm" style="margin-top:16px">This is what revision looks like when the writer is also the reader, and the machine does the pages.</p>
+        </div>
+      </div>
+    </div>
+    <div class="cite">Walsh et al., Fig. 1, arXiv 2606.22748.</div>
+    <div class="folio">24</div>
+    <aside class="notes">
+      <p>The most human object in the deck: a real reader revising a real prompt, with the edits marked. Let the room read the green and red for a moment before you say anything.</p>
+      <p>The caption in the paper says the figure represents a sample of more than thirty similar conversations.</p>
+    </aside>
+  </div>
+</section>
+
 <!-- forking prompts -->
 <section>
   <div class="wrap">
@@ -674,11 +694,30 @@ dl.q dd{margin:0}
         </div>
       </div>
     </div>
-    <div class="folio">24</div>
+    <div class="folio">25</div>
     <aside class="notes">
       <p>Make the link explicit: both papers are built on WildChat. The first asks what is in it, the second asks how people move through it.</p>
       <p>The Borges is not decoration. Antoniak's point is that a chat window is a forking garden: the user can keep every version, and the one they keep is a choice among all the paths. That is the structure of the archive the next slide's proposal studies.</p>
       <p>The edit trees are the empirical version: 25,000 trees, most edits changing the plot, characters getting the attention.</p>
+    </aside>
+  </div>
+</section>
+
+<!-- li figure -->
+<section>
+  <div class="wrap">
+    <div class="rhead">The same measurement, drawn</div>
+    <h2 style="margin-bottom:16px;max-width:900px">Each training stage pushes the peak left.</h2>
+    <div class="stage">
+      <div class="figure" style="width:100%">
+        <img src="assets/figures/li-fig2b.png" alt="Panel B of Figure 2: density of per-continuation topic-jump variation, narrowing and shifting left from human to base to SFT, DPO and RLVR">
+        <p class="cap" style="margin-top:10px">Per-continuation variety of topic jumps. Human mean 0.104; base 0.096; SFT 0.089; DPO and RLVR 0.081. The distribution narrows at every stage, and moves away from the human one.</p>
+      </div>
+    </div>
+    <div class="cite">Li et al., Fig. 2b, EMNLP 2026.</div>
+    <div class="folio">26</div>
+    <aside class="notes">
+      <p>Point at the means on the right: 0.104, 0.096, 0.089, 0.081. Four numbers and the same movement, which is what "the space of stories narrows" looks like when you measure it.</p>
     </aside>
   </div>
 </section>
@@ -693,7 +732,7 @@ dl.q dd{margin:0}
         <p class="line sm" style="margin-top:34px;color:var(--faded)">A proposal, not a result. The corpus is there, the embedding tools are there, and nobody has measured this.</p>
       </div>
     </div>
-    <div class="folio">25</div>
+    <div class="folio">27</div>
     <aside class="notes">
       <p>Say plainly that this is a proposal. The room is the right room for it: the corpus is fan fiction, the question is literary, and the method is measurement.</p>
       <p>If someone asks how: separate the archive by detector score, embed the stories, and compare the spread of the two distributions. The interesting result would be that the AI-written stories occupy less of the space.</p>
@@ -730,7 +769,7 @@ dl.q dd{margin:0}
       </div>
     </div>
     <div class="cite">Images: public domain or CC0; credits in IMAGES.md.</div>
-    <div class="folio">26</div>
+    <div class="folio">28</div>
     <aside class="notes">
       <p>Leave it up during questions.</p>
     </aside>
