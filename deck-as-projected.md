@@ -224,17 +224,15 @@ Walsh et al., “AI Fiction in the Wild”. OpenAI’s own estimate for fiction 
 23
 
 ===== SLIDE 24 =====
-What the readers want
-The same story, a little different, every night.
-2 % of users account for over 70 % of the fiction chats.
+The same dataset, one level down
+Every path at once.
+“In all fiction, when a man is faced with alternatives he chooses one at the expense of the others. In the almost unfathomable Ts’ui Pên, he chooses — simultaneously — all of them.”
+Borges, The Garden of Forking Paths , 1941
+24,291 edit trees, from 275,635 story prompts, all of it WildChat.
 67 % of a power user’s prompts are near-identical to the last.
-tropes familiar ones, the way genre romance works. A magical scarf, a romance, more dialogue.
-edits 25,000 edit trees: most change the plot, and characters get the most attention.
-“The people who are generating these stories must be finding some value in them. And that’s enough for me to be interested in what they’re doing.”
-Maria Antoniak, Berkeley, October 2026
-ai-fiction-wild.com
-The Garden of Forking Prompts
-Antoniak, Benedict, Walsh & Deshmukh, “The Garden of Forking Prompts”, COLM 2026; talk at Berkeley, October 2026.
+plot most edits change it; characters get the most attention.
+Antoniak, Benedict, Walsh & Deshmukh, COLM 2026
+Same corpus as the previous slide: WildChat. ai-fiction-wild.com
 24
 
 ===== SLIDE 25 =====
