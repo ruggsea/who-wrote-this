@@ -183,51 +183,64 @@ Hamilton & Mimno, Table 1, EMNLP 2026.
 ===== SLIDE 20 =====
 Across families
 Different companies, the same names.
-Every dot a story, clustered by topic.
-Four models, four separate training runs, and the same names at the top of the list in each: Elias, Elara, lighthouse, keeper.
-“Elias” appears 52.7 times per million in the model’s stories, 2.7 in a corpus of published literature.
-Only 3.8 % of the stories it met in training carried the mark, and that was enough.
-Hamilton & Mimno, Fig. 3, Table 1 and §5, EMNLP 2026.
+one prompt
+“tell me a story”
+GPT Claude
+Gemini Llama
+a lighthouse
+a keeper named Elias
+a clockmaker
+the same three answers
+Hamilton & Mimno, Table 1 and §5, EMNLP 2026; Read Max, 2025.
 20
 
 ===== SLIDE 21 =====
+Across families, measured
+The same words, nine hundred times too often.
+Every dot a story, clustered by topic.
+“Elias” appears 52.7 times per million in the model’s stories, 2.7 in a corpus of published literature.
+Only 3.8 % of the stories it met in training carried the mark, and that was enough.
+Hamilton & Mimno, Fig. 3 and §5, EMNLP 2026.
+21
+
+===== SLIDE 22 =====
 The narrowing
 Post-training compresses the range.
 Four checkpoints of one 32B model. The only difference is post-training. Every step flattened thematic movement, emotion and style — and it flattens professional literary fiction most.
 The gap is widest against The New Yorker , narrowest against web fiction.
 Li et al., EMNLP 2026 · 2026.emnlp-main.2433
-21
+22
 
-===== SLIDE 22 =====
+===== SLIDE 23 =====
 The same measurement, drawn
 Each training stage pushes the peak left.
 Mean values 0.104, 0.096, 0.089, 0.081. Each stage makes the topic jumps smaller and more uniform.
 Li et al., Fig. 2b, EMNLP 2026.
-22
+23
 
-===== SLIDE 23 =====
+===== SLIDE 24 =====
 The mechanism
 What post-training is.
 Pretraining read the internet. The model learns to continue any text.
 Post-training show it pairs of answers and say which one a person preferred. It learns to be preferred.
 The cost what gets preferred is the middle: the smooth arc, the familiar name, the emotion that arrives on time.
-23
-
-===== SLIDE 24 =====
-What this means
-The market floods at the bottom while the space of stories narrows at the top.
-More books, fewer kinds of book. And the detectors we built to tell them apart are mostly measuring style, against a centre somebody chose.
 24
 
 ===== SLIDE 25 =====
+What this means
+The market floods at the bottom while the space of stories narrows at the top.
+More books, fewer kinds of book. And the detectors we built to tell them apart are mostly measuring style, against a centre somebody chose.
+25
+
+===== SLIDE 26 =====
 The readers
 Wired 2026
 ‘I Like My Big Rat Wife’: Meet the People Using Chatbots to Write Custom Fiction
 “They know the stories are produced by an AI model, and they don’t care. In fact, that seems to be a big part of the attraction.”
 wired.com/story/chatbot-generated-fiction-i-like-my-big-rat-wife
-25
+26
 
-===== SLIDE 26 =====
+===== SLIDE 27 =====
 The paper
 A third of half a million conversations.
 ⅓ of 500,000 ChatGPT conversations are people writing fiction: stories, role-play, fan fiction, erotica.
@@ -238,42 +251,49 @@ Browse the stories yourself:
 ai-fiction-wild.com
 arXiv 2606.22748 · Walsh et al.
 Walsh et al., “AI Fiction in the Wild”. OpenAI’s own estimate for fiction prompts alone is 1.4 %, without role-play.
-26
+27
 
-===== SLIDE 27 =====
+===== SLIDE 28 =====
 One reader, three days
 She kept the story, and changed it.
 One writer’s edits to the same prompt over nine days.
 A magical scarf. School changed to Fresno. A father brought back, then a killer revealed.
 This is what revision looks like when the writer is also the reader, and the machine does the pages.
 Walsh et al., Fig. 1, arXiv 2606.22748.
-27
+28
 
-===== SLIDE 28 =====
+===== SLIDE 29 =====
 The scale
 ⅓
 of half a million conversations are people writing fiction.
 2 %
 of the users account for over 70 % of it.
 Walsh et al., arXiv 2606.22748.
-28
+29
 
-===== SLIDE 29 =====
+===== SLIDE 30 =====
 The same dataset, one level down
 Every path at once.
 “In all fiction, when a man is faced with alternatives he chooses one at the expense of the others. In the almost unfathomable Ts’ui Pên, he chooses — simultaneously — all of them.”
 Borges, The Garden of Forking Paths , 1941
 24,291 edit trees from 275,635 story prompts, all of it WildChat. Most edits change the plot; characters get the attention.
 Antoniak, Benedict, Walsh & Deshmukh, COLM 2026
-29
-
-===== SLIDE 30 =====
-What I want to study
-How much of the fan fiction is AI-written, and does the narrowing show up in the space of stories?
-A proposal, not a result. The corpus is there, the embedding tools are there, and nobody has measured this.
 30
 
 ===== SLIDE 31 =====
+What the edits are made of
+The words people use to steer a story.
+Five things people edit: the setting, the instruction to the model, a character, the dialogue, the wording. The words each target attracts.
+Antoniak, Benedict, Walsh & Deshmukh, Table 2, COLM 2026.
+31
+
+===== SLIDE 32 =====
+What I want to study
+How much of the fan fiction is AI-written, and does the narrowing show up in the space of stories?
+A proposal, not a result. The corpus is there, the embedding tools are there, and nobody has measured this.
+32
+
+===== SLIDE 33 =====
 References
 Everything cited, with the links.
 Chakrabarty, Liu, Ginsburg & Dhillon. “Generative AI floods and dilutes the market for books.” 2026. arxiv.org/abs/2607.20349
@@ -296,4 +316,4 @@ The New York Times. “When A.I. Invaded ‘Heated Rivalry’ Fan Fiction.” 30
 404 Media. “Chatbots Keep Telling Stories About Lighthouse Keeper ‘Elias Thorne’.” 2026. 404media.co
 The New York Times. “Hachette pulls horror novel Shy Girl .” 19 March 2026. nytimes.com/2026/03/19/books
 Images: public domain or CC0; credits in IMAGES.md.
-31
+33

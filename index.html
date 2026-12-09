@@ -331,6 +331,7 @@ html.print-pdf .paper,html.print-pdf .slip,html.print-pdf .figure{animation:none
     </aside>
   </div>
 <img class="sticker" src="assets/paper/stamp.png" alt="" style="position:absolute;right:60px;bottom:96px;width:190px;transform:rotate(-8deg);opacity:.92">
+  <img class="sticker" src="assets/cutouts/laurel.png" alt="" style="position:absolute;right:64px;bottom:104px;width:150px;opacity:.9">
   </section>
 
 <!-- 1760 -->
@@ -463,7 +464,8 @@ html.print-pdf .paper,html.print-pdf .slip,html.print-pdf .figure{animation:none
       <p>Both branches of the dilemma are bad news: a machine can win, or the judges cannot tell.</p>
     </aside>
   </div>
-</section>
+<img class="sticker" src="assets/cutouts/scales.png" alt="" style="position:absolute;right:70px;bottom:110px;width:132px;opacity:.9">
+  </section>
 
 
 <!-- 12 it gets weirder -->
@@ -562,11 +564,44 @@ html.print-pdf .paper,html.print-pdf .slip,html.print-pdf .figure{animation:none
   </div>
 </section>
 
-<!-- 18 across families -->
+<!-- across families: the diagram -->
 <section>
   <div class="wrap">
     <div class="rhead">Across families</div>
     <h2 style="margin-bottom:18px">Different companies, the same names.</h2>
+    <div class="stage">
+      <svg viewBox="0 0 1180 320" style="width:100%;height:320px">
+        <text x="8" y="38" font-size="18" style="fill:#6E6A5E">one prompt</text>
+        <text x="8" y="112" font-size="23">“tell me a story”</text>
+        <g stroke="#8C8574" stroke-width="1.5" fill="none">
+          <path d="M300 104 L430 46"/><path d="M300 104 L430 124"/><path d="M300 104 L430 200"/><path d="M300 104 L430 272"/>
+        </g>
+        <g font-size="20">
+          <text x="446" y="52">GPT</text><text x="446" y="130">Claude</text>
+          <text x="446" y="206">Gemini</text><text x="446" y="278">Llama</text>
+        </g>
+        <g stroke="#B4392C" stroke-width="1.4" fill="none">
+          <path d="M552 46 L846 156"/><path d="M552 124 L846 168"/><path d="M552 200 L846 184"/><path d="M552 272 L846 200"/>
+        </g>
+        <text x="874" y="136" font-size="19" style="fill:#B4392C">a lighthouse</text>
+        <text x="874" y="170" font-size="19" style="fill:#B4392C">a keeper named Elias</text>
+        <text x="874" y="204" font-size="19" style="fill:#B4392C">a clockmaker</text>
+        <text x="874" y="242" font-size="15" style="fill:#6E6A5E">the same three answers</text>
+      </svg>
+    </div>
+    <div class="cite">Hamilton &amp; Mimno, Table 1 and §5, EMNLP 2026; Read Max, 2025.</div>
+    <div class="folio">20</div>
+    <aside class="notes">
+      <p>This is the point the room usually misses: not one company's quirk. Four models, four training runs, the same handful of names at the top of each.</p>
+    </aside>
+  </div>
+</section>
+
+<!-- across families: the map -->
+<section>
+  <div class="wrap">
+    <div class="rhead">Across families, measured</div>
+    <h2 style="margin-bottom:16px">The same words, nine hundred times too often.</h2>
     <div class="stage">
       <div style="display:grid;grid-template-columns:520px 1fr;gap:52px;width:100%;align-items:center">
         <div class="figure">
@@ -574,16 +609,14 @@ html.print-pdf .paper,html.print-pdf .slip,html.print-pdf .figure{animation:none
           <p class="cap" style="margin-top:10px">Every dot a story, clustered by topic.</p>
         </div>
         <div>
-          <p class="line sm">Four models, four separate training runs, and the same names at the top of the list in each: Elias, Elara, lighthouse, keeper.</p>
-          <p class="line sm" style="margin-top:16px">“Elias” appears 52.7 times per million in the model’s stories, 2.7 in a corpus of published literature.</p>
+          <p class="line sm">“Elias” appears 52.7 times per million in the model’s stories, 2.7 in a corpus of published literature.</p>
           <p class="line sm" style="margin-top:16px">Only 3.8 % of the stories it met in training carried the mark, and that was enough.</p>
         </div>
       </div>
     </div>
-    <div class="cite">Hamilton &amp; Mimno, Fig. 3, Table 1 and §5, EMNLP 2026.</div>
-    <div class="folio">20</div>
+    <div class="cite">Hamilton &amp; Mimno, Fig. 3 and §5, EMNLP 2026.</div>
+    <div class="folio">21</div>
     <aside class="notes">
-      <p>The point the room usually misses: this is not one company's quirk. Different models, different training runs, the same handful of names — that is what a shared preference distribution looks like.</p>
       <p>The 3.8 % is the surprising number: a tiny share of the training corpus bends the whole output.</p>
     </aside>
   </div>
@@ -606,7 +639,7 @@ html.print-pdf .paper,html.print-pdf .slip,html.print-pdf .figure{animation:none
         </div>
       </div>
     </div>
-    <div class="folio">21</div>
+    <div class="folio">22</div>
     <aside class="notes">
       <p>The design is the elegant part: one model family, four checkpoints, identical pretraining, so any difference is post-training.</p>
       <p>Preference training rewards what a rater prefers, and raters prefer the middle. That is the mechanism behind the eleven words and behind the flattened arcs.</p>
@@ -626,7 +659,7 @@ html.print-pdf .paper,html.print-pdf .slip,html.print-pdf .figure{animation:none
       </div>
     </div>
     <div class="cite">Li et al., Fig. 2b, EMNLP 2026.</div>
-    <div class="folio">22</div>
+    <div class="folio">23</div>
     <aside class="notes">
       <p>Point at the means on the right: 0.104, 0.096, 0.089, 0.081. Four numbers and the same movement, which is what "the space of stories narrows" looks like when you measure it.</p>
     </aside>
@@ -648,7 +681,7 @@ html.print-pdf .paper,html.print-pdf .slip,html.print-pdf .figure{animation:none
         </dl>
       </div>
     </div>
-    <div class="folio">23</div>
+    <div class="folio">24</div>
     <aside class="notes">
       <p>Three lines, no maths. The room needs the second line only, and the third is the one that matters for literature.</p>
       <p>If asked for more: SFT on demonstrations, then a reward model from comparisons, then RL against that reward. All three push toward the preferred continuation.</p>
@@ -668,7 +701,7 @@ html.print-pdf .paper,html.print-pdf .slip,html.print-pdf .figure{animation:none
         <p style="font-size:26px;color:var(--faded)">More books, fewer kinds of book. And the detectors we built to tell them apart are mostly measuring style, against a centre somebody chose.</p>
       </blockquote>
     </div>
-    <div class="folio">24</div>
+    <div class="folio">25</div>
     <aside class="notes">
       <p>This is the sentence the lecture exists to deliver. Everything before it is evidence; everything after is what to do about it.</p>
       <p>For a literature department the consequence is direct: if the space of stories narrows, the training data of the next model narrows with it.</p>
@@ -689,7 +722,7 @@ html.print-pdf .paper,html.print-pdf .slip,html.print-pdf .figure{animation:none
         <div class="link">wired.com/story/chatbot-generated-fiction-i-like-my-big-rat-wife</div>
       </div>
     </div>
-    <div class="folio">25</div>
+    <div class="folio">26</div>
     <aside class="notes">
       <p>The report, before the research. The piece follows people who spend hours a night generating fiction with a model: role-play, erotica, fan fiction, the same world night after night.</p>
       <p>Read the quote aloud. It is the sentence the next slide measures.</p>
@@ -722,7 +755,7 @@ html.print-pdf .paper,html.print-pdf .slip,html.print-pdf .figure{animation:none
       </div>
     </div>
     <div class="cite">Walsh et al., “AI Fiction in the Wild”. OpenAI’s own estimate for fiction prompts alone is 1.4 %, without role-play.</div>
-    <div class="folio">26</div>
+    <div class="folio">27</div>
     <aside class="notes">
       <p>The news piece is the anecdote; this is the measurement. WildChat, anonymised, half a million English conversations.</p>
       <p>Be honest about the sample: these users agreed to publish their prompts, so it is not the population. OpenAI's NBER figure for fiction prompts alone is 1.4 %, without role-play. The direction is not in doubt; the size is.</p>
@@ -749,7 +782,7 @@ html.print-pdf .paper,html.print-pdf .slip,html.print-pdf .figure{animation:none
       </div>
     </div>
     <div class="cite">Walsh et al., Fig. 1, arXiv 2606.22748.</div>
-    <div class="folio">27</div>
+    <div class="folio">28</div>
     <aside class="notes">
       <p>The most human object in the deck: a real reader revising a real prompt, with the edits marked. Let the room read the green and red for a moment before you say anything.</p>
       <p>The caption in the paper says the figure represents a sample of more than thirty similar conversations.</p>
@@ -770,7 +803,7 @@ html.print-pdf .paper,html.print-pdf .slip,html.print-pdf .figure{animation:none
       </div>
     </div>
     <div class="cite">Walsh et al., arXiv 2606.22748.</div>
-    <div class="folio">28</div>
+    <div class="folio">29</div>
     <aside class="notes">
       <p>Two numbers, no chart. The point is the shape: a huge amount of fiction writing, done by very few people, very often.</p>
     </aside>
@@ -797,7 +830,7 @@ html.print-pdf .paper,html.print-pdf .slip,html.print-pdf .figure{animation:none
         </div>
       </div>
     </div>
-    <div class="folio">29</div>
+    <div class="folio">30</div>
     <aside class="notes">
       <p>Make the link explicit: both papers are built on WildChat. The first asks what is in it, the second asks how people move through it.</p>
       <p>The Borges is not decoration. Antoniak's point is that a chat window is a forking garden: the user can keep every version, and the one they keep is a choice among all the paths. That is the structure of the archive the next slide's proposal studies.</p>
@@ -805,6 +838,28 @@ html.print-pdf .paper,html.print-pdf .slip,html.print-pdf .figure{animation:none
     </aside>
   </div>
 </section>
+
+<!-- forking table 2 -->
+<section>
+  <div class="wrap">
+    <div class="rhead">What the edits are made of</div>
+    <h2 style="margin-bottom:16px">The words people use to steer a story.</h2>
+    <div class="stage">
+      <div class="figure" style="width:100%">
+        <img src="assets/figures/fork-table2.png" alt="Table 2: the top words selected by mutual information for five edit targets — setting, model instructions, character description, dialogue, wording">
+        <p class="cap" style="margin-top:10px">Five things people edit: the setting, the instruction to the model, a character, the dialogue, the wording. The words each target attracts.</p>
+      </div>
+    </div>
+    <div class="cite">Antoniak, Benedict, Walsh &amp; Deshmukh, Table 2, COLM 2026.</div>
+    <div class="folio">31</div>
+    <aside class="notes">
+      <p>Read a few words aloud: apartment, forest, innocent, confident, contractions, said. This is what steering a story looks like in vocabulary terms.</p>
+      <p>The point for a literature room: the edits cluster by intent, and the intent is recognisably craft — setting, character, dialogue, wording.</p>
+    </aside>
+  </div>
+</section>
+
+
 
 
 
@@ -818,13 +873,14 @@ html.print-pdf .paper,html.print-pdf .slip,html.print-pdf .figure{animation:none
         <p class="line sm" style="margin-top:34px;color:var(--faded)">A proposal, not a result. The corpus is there, the embedding tools are there, and nobody has measured this.</p>
       </div>
     </div>
-    <div class="folio">30</div>
+    <div class="folio">32</div>
     <aside class="notes">
       <p>Say plainly that this is a proposal. The room is the right room for it: the corpus is fan fiction, the question is literary, and the method is measurement.</p>
       <p>If someone asks how: separate the archive by detector score, embed the stories, and compare the spread of the two distributions. The interesting result would be that the AI-written stories occupy less of the space.</p>
     </aside>
   </div>
-</section>
+<img class="sticker" src="assets/cutouts/quill.png" alt="" style="position:absolute;right:66px;bottom:104px;width:150px;opacity:.92">
+  </section>
 
 <!-- 20 references -->
 <section>
@@ -855,12 +911,13 @@ html.print-pdf .paper,html.print-pdf .slip,html.print-pdf .figure{animation:none
       </div>
     </div>
     <div class="cite">Images: public domain or CC0; credits in IMAGES.md.</div>
-    <div class="folio">31</div>
+    <div class="folio">33</div>
     <aside class="notes">
       <p>Leave it up during questions.</p>
     </aside>
   </div>
-</section>
+<img class="sticker" src="assets/cutouts/owl.png" alt="" style="position:absolute;right:60px;bottom:96px;width:120px;opacity:.85">
+  </section>
 
 </div></div>
 <script src="vendor/reveal/reveal.js"></script>
