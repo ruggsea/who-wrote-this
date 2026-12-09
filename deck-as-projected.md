@@ -45,7 +45,7 @@ Sources: The Atlantic, July 2026; Chakrabarty et al., arXiv 2607.20349.
 ===== SLIDE 7 =====
 What we learn from it
 A fifth of the catalogue, an eighth of the sales.
-Books with machine text are 20 % of the catalogue, 12 % of sales, 11 % of revenue. Books without it: 63 %, 72 %, 73 %.
+Books without machine text are 63 % of titles and 72 % of sales. Books with it: 20 % of titles, 12 % of sales.
 Chakrabarty et al., Fig. 1c, arXiv 2607.20349.
 7
 
@@ -183,7 +183,7 @@ The cost what gets preferred is the middle: the smooth arc, the familiar name, t
 ===== SLIDE 20 =====
 Across families
 Different companies, the same names.
-Every dot a story. The red ones are the lighthouse stories, and they are spread across the fan fiction, the anime and the erotica.
+Every dot a story, clustered by topic. Click: the lighthouse stories, in red.
 The word “Elias” appears 52.7 times per million in this model’s stories, 2.7 in a corpus of published literature.
 Only 3.8 % of the stories the model met in training left the mark, and that was enough.
 Hamilton & Mimno, Fig. 3 and §5, EMNLP 2026.
@@ -219,7 +219,7 @@ Walsh et al., “AI Fiction in the Wild”. OpenAI’s own estimate for fiction 
 ===== SLIDE 24 =====
 One reader, three days
 She kept the story, and changed it.
-The same prompt, three times over nine days. Green is what she added, red is what she struck out.
+One writer’s edits to the same prompt over nine days.
 A magical scarf. School changed to Fresno. A father brought back, then a killer revealed.
 This is what revision looks like when the writer is also the reader, and the machine does the pages.
 Walsh et al., Fig. 1, arXiv 2606.22748.
@@ -237,7 +237,7 @@ Antoniak, Benedict, Walsh & Deshmukh, COLM 2026
 ===== SLIDE 26 =====
 The same measurement, drawn
 Each training stage pushes the peak left.
-Per-continuation variety of topic jumps. Human mean 0.104; base 0.096; SFT 0.089; DPO and RLVR 0.081. The distribution narrows at every stage, and moves away from the human one.
+Mean values 0.104, 0.096, 0.089, 0.081. Each stage makes the topic jumps smaller and more uniform.
 Li et al., Fig. 2b, EMNLP 2026.
 26
 
