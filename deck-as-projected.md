@@ -118,12 +118,35 @@ woman-of-letters.com/p/expert-judges-prefer-ai-writers-over
 12
 
 ===== SLIDE 13 =====
-And it will get weirder
-It is going
-to get weirder.
+Pangram
+Almost perfect.
+1 in 24,000 human texts wrongly flagged.
+3 in 1,000 machine texts missed. One in seventy, if you ask the chief executive.
+0.9916 AUROC, on the company’s own benchmark.
+On its own terms it is the best instrument we have.
+arXiv 2607.27183 · Pangram Labs
+Pangram 4 technical report, 2026. The benchmark is the company’s.
 13
 
 ===== SLIDE 14 =====
+Pangram
+And not interpretable.
+It labels a manuscript word by word: human, assisted, generated. It can point at the span that looks machine-written.
+It cannot say why. The company’s own word for the internals is “pretty uninterpretable”.
+The Atlantic May 2026
+America Has a Pangram Problem
+“A detector that is mostly reliable might in some ways be more dangerous than a broken one.”
+theatlantic.com/technology/2026/05/pangram-ai-detection-accuracy
+The Atlantic, May 2026; Pangram 4 technical report, 2026.
+14
+
+===== SLIDE 15 =====
+And it will get weirder
+It is going
+to get weirder.
+15
+
+===== SLIDE 16 =====
 The same words
 Twenty thousand stories, eleven words.
 Elias, Mara, Elara, lighthouse, keeper, clockmaker, librarian
@@ -133,9 +156,9 @@ arXiv 2605.26492 · Hamilton & Mimno, EMNLP 2026
 404 Media 2026
 Chatbots keep telling stories about lighthouse keeper “Elias Thorne”
 404media.co
-14
+16
 
-===== SLIDE 15 =====
+===== SLIDE 17 =====
 The name
 Sixty-two books by a name nobody chose.
 Read Max 2025
@@ -143,24 +166,24 @@ Who is Elara Voss?
 “There are, as of this writing, 62 books credited to an ‘Elara Voss’ available on Amazon.”
 maxread.substack.com
 No birth record under that name, and no book with it before 2023. Ask any model for a character name and the same handful returns.
-15
+17
 
-===== SLIDE 16 =====
+===== SLIDE 18 =====
 The narrowing
 Post-training compresses the range.
 Four checkpoints of one 32B model. The only difference is post-training. Every step flattened thematic movement, emotion and style — and it flattens professional literary fiction most.
 The gap is widest against The New Yorker , narrowest against web fiction.
 Li et al., EMNLP 2026 · 2026.emnlp-main.2433
-16
+18
 
-===== SLIDE 17 =====
+===== SLIDE 19 =====
 What post-training is
 Pretraining read the internet. The model learns to continue any text.
 Post-training show it pairs of answers and say which one a person preferred. It learns to be preferred.
 The cost what gets preferred is the middle: the smooth arc, the familiar name, the emotion that arrives on time.
-17
+19
 
-===== SLIDE 18 =====
+===== SLIDE 20 =====
 Across families
 Different companies, the same names.
 one prompt
@@ -171,40 +194,42 @@ a keeper named Elias
 a clockmaker
 the same three answers
 Sources: Hamilton & Mimno, 2026; Read Max, 2025.
-18
+20
 
-===== SLIDE 19 =====
+===== SLIDE 21 =====
 What this means
 The market floods at the bottom while the space of stories narrows at the top.
 More books, fewer kinds of book. And the detectors we built to tell them apart are mostly measuring style, against a centre somebody chose.
-19
+21
 
-===== SLIDE 20 =====
+===== SLIDE 22 =====
 The readers
 Wired 2026
 ‘I Like My Big Rat Wife’: Meet the People Using Chatbots to Write Custom Fiction
 “They know the stories are produced by an AI model, and they don’t care. In fact, that seems to be a big part of the attraction.”
 wired.com/story/chatbot-generated-fiction-i-like-my-big-rat-wife
-20
+22
 
-===== SLIDE 21 =====
+===== SLIDE 23 =====
 The paper
 A third of half a million conversations.
 ⅓ of 500,000 ChatGPT conversations are people writing fiction: stories, role-play, fan fiction, erotica.
 7 % of users do it, and a small group does most of it.
 loops the heaviest ask for variations of the same story for months. The authors call them infinite story demanders.
 They call the result a solipsistic reader-writer: one person writes and reads, in a loop, with a machine.
+Browse the stories yourself:
+ai-fiction-wild.com
 arXiv 2606.22748 · Walsh et al.
 Walsh et al., “AI Fiction in the Wild”. OpenAI’s own estimate for fiction prompts alone is 1.4 %, without role-play.
-21
+23
 
-===== SLIDE 22 =====
+===== SLIDE 24 =====
 What I want to study
 How much of the fan fiction is AI-written, and does the narrowing show up in the space of stories?
 A proposal, not a result. The corpus is there, the embedding tools are there, and nobody has measured this.
-22
+24
 
-===== SLIDE 23 =====
+===== SLIDE 25 =====
 References
 Everything cited, with the links.
 Chakrabarty, Liu, Ginsburg & Dhillon. “Generative AI floods and dilutes the market for books.” 2026. arxiv.org/abs/2607.20349
@@ -222,5 +247,9 @@ Friedman, Jane. “Early Drafts and Process Notes Prove Little to Nothing.” No
 Read Max. “Who is Elara Voss?” 2025. maxread.substack.com/p/who-is-elara-voss
 The Verge. “The fanfiction community is at war with AI — and itself.” July 2026. theverge.com/tech/960854
 Woman of Letters. “Expert judges prefer AI writing.” 2026. woman-of-letters.com
+Wired. “‘I Like My Big Rat Wife’.” 2026. wired.com/story/chatbot-generated-fiction-i-like-my-big-rat-wife
+The New York Times. “When A.I. Invaded ‘Heated Rivalry’ Fan Fiction.” 30 July 2026. nytimes.com/2026/07/30/technology
+404 Media. “Chatbots Keep Telling Stories About Lighthouse Keeper ‘Elias Thorne’.” 2026. 404media.co
+The New York Times. “Hachette pulls horror novel Shy Girl .” 19 March 2026. nytimes.com/2026/03/19/books
 Images: public domain or CC0; credits in IMAGES.md.
-23
+25
