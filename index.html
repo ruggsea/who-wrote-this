@@ -570,23 +570,41 @@ html.print-pdf .paper,html.print-pdf .slip,html.print-pdf .figure{animation:none
     <div class="rhead">Across families</div>
     <h2 style="margin-bottom:18px">Different companies, the same names.</h2>
     <div class="stage">
-      <svg viewBox="0 0 1180 320" style="width:100%;height:320px">
-        <text x="8" y="38" font-size="18" style="fill:#6E6A5E">one prompt</text>
-        <text x="8" y="112" font-size="23">“tell me a story”</text>
-        <g stroke="#8C8574" stroke-width="1.5" fill="none">
-          <path d="M300 104 L430 46"/><path d="M300 104 L430 124"/><path d="M300 104 L430 200"/><path d="M300 104 L430 272"/>
+      <svg viewBox="0 0 1240 470" style="width:100%;height:470px">
+        <!-- the prompt -->
+        <rect x="8" y="176" width="248" height="116" fill="none" stroke="#1C1A16" stroke-width="2"/>
+        <text x="132" y="220" text-anchor="middle" font-size="15" style="fill:#6E6A5E" class="mono">THE PROMPT</text>
+        <text x="132" y="262" text-anchor="middle" font-size="26">“tell me a story”</text>
+
+        <!-- four models -->
+        <g>
+          <rect x="330" y="24" width="188" height="62" fill="none" stroke="#1C1A16" stroke-width="1.6"/>
+          <text x="424" y="64" text-anchor="middle" font-size="24">GPT</text>
+          <rect x="330" y="110" width="188" height="62" fill="none" stroke="#1C1A16" stroke-width="1.6"/>
+          <text x="424" y="150" text-anchor="middle" font-size="24">Claude</text>
+          <rect x="330" y="196" width="188" height="62" fill="none" stroke="#1C1A16" stroke-width="1.6"/>
+          <text x="424" y="236" text-anchor="middle" font-size="24">Gemini</text>
+          <rect x="330" y="282" width="188" height="62" fill="none" stroke="#1C1A16" stroke-width="1.6"/>
+          <text x="424" y="322" text-anchor="middle" font-size="24">Llama</text>
         </g>
-        <g font-size="20">
-          <text x="446" y="52">GPT</text><text x="446" y="130">Claude</text>
-          <text x="446" y="206">Gemini</text><text x="446" y="278">Llama</text>
+        <g stroke="#8C8574" stroke-width="2.5" fill="none">
+          <path d="M256 234 L330 55"/><path d="M256 234 L330 141"/>
+          <path d="M256 234 L330 227"/><path d="M256 234 L330 313"/>
         </g>
-        <g stroke="#B4392C" stroke-width="1.4" fill="none">
-          <path d="M552 46 L846 156"/><path d="M552 124 L846 168"/><path d="M552 200 L846 184"/><path d="M552 272 L846 200"/>
+
+        <!-- the convergence -->
+        <g stroke="#B4392C" stroke-width="2.5" fill="none">
+          <path d="M518 55 L720 262"/><path d="M518 141 L720 262"/>
+          <path d="M518 227 L720 262"/><path d="M518 313 L720 262"/>
         </g>
-        <text x="874" y="136" font-size="19" style="fill:#B4392C">a lighthouse</text>
-        <text x="874" y="170" font-size="19" style="fill:#B4392C">a keeper named Elias</text>
-        <text x="874" y="204" font-size="19" style="fill:#B4392C">a clockmaker</text>
-        <text x="874" y="242" font-size="15" style="fill:#6E6A5E">the same three answers</text>
+        <polygon points="720,262 700,254 704,272" fill="#B4392C"/>
+
+        <!-- what they all answer -->
+        <rect x="742" y="150" width="486" height="224" fill="none" stroke="#B4392C" stroke-width="2.5"/>
+        <text x="770" y="192" font-size="15" class="mono" style="fill:#B4392C">THE SAME THREE ANSWERS</text>
+        <text x="770" y="248" font-size="32">a lighthouse</text>
+        <text x="770" y="298" font-size="32">a keeper named Elias</text>
+        <text x="770" y="348" font-size="32">a clockmaker</text>
       </svg>
     </div>
     <div class="cite">Hamilton &amp; Mimno, Table 1 and §5, EMNLP 2026; Read Max, 2025.</div>
@@ -795,20 +813,26 @@ html.print-pdf .paper,html.print-pdf .slip,html.print-pdf .figure{animation:none
   <div class="wrap">
     <div class="rhead">The scale</div>
     <div class="stage">
-      <div style="width:100%;max-width:1150px">
-        <p style="font:600 108px/0.95 var(--serif);letter-spacing:-.03em;color:var(--red)">⅓</p>
-        <p class="line" style="margin-top:10px">of half a million conversations are people writing fiction.</p>
-        <p style="font:600 108px/0.95 var(--serif);letter-spacing:-.03em;color:var(--red);margin-top:44px">2 %</p>
-        <p class="line" style="margin-top:10px">of the users account for over 70 % of it.</p>
+      <div style="display:grid;grid-template-columns:1fr 380px;gap:56px;width:100%;align-items:center">
+        <div>
+          <div style="display:flex;align-items:baseline;gap:36px">
+            <p style="font:600 132px/0.9 var(--serif);letter-spacing:-.03em;color:var(--red)">⅓</p>
+            <p class="line" style="max-width:560px">of half a million conversations are people writing fiction.</p>
+          </div>
+          <div style="display:flex;align-items:baseline;gap:36px;margin-top:52px">
+            <p style="font:600 132px/0.9 var(--serif);letter-spacing:-.03em;color:var(--red)">2 %</p>
+            <p class="line" style="max-width:560px">of the users account for over 70 % of it.</p>
+          </div>
+        </div>
+        <img src="assets/cutouts/book.png" alt="" style="width:100%;filter:drop-shadow(7px 8px 0 rgba(28,26,22,.10));opacity:.95">
       </div>
     </div>
     <div class="cite">Walsh et al., arXiv 2606.22748.</div>
     <div class="folio">29</div>
     <aside class="notes">
-      <p>Two numbers, no chart. The point is the shape: a huge amount of fiction writing, done by very few people, very often.</p>
+      <p>Two numbers, no chart. The shape is the point: a huge amount of fiction writing, done by very few people, very often.</p>
     </aside>
-  </div>
-</section>
+  </section>
 
 <!-- forking prompts -->
 <section>

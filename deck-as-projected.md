@@ -183,14 +183,16 @@ Hamilton & Mimno, Table 1, EMNLP 2026.
 ===== SLIDE 20 =====
 Across families
 Different companies, the same names.
-one prompt
+THE PROMPT
 “tell me a story”
-GPT Claude
-Gemini Llama
+GPT
+Claude
+Gemini
+Llama
+THE SAME THREE ANSWERS
 a lighthouse
 a keeper named Elias
 a clockmaker
-the same three answers
 Hamilton & Mimno, Table 1 and §5, EMNLP 2026; Read Max, 2025.
 20
 
