@@ -106,17 +106,6 @@ Sources: Macpherson, Ossian , 1760–63; Johnson, A Journey to the Western Islan
 11
 
 ===== SLIDE 12 =====
-The uncomfortable version
-Either the tool is right, and a machine won a literary prize.
-Or the tool is wrong, and the jury preferred machine prose to the human prose in front of it.
-So: the models may be good at this now.
-Woman of Letters 2026
-Expert judges prefer AI writing
-“If that was true, then it would indicate that AI is now the equal of a skilled human being when it comes to writing fiction and poetry.”
-woman-of-letters.com/p/expert-judges-prefer-ai-writers-over
-12
-
-===== SLIDE 13 =====
 Pangram
 Almost perfect.
 1 in 24,000 human texts wrongly flagged.
@@ -125,9 +114,9 @@ Almost perfect.
 On its own terms it is the best instrument we have.
 arXiv 2607.27183 · Pangram Labs
 Pangram 4 technical report, 2026. The benchmark is the company’s.
-13
+12
 
-===== SLIDE 14 =====
+===== SLIDE 13 =====
 Pangram
 And not interpretable.
 It labels a manuscript word by word: human, assisted, generated. It can point at the span that looks machine-written.
@@ -137,6 +126,17 @@ America Has a Pangram Problem
 “A detector that is mostly reliable might in some ways be more dangerous than a broken one.”
 theatlantic.com/technology/2026/05/pangram-ai-detection-accuracy
 The Atlantic, May 2026; Pangram 4 technical report, 2026.
+13
+
+===== SLIDE 14 =====
+The uncomfortable version
+Either the tool is right, and a machine won a literary prize.
+Or the tool is wrong, and the jury preferred machine prose to the human prose in front of it.
+So: the models may be good at this now.
+Woman of Letters 2026
+Expert judges prefer AI writing
+“If that was true, then it would indicate that AI is now the equal of a skilled human being when it comes to writing fiction and poetry.”
+woman-of-letters.com/p/expert-judges-prefer-ai-writers-over
 14
 
 ===== SLIDE 15 =====
@@ -154,7 +154,6 @@ Rare in published fiction. Rare in the training data. Common in the preference d
 arXiv 2605.26492 · Hamilton & Mimno, EMNLP 2026
 404 Media 2026
 Chatbots keep telling stories about lighthouse keeper “Elias Thorne”
-404media.co
 16
 
 ===== SLIDE 17 =====
@@ -229,7 +228,7 @@ Every path at once.
 “In all fiction, when a man is faced with alternatives he chooses one at the expense of the others. In the almost unfathomable Ts’ui Pên, he chooses — simultaneously — all of them.”
 Borges, The Garden of Forking Paths , 1941
 24,291 edit trees from 275,635 story prompts, all of it WildChat. Most edits change the plot; characters get the attention.
-Same corpus as the previous slide: WildChat. ai-fiction-wild.com
+Antoniak, Benedict, Walsh & Deshmukh, COLM 2026
 24
 
 ===== SLIDE 25 =====
