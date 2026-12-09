@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<title>Machine writing is already in the library</title>
+<title>AI is already in literature</title>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <link rel="stylesheet" href="vendor/reveal/reveal.css">
 <link rel="stylesheet" href="vendor/fonts/fonts.css">
@@ -10,9 +10,8 @@
 <style>
 :root{
   --paper:#F7F2E4; --cream:#FCF8EC; --ink:#1C1A16; --faded:#6E6A5E;
-  --rule:#CFC6B0; --red:#B4392C; --blue:#2E4A5C; --gold:#C89A3C;
-  --serif:'EB Garamond',Georgia,'Times New Roman',serif;
-  --mono:'JetBrains Mono',monospace;
+  --rule:#CFC6B0; --red:#B4392C;
+  --serif:'EB Garamond',Georgia,serif; --mono:'JetBrains Mono',monospace;
 }
 *{box-sizing:border-box}
 @page{size:1600px 900px;margin:0}
@@ -20,1016 +19,521 @@ body{background:var(--paper)}
 .reveal{font-family:var(--serif);color:var(--ink);font-size:22px;line-height:1.4}
 .reveal .slides{text-align:left}
 .reveal .slides section{width:100%;height:100%;padding:0;overflow:hidden;background:var(--paper)}
-.wrap{height:100%;padding:62px 84px 74px;display:flex;flex-direction:column;position:relative}
+.wrap{height:100%;padding:56px 78px 68px;display:flex;flex-direction:column;position:relative}
 .reveal h1,.reveal h2{font-family:var(--serif);font-weight:600;color:var(--ink);margin:0;letter-spacing:-.005em}
-.reveal h1{font-size:76px;line-height:1.04}
-.reveal h2{font-size:52px;line-height:1.08;max-width:1250px}
-i,em{font-style:italic}
-.mono{font-family:var(--mono)}
+.reveal h1{font-size:74px;line-height:1.04}
+.reveal h2{font-size:50px;line-height:1.08;max-width:1280px}
+.rhead{font:12px var(--mono);letter-spacing:.2em;text-transform:uppercase;color:var(--faded);margin-bottom:16px}
+.cite{position:absolute;left:78px;bottom:24px;right:200px;font:12px/1.5 var(--mono);color:var(--faded)}
+.folio{position:absolute;right:78px;bottom:24px;font:12px var(--mono);color:var(--faded)}
+.stage{flex:1;min-height:0;display:flex;align-items:center;justify-content:center;position:relative}
+.stage.left{justify-content:flex-start}
 
-/* running head, citation, folio: set as book apparatus, not as a bar */
-.rhead{font:13px var(--mono);letter-spacing:.2em;text-transform:uppercase;color:var(--faded);margin-bottom:22px}
-.rhead b{font-weight:400;color:var(--red)}
-.cite{position:absolute;left:84px;bottom:26px;right:200px;font:13px/1.5 var(--mono);color:var(--faded)}
-.folio{position:absolute;right:84px;bottom:26px;font:13px var(--mono);color:var(--faded)}
-
-/* stage: no boxes, just the page */
-.stage{flex:1;min-height:0;display:flex;align-items:center;justify-content:flex-start;position:relative}
-.stage.top{align-items:center;padding-top:0}
-.stage.top{align-items:center;padding-top:0}
-
-/* title page */
-.title .wrap{justify-content:center;padding:74px 92px}
-.title h1{font-size:82px;line-height:1.02;max-width:960px}
-.title .sub{font-size:26px;line-height:1.4;color:#4A463C;margin-top:26px;max-width:640px}
-.title .who{font:13px/1.7 var(--mono);color:var(--faded);margin-top:38px}
-.title .plate{position:absolute;right:86px;top:46%;transform:translateY(-50%);width:236px}
-.title .plate img{width:100%;display:block;filter:drop-shadow(10px 12px 0 rgba(28,26,22,.16))}
-
-/* part opening: a page with a numeral and one line */
-.part{background:var(--ink)!important}
-.part .wrap{justify-content:center;padding:70px 92px;max-width:1100px}
-.part .rhead{color:#9E9581}
-.part .num{font:italic 400 150px/1 var(--serif);color:var(--red);margin-bottom:2px}
-.part h2{color:var(--paper);font-size:60px;line-height:1.06;max-width:1000px}
-.part .sub{color:#C9C0AA;font-size:22px;margin-top:22px;max-width:620px;font-style:italic}
-.part .plate{position:absolute;right:92px;top:50%;transform:translateY(-50%);width:220px}
-.part .plate img{width:100%;display:block;filter:drop-shadow(10px 12px 0 rgba(0,0,0,.3))}
-.part .bleed{position:absolute;inset:0;overflow:hidden}
-.part .bleed img{width:100%;height:100%;object-fit:cover;object-position:center 34%;opacity:.5}
-.part .bleed:after{content:'';position:absolute;inset:0;background:linear-gradient(90deg,rgba(28,26,22,.95),rgba(28,26,22,.6) 46%,rgba(28,26,22,.25))}
+/* a page from a paper: the biggest object on the slide */
+.paper{background:#fff;padding:7px;border:1px solid rgba(28,26,22,.45);box-shadow:8px 10px 0 rgba(28,26,22,.10)}
+.paper img{display:block;width:100%;height:auto}
+.paper .ref{font:12px var(--mono);color:var(--faded);margin-top:6px}
 
 /* a pasted slip */
-.slip{background:var(--cream);border:1px solid rgba(28,26,22,.55);padding:16px 18px 12px;position:relative;
-  box-shadow:6px 8px 0 rgba(28,26,22,.10)}
-.slip .head{display:flex;justify-content:space-between;align-items:baseline;border-bottom:1px solid rgba(28,26,22,.45);padding-bottom:5px;margin-bottom:8px}
-.slip .outlet{font:12px var(--mono);letter-spacing:.16em;text-transform:uppercase;color:var(--ink)}
+.slip{background:var(--cream);border:1px solid rgba(28,26,22,.5);padding:18px 20px 14px;position:relative;
+  box-shadow:7px 9px 0 rgba(28,26,22,.10)}
+.slip .head{display:flex;justify-content:space-between;align-items:baseline;border-bottom:1px solid rgba(28,26,22,.45);padding-bottom:6px;margin-bottom:10px}
+.slip .outlet{font:12px var(--mono);letter-spacing:.15em;text-transform:uppercase}
 .slip .date{font:12px var(--mono);color:var(--faded)}
-.slip h3{font:600 25px/1.14 var(--serif);margin:0 0 7px;letter-spacing:0}
-.slip .q{font:italic 400 19px/1.36 var(--serif);margin:0;color:#33302A}
-.slip .link{font:12px var(--mono);color:var(--faded);margin-top:8px}
-.slip.big h3{font-size:31px}
-.slip.big .q{font-size:21px}
-.tape{position:absolute;top:-11px;left:50%;transform:translateX(-50%) rotate(-2deg);width:96px;height:22px;
-  background:rgba(200,154,60,.42);box-shadow:0 1px 1px rgba(28,26,22,.12)}
+.slip h3{font:600 32px/1.12 var(--serif);margin:0}
+.slip h3.sm{font-size:25px}
+.slip .q{font:italic 400 21px/1.36 var(--serif);margin:10px 0 0;color:#33302A}
+.slip .link{font:12px var(--mono);color:var(--faded);margin-top:10px}
+.tape{position:absolute;top:-12px;left:50%;transform:translateX(-50%) rotate(-2deg);width:100px;height:23px;
+  background:rgba(200,154,60,.42)}
 
-/* a paper's first page */
-.paper{background:#fff;padding:8px;border:1px solid rgba(28,26,22,.5);box-shadow:7px 9px 0 rgba(28,26,22,.10)}
-.paper img{display:block;width:100%;height:auto}
-.paper .link{font:12px var(--mono);color:var(--faded);margin-top:7px}
-
-/* engravings */
-.plate img{display:block;width:100%;height:auto}
-.portrait{background:var(--cream);border:1px solid rgba(28,26,22,.3);padding:5px}
-.portrait img{display:block;width:100%;height:auto}
-.cap{font:italic 15px/1.5 var(--serif);color:var(--faded);margin-top:8px}
+blockquote.big{font:italic 400 40px/1.34 var(--serif);margin:0;max-width:1180px}
+blockquote.big p{margin:0 0 16px}
+.line{font-size:34px;line-height:1.34;max-width:1080px}
+.line.sm{font-size:27px}
+.cap{font:italic 15px/1.5 var(--serif);color:var(--faded)}
 .sticker{display:block;filter:drop-shadow(4px 5px 0 rgba(28,26,22,.14))}
-
-/* prose devices */
-.lead{font-size:26px;line-height:1.42}
-.prose p{font-size:22px;line-height:1.45;margin:0 0 16px;max-width:820px}
-.prose p:last-child{margin-bottom:0}
-blockquote.pass{font-size:30px;line-height:1.42;margin:0;max-width:1150px}
-blockquote.pass p{margin:0 0 14px}
-blockquote.pass:before{content:none}
-.pull{font:italic 400 46px/1.25 var(--serif);max-width:1000px}
-.big{font:600 118px/0.9 var(--serif);letter-spacing:-.02em}
-.versus{font:italic 400 40px/1 var(--serif);color:var(--faded)}
-ol.steps{list-style:none;counter-reset:s;padding:0;margin:0}
-ol.steps li{counter-increment:s;position:relative;padding-left:52px;font-size:23px;line-height:1.4;margin-bottom:14px;max-width:760px}
-ol.steps li:before{content:counter(s);position:absolute;left:0;top:2px;font:13px var(--mono);color:var(--red)}
-dl.q{display:grid;grid-template-columns:auto 1fr;gap:10px 26px;font-size:22px;margin:0}
-dl.q dt{font:italic 400 22px var(--serif);color:var(--red);white-space:nowrap}
-dl.q dd{margin:0;line-height:1.4}
-
-pre.tag{background:var(--ink);color:var(--paper);padding:12px 16px;font:15px/1.5 var(--mono);margin:0}
-.refs{column-count:2;column-gap:54px;font-size:16px;line-height:1.4}
-.refs p{margin:0 0 12px;break-inside:avoid}
-.refs .u{font:12px var(--mono);color:var(--faded);word-break:break-all}
-
-/* questions page */
-.ask{background:var(--ink)!important}
-.ask h1,.ask h2{color:var(--paper)}
-.ask .rhead{color:#9E9581}
-.ask .sub{color:#C9C0AA}
-.ask ol{font-size:23px;line-height:1.5;color:#DDD5C2;padding-left:24px;margin:16px 0 0;max-width:1040px}
+pre.tag{background:var(--ink);color:var(--paper);padding:14px 18px;font:16px/1.5 var(--mono);margin:0}
+dl.q{display:grid;grid-template-columns:auto 1fr;gap:8px 26px;font-size:21px;margin:0}
+dl.q dt{font:italic 400 21px var(--serif);color:var(--red);white-space:nowrap}
+dl.q dd{margin:0}
+.refs{column-count:2;column-gap:54px;font-size:15px;line-height:1.4}
+.refs p{margin:0 0 11px;break-inside:avoid}
+.refs .u{font:11px var(--mono);color:var(--faded);word-break:break-all}
 .progress{color:var(--red)!important}
 .controls{color:var(--faded)!important}
+.bleed{position:absolute;inset:0;overflow:hidden}
+.bleed img{width:100%;height:100%;object-fit:cover;opacity:.55}
+.bleed:after{content:'';position:absolute;inset:0;background:linear-gradient(90deg,rgba(28,26,22,.95),rgba(28,26,22,.3))}
 </style>
 </head>
 <body>
 <div class="reveal"><div class="slides">
 
-<!-- 01 -->
-<section class="title">
-  <div class="wrap">
-    <div class="rhead">A lecture in six movements · University of Graz</div>
-    <h1>Machine writing<br>is already in<br>the library.</h1>
-    <p class="sub">Where it came in, what the scandals were, and how anyone tells it apart from us.</p>
-    <p class="who">Ruggero Marino Lazzaroni · IDea_Lab<br>Generative AI and British Culture · MA Anglophone Cultures · Winter 2026/27</p>
-    <div class="plate">
-      <img src="assets/silhouette.png" alt="Nineteenth-century cut-paper silhouette in an oval frame">
-      <p class="cap">Cut from paper, 18th century. Somebody judged this from an outline.</p>
-    </div>
-  </div>
-  <aside class="notes">
-    <p>Open with the room rather than the slides: hands for who has heard of Pangram, who has followed this year's accusations, who has been asked to prove they wrote something. Remember the count; you come back to it at the end.</p>
-    <p>The silhouette is the whole lecture in one object: a person reduced to the line of a face, and a century of people reading character off it with confidence. Everything marked as a slip is typeset from the article, not a screenshot, and the address is printed so anyone can check it.</p>
-  </aside>
-</section>
-
-<!-- 02 -->
+<!-- 01 the question -->
 <section>
   <div class="wrap">
-    <div class="rhead"><b>02</b> · Before anything</div>
+    <div class="rhead">Before anything</div>
     <div class="stage">
-      <div style="display:flex;align-items:center;gap:70px;width:100%">
-        <h2 style="max-width:900px">Who here has heard of Pangram?</h2>
-        <img class="sticker" src="assets/manicule-cuff.png" alt="" style="width:170px;flex:none">
+      <div style="display:flex;align-items:center;gap:80px;width:100%">
+        <h1 style="max-width:1000px">Have you ever<br>heard of Pangram?</h1>
+        <img class="sticker" src="assets/manicule-cuff.png" alt="" style="width:190px;flex:none">
       </div>
     </div>
-    <div class="cite">Three questions. Hands each time.</div>
-    <div class="folio">2</div>
+    <div class="cite">Then the second question: who has followed this year’s accusations against writers?</div>
+    <div class="folio">01</div>
     <aside class="notes">
-      <p>Three questions, three shows of hands: who has heard of Pangram; who has followed this year's accusations against writers; who has been asked to prove they wrote something themselves. Say you will come back to this at the end, and mean it.</p>
-      <p>The manicule is the printer's fist, the old mark for "now you". It appears wherever the room works instead of listening.</p>
+      <p>Two questions, hands each time. Keep the count; it is the last slide's evidence.</p>
+      <p>Do not explain what Pangram is yet. The room will ask, and the answer is the rest of the lecture.</p>
     </aside>
   </div>
 </section>
 
-<!-- 03 -->
+<!-- 02 the claim -->
 <section>
   <div class="wrap">
-    <div class="rhead"><b>03</b> · The test</div>
-    <div class="stage top">
-      <div>
-        <h2 style="margin-bottom:26px">Read it once. Then say who wrote it.</h2>
-        <blockquote class="pass">
-          <p>“The first crow came on a Wednesday. It landed on the soccer goalpost and cawed like a squeaky door that still worked fine. By Friday there were seven on the fence by the bike racks, ten on the gym roof, and a frosting of them in the poplars by the lot — all facing one way, yet somehow watching everything.</p>
-          <p>Our town is the kind the news skips unless there’s a grassfire or a vandalized election sign. In the fall the fields go the colour of cereal. The school is a long rectangle with a blue door and a ramp that ices too early.”</p>
+    <div class="rhead">The claim</div>
+    <div class="stage">
+      <h1 style="max-width:1250px">AI is already<br>in literature.</h1>
+    </div>
+    <div class="folio">02</div>
+    <aside class="notes">
+      <p>Not "will it". It is in the shops, in the prizes, in the archive. Everything after this is evidence for one sentence.</p>
+    </aside>
+  </div>
+</section>
+
+<!-- 03 the scan -->
+<section>
+  <div class="wrap">
+    <div class="rhead">The novels</div>
+    <h2 style="margin-bottom:18px">14,419 books.</h2>
+    <div class="stage">
+      <div class="paper" style="width:760px">
+        <img src="assets/papers/2607.20349.png" alt="First page of Generative AI floods and dilutes the market for books">
+        <div class="ref">arXiv 2607.20349 · Chakrabarty, Liu, Ginsburg, Dhillon</div>
+      </div>
+    </div>
+    <div class="folio">03</div>
+    <aside class="notes">
+      <p>Self-published genre fiction on Amazon, 2023 to 2026, matched to daily sales, every book run through a detector. This is the paper, and this is the number of books.</p>
+      <p>Let them read the title and the abstract lines on the page. The figure on the right of the abstract is the one to point at.</p>
+    </aside>
+  </div>
+</section>
+
+<!-- 04 the write-up -->
+<section>
+  <div class="wrap">
+    <div class="rhead">The write-up</div>
+    <div class="stage">
+      <div class="slip" style="width:1100px;padding:28px 30px 22px">
+        <div class="tape"></div>
+        <div class="head"><span class="outlet">The Atlantic</span><span class="date">July 2026</span></div>
+        <h3 style="font-size:52px">Is “Daggermouth” the First Bestselling AI Novel?</h3>
+        <p class="q" style="font-size:24px">“Within a few years AI fiction has gone from slop nobody would buy to a seven-figure deal.”</p>
+        <div class="link">theatlantic.com/technology/2026/07</div>
+      </div>
+    </div>
+    <div class="folio">04</div>
+    <aside class="notes">
+      <p>The Atlantic's reporter took the same study and went looking for the best-selling book in it. That book is the case study of the rest of this part.</p>
+    </aside>
+  </div>
+</section>
+
+<!-- 05 Daggermouth -->
+<section>
+  <div class="wrap">
+    <div class="rhead">Daggermouth</div>
+    <div class="stage">
+      <div style="display:grid;grid-template-columns:1.05fr .95fr;gap:56px;width:100%;align-items:center">
+        <blockquote class="big" style="font-size:34px">
+          <p>“The suggestion that I used generative AI to write <i>Daggermouth</i> is wholly untrue.”</p>
+          <p style="font-size:26px;color:var(--faded)">She says the tool is unreliable, and that accusations have consequences. Her publisher says the book went through the usual editorial process.</p>
         </blockquote>
-        <div style="display:flex;gap:80px;margin-top:34px;font-size:28px">
-          <span class="fragment">Machine.</span>
-          <span class="fragment">Person.</span>
-          <span class="fragment">Not sure.</span>
+        <div>
+          <div class="slip">
+            <div class="head"><span class="outlet">Chapter 27</span><span class="date">the overlap</span></div>
+            <p class="q" style="font-size:23px">“They collapsed together, a tangle of sweat-slicked limbs and racing hearts.”</p>
+          </div>
+          <p class="line sm" style="margin-top:22px">The same sentence is in a self-published ebook by a different author.</p>
         </div>
       </div>
     </div>
-    <div class="cite">Vote before you explain. Write your reason down.</div>
-    <div class="folio">3</div>
+    <div class="cite">Sources: The Atlantic, July 2026; Chakrabarty et al., arXiv 2607.20349.</div>
+    <div class="folio">05</div>
     <aside class="notes">
-      <p>Three votes, nobody abstains. Then ask two people which phrase decided it, and write their words on the board. Usually: too many metaphors, the em dash, a bit much, smooth. Those words come back at the list of tells.</p>
+      <p>Two things at once: the denial, and the sentence. The sentence proves a shared source, not a generated book. It could be a model, a ghostwriter, a template farm, or copying.</p>
+      <p>The score was sixty per cent. Two novels to her name, the sequel not due until 2027.</p>
     </aside>
   </div>
 </section>
 
-<!-- 04 -->
+<!-- 06 what it teaches -->
 <section>
   <div class="wrap">
-    <div class="rhead"><b>04</b> · The result</div>
-    <h2 style="margin-bottom:30px">It won the CBC Short Story Prize. A detector says it is machine text.</h2>
-    <div class="stage top">
-      <div style="display:grid;grid-template-columns:1fr 1fr;gap:52px;width:100%;align-items:start">
+    <div class="rhead">What we learn from it</div>
+    <h2 style="margin-bottom:26px">A fifth of the catalogue, an eighth of the sales.</h2>
+    <div class="stage">
+      <dl class="q" style="font-size:28px;gap:22px 40px;max-width:1150px">
+        <dt>20 %</dt><dd>of self-published genre books carry more than a quarter machine text.</dd>
+        <dt>12 %</dt><dd>of sales.</dd>
+        <dt>10 %</dt><dd>of genre bestsellers.</dd>
+      </dl>
+    </div>
+    <div class="cite">Chakrabarty et al., arXiv 2607.20349. “Detected” means one tool’s score.</div>
+    <div class="folio">06</div>
+    <aside class="notes">
+      <p>The point is not that AI sells badly. It is that a fifth of the catalogue exists and it takes an eighth of the money, and the top of the list is not immune.</p>
+      <p>Say the caveat out loud: this is one tool's opinion about every one of those books.</p>
+    </aside>
+  </div>
+</section>
+
+<!-- 07 Shy Girl -->
+<section>
+  <div class="wrap">
+    <div class="rhead">Shy Girl</div>
+    <div class="stage">
+      <div style="display:flex;align-items:center;gap:60px;width:100%">
+        <div class="slip" style="flex:1;padding:26px 28px 20px">
+          <div class="tape"></div>
+          <div class="head"><span class="outlet">The Guardian</span><span class="date">20 March 2026</span></div>
+          <h3 style="font-size:44px">Hachette pulls horror novel <i>Shy Girl</i> after suspected AI use</h3>
+          <div class="link">theguardian.com/books/2026/mar/20</div>
+        </div>
+        <p class="line" style="max-width:480px">Withdrawn in the UK, cancelled in the US, days before release. It had been self-published first.</p>
+      </div>
+    </div>
+    <div class="folio">07</div>
+    <aside class="notes">
+      <p>Nobody ran a test to publish it. A test ran after readers started posting about the prose, and the publisher moved.</p>
+      <p>This is the sequence the rest of the lecture keeps meeting: a reader notices, the crowd checks, a number appears, an institution acts.</p>
+    </aside>
+  </div>
+</section>
+
+<!-- 08 the deal -->
+<section>
+  <div class="wrap">
+    <div class="rhead">The deal</div>
+    <div class="stage">
+      <div style="display:flex;align-items:flex-start;gap:56px;width:100%">
+        <div class="slip" style="flex:1.15;padding:24px 26px 18px">
+          <div class="head"><span class="outlet">Jane Friedman</span><span class="date">November 2026</span></div>
+          <h3 class="sm">Early Drafts and Process Notes Prove Little to Nothing About Authors’ AI Use</h3>
+          <div class="link">janefriedman.com</div>
+        </div>
+        <p class="line" style="flex:1">An author was dropped by her agent after Penguin Random House UK ran the manuscript through Pangram. Eleven drafts, character notes, plotting plans.</p>
+      </div>
+    </div>
+    <div class="cite">Sources: Jane Friedman, November 2026; Publishers Marketplace.</div>
+    <div class="folio">08</div>
+    <aside class="notes">
+      <p>The asymmetry in one sentence: eleven drafts are not evidence, one score is.</p>
+      <p>Friedman is not defending AI use. She is saying process cannot answer a product question, and the burden lands on the author while the publisher accepts no liability.</p>
+    </aside>
+  </div>
+</section>
+
+<!-- 09 fan fiction -->
+<section>
+  <div class="wrap">
+    <div class="rhead">Fan fiction</div>
+    <h2 style="margin-bottom:22px">Readers policing their own archive.</h2>
+    <div class="stage">
+      <div style="display:grid;grid-template-columns:1fr 1fr;gap:50px;width:100%;align-items:center">
+        <div>
+          <pre class="tag" style="font-size:19px">font-claude-response-body</pre>
+          <p class="line sm" style="margin-top:22px">A skin for Archive of Our Own turns the page red when that string is in the text. Present, it proves a paste. Absent, it proves nothing.</p>
+          <p class="line sm" style="margin-top:14px">It caught a writer whose beta reader had run the draft through Claude. She never opened it.</p>
+          <p class="line sm" style="margin-top:14px">And the fandom is ferociously against AI. The fics that were flagged were also among the ones readers loved most, and gave their authors standing in the community.</p>
+        </div>
         <div class="slip">
           <div class="tape"></div>
-          <div class="head"><span class="outlet">Discordia Review</span><span class="date">2026</span></div>
-          <h3>CBC Prize-winning poem and short story flag as 100% AI</h3>
-          <p class="q">“A Season of Crows” by Larah Luna is 100 % AI-generated on Pangram, high confidence, in every part.</p>
-          <div class="link">discordiareview.com</div>
-        </div>
-        <div>
-          <div class="prose">
-            <p>Three thousand one hundred submissions, judged anonymously by three published writers, six thousand dollars and a residency at Banff.</p>
-          </div>
-          <div class="slip" style="margin-top:22px">
-            <div class="head"><span class="outlet">The author</span><span class="date">2026</span></div>
-            <p class="q">“I wrote this myself.” The prize body says it trusts its jury and the waiver entrants sign.</p>
-          </div>
+          <div class="head"><span class="outlet">The Verge</span><span class="date">July 2026</span></div>
+          <h3 class="sm">The fanfiction community is at war with AI — and itself</h3>
+          <p class="q" style="font-size:18px">“Fanfic communities have quickly mobilized to publicly name and shame writers whose published works were flagged by the tool.”</p>
+          <div class="link">theverge.com/tech/960854</div>
         </div>
       </div>
     </div>
-    <div class="cite">Sources: CBC Books; Discordia Review, 2026. The prize was not withdrawn.</div>
-    <div class="folio">4</div>
+    <div class="cite">Sources: The Verge, July 2026; The New York Times, July 2026.</div>
+    <div class="folio">09</div>
     <aside class="notes">
-      <p>The reveal. Half the room said machine and the tool agreed with them. Now the uncomfortable part: nobody has produced a finding against her, the prize stands, and the tool cannot show its evidence.</p>
-      <p>Say plainly that you are not telling them she used a model. A number sits next to her name and you cannot check it. That is the situation the rest of the lecture is about.</p>
+      <p>The cheapest detector in the lecture, and the only decisive one. It also shows what a community does when it gets one: it starts naming names.</p>
+      <p>One writer was flagged because a trusted beta reader had run their draft through Claude. The archive already has a voluntary tag, which needs the one thing nobody has an incentive to give.</p>
     </aside>
   </div>
 </section>
 
-<!-- 05 part I -->
-<section class="part">
-  <div class="wrap">
-    <div class="rhead">Part one</div>
-    <div class="num">I</div>
-    <h2>It came in<br>from below.</h2>
-    <p class="sub">Kindle, then fan fiction, then the bestseller list.</p>
-    <div class="plate">
-      <img src="assets/imprimerie-inverse.png" alt="Diderot's plate of the type case">
-      <p class="cap" style="color:#9E9581">The type case, <i>Encyclopédie</i>, 1762.</p>
-    </div>
-  </div>
-  <aside class="notes">
-    <p>Machine text did not arrive as a literary event. It arrived as volume at the bottom of a market that was already enormous, and the readers were not asked either.</p>
-  </aside>
-</section>
-
-<!-- 06 -->
+<!-- 10 the prizes -->
 <section>
   <div class="wrap">
-    <div class="rhead"><b>06</b> · The bottom of the market</div>
-    <h2 style="margin-bottom:26px">Sixty-two books by a name nobody chose.</h2>
-    <div class="stage top">
-      <div style="display:grid;grid-template-columns:1fr 470px;gap:54px;width:100%;align-items:start">
-        <div class="prose">
-          <p>Poetry, word searches, a book advocating ivermectin for cancer, a travel guide to Kraków, romance, and a science-fiction novel about a Doctor Aris Thorne.</p>
-          <p>No birth record under that name, and no book with it before 2023. Ask any of the models for a character name and the same handful returns: Elara, Elias, Aris. The name is not a pseudonym, because a pseudonym is chosen.</p>
+    <div class="rhead">The prizes</div>
+    <h2 style="margin-bottom:26px">Then someone won a prize.</h2>
+    <div class="stage">
+      <div style="display:grid;grid-template-columns:1fr 1fr 1fr;gap:22px;width:100%;align-items:start">
+        <div class="slip" style="padding:16px 18px 12px">
+          <div class="head"><span class="outlet">Discordia Review</span><span class="date">2026</span></div>
+          <h3 style="font-size:22px">CBC Prize-winning poem and short story flag as 100% AI</h3>
+          <p class="q" style="font-size:16px">3,100 submissions, judged anonymously. The prize stands.</p>
+        </div>
+        <div class="slip" style="padding:16px 18px 12px">
+          <div class="head"><span class="outlet">The Guardian</span><span class="date">20 June 2026</span></div>
+          <h3 style="font-size:22px">Granta stops publishing short story award winners over AI controversy</h3>
+          <p class="q" style="font-size:16px">The magazine ended its external partnerships.</p>
+        </div>
+        <div class="slip" style="padding:16px 18px 12px">
+          <div class="head"><span class="outlet">Associated Press</span><span class="date">22 May 2026</span></div>
+          <h3 style="font-size:22px">AI controversy swirls around Trinidadian writer who won a prestigious prize</h3>
+          <p class="q" style="font-size:16px">The Foundation reviewed and kept its winners. He denies it.</p>
+        </div>
+      </div>
+    </div>
+    <div class="cite">Sources: Discordia Review; The Guardian; Associated Press. All 2026. These are allegations, not findings.</div>
+    <div class="folio">10</div>
+    <aside class="notes">
+      <p>Three juries, three anonymous competitions, three stories that a machine may have written, and three institutions that could not agree on what to do.</p>
+      <p>Do not resolve it. The next slide is the uncomfortable version.</p>
+    </aside>
+  </div>
+</section>
+
+<!-- 11 the turn -->
+<section>
+  <div class="wrap">
+    <div class="rhead">The uncomfortable version</div>
+    <div class="stage">
+      <div style="display:grid;grid-template-columns:1fr 460px;gap:60px;width:100%;align-items:center">
+        <div>
+          <blockquote class="big" style="font-size:38px">
+            <p>Either the tool is right, and a machine won a literary prize.</p>
+            <p>Or the tool is wrong, and the jury preferred machine prose to the human prose in front of it.</p>
+            <p style="font-size:28px;color:var(--red);margin-top:22px">Which raises the possibility nobody in publishing wants to say out loud: the models may simply be good at this now.</p>
+          </blockquote>
         </div>
         <div class="slip">
+          <div class="tape"></div>
+          <div class="head"><span class="outlet">Woman of Letters</span><span class="date">2026</span></div>
+          <h3 class="sm">Expert judges prefer AI writing</h3>
+          <div class="link">woman-of-letters.com</div>
+        </div>
+      </div>
+    </div>
+    <div class="folio">11</div>
+    <aside class="notes">
+      <p>This is the argument the room has to sit with. Complaints about a biased detector assume the writing was human and good. In a blind competition the jury chose it, and the jury was made of published writers.</p>
+      <p>Granta's publisher said she ran the story through a chatbot and it concluded "almost certainly" machine-assisted. A literary magazine used a chatbot as a second opinion, in a public statement.</p>
+      <p>Both branches of the dilemma are bad news: a machine can win, or the judges cannot tell.</p>
+    </aside>
+  </div>
+</section>
+
+<!-- 12 it gets weirder -->
+<section>
+  <div class="wrap">
+    <div class="rhead">And it will get weirder</div>
+    <div class="stage">
+      <h1 style="max-width:1150px">It is going<br>to get weirder.</h1>
+    </div>
+    <div class="folio">12</div>
+    <aside class="notes">
+      <p>Everything so far is the market and the institutions. What follows is the mechanism, and the mechanism is why this is not a temporary mess.</p>
+    </aside>
+  </div>
+</section>
+
+<!-- 13 the eleven words -->
+<section>
+  <div class="wrap">
+    <div class="rhead">The same words</div>
+    <h2 style="margin-bottom:20px">Twenty thousand stories, eleven words.</h2>
+    <div class="stage">
+      <div style="display:grid;grid-template-columns:1fr 700px;gap:50px;width:100%;align-items:center">
+        <div>
+          <p style="font:italic 400 32px/1.5 var(--serif)">Elias, Mara, Elara, lighthouse, keeper, clockmaker, librarian</p>
+          <p class="line sm" style="margin-top:24px">At least one of them in eighty-eight per cent of the stories. Half of all the stories have a lighthouse.</p>
+          <p class="line sm" style="margin-top:16px">Rare in published fiction. Rare in the training data. Common in the preference data.</p>
+        </div>
+        <div class="paper">
+          <img src="assets/papers/2605.26492.png" alt="First page of Elias in the Lighthouse, Again?">
+          <div class="ref">arXiv 2605.26492 · Hamilton &amp; Mimno, EMNLP 2026</div>
+        </div>
+      </div>
+    </div>
+    <div class="folio">13</div>
+    <aside class="notes">
+      <p>Point at the figure on the page: the word list is printed there. That is why the paper is on the slide.</p>
+      <p>They ruled out "the models copied the internet": rare in published fiction, rare in pretraining, common in the comparisons that human raters used to tune every current model.</p>
+    </aside>
+  </div>
+</section>
+
+<!-- 14 the name -->
+<section>
+  <div class="wrap">
+    <div class="rhead">The name</div>
+    <h2 style="margin-bottom:20px">Sixty-two books by a name nobody chose.</h2>
+    <div class="stage">
+      <div style="display:grid;grid-template-columns:1fr 1fr;gap:56px;width:100%;align-items:center">
+        <div class="slip big">
           <div class="head"><span class="outlet">Read Max</span><span class="date">2025</span></div>
           <h3>Who is Elara Voss?</h3>
           <p class="q">“There are, as of this writing, 62 books credited to an ‘Elara Voss’ available on Amazon.”</p>
           <div class="link">maxread.substack.com</div>
         </div>
+        <p class="line">No birth record under that name, and no book with it before 2023. Ask any model for a character name and the same handful returns.</p>
       </div>
     </div>
-    <div class="cite">Source: Max Read, “Who is Elara Voss?”, 2025.</div>
-    <div class="folio">6</div>
+    <div class="folio">14</div>
     <aside class="notes">
-      <p>Do not moralise about self-publishing. The structural point: at the bottom of the market an author name is a database field, and a model fills it.</p>
-      <p>Hold the names. They are counted on the paper later, and they are what a detector counts.</p>
+      <p>The name is not a pseudonym, because a pseudonym is chosen. This is the same phenomenon as the eleven words, in the market rather than in the corpus.</p>
     </aside>
   </div>
 </section>
 
-<!-- 07 -->
+<!-- 15 the narrowing -->
 <section>
   <div class="wrap">
-    <div class="rhead"><b>07</b> · The top of the market</div>
-    <h2 style="margin-bottom:26px">A self-published romance became a seven-figure deal.</h2>
-    <div class="stage top">
-      <div style="display:grid;grid-template-columns:1fr 460px;gap:52px;width:100%;align-items:start">
-        <div class="prose">
-          <p>A surveillance state, a masked elite, the president’s son and the assassin hired to kill him. It sold on TikTok, topped Amazon’s science-fiction romance chart, and Simon &amp; Schuster paid seven figures for it and the sequel.</p>
-          <p>The study that looked at 14,419 self-published genre books found no title carrying machine text that sold more. It scored this one at sixty per cent.</p>
-          <p>She denies it, through her lawyer, and points out that the tool is fallible. The detail the reporting noticed: two novels to her name, and the sequel is not due until 2027.</p>
-        </div>
+    <div class="rhead">The narrowing</div>
+    <h2 style="margin-bottom:20px">Post-training compresses the range.</h2>
+    <div class="stage">
+      <div style="display:grid;grid-template-columns:1fr 700px;gap:50px;width:100%;align-items:center">
         <div>
-          <div class="slip">
-            <div class="tape"></div>
-            <div class="head"><span class="outlet">The Atlantic</span><span class="date">July 2026</span></div>
-            <h3>Is “Daggermouth” the First Bestselling AI Novel?</h3>
-            <p class="q">“The suggestion that I used generative AI to write Daggermouth is wholly untrue.”</p>
-            <div class="link">theatlantic.com/technology/2026/07</div>
-          </div>
-          <div class="slip" style="margin-top:20px">
-            <div class="head"><span class="outlet">Chapter 27</span><span class="date">the overlap</span></div>
-            <p class="q">“They collapsed together, a tangle of sweat-slicked limbs and racing hearts.”</p>
-            <p class="q" style="font-size:16px;margin-top:6px">The same sentence is in a self-published ebook by a different author.</p>
-          </div>
+          <p class="line sm">Four checkpoints of one 32B model. The only difference is post-training. Every step flattened thematic movement, emotion and style — and it flattens professional literary fiction most.</p>
+          <p class="line sm" style="margin-top:18px">The gap is widest against <i>The New Yorker</i>, narrowest against web fiction.</p>
+        </div>
+        <div class="paper">
+          <img src="assets/papers/flattening.png" alt="First page of Narrative Flattening">
+          <div class="ref">Li et al., EMNLP 2026 · 2026.emnlp-main.2433</div>
         </div>
       </div>
     </div>
-    <div class="cite">Sources: The Atlantic, July 2026; Chakrabarty et al., arXiv 2607.20349.</div>
-    <div class="folio">7</div>
-    <aside class="notes">
-      <p>Two things to hold together: the book is a real commercial phenomenon, and the score and the biography pull in opposite directions.</p>
-      <p>The shared sentence is the honest exhibit. It proves a shared source, not a generated book: it could be a model, a ghostwriter, a template farm, or copying.</p>
-    </aside>
-  </div>
-</section>
-
-<!-- 08 -->
-<section>
-  <div class="wrap">
-    <div class="rhead"><b>08</b> · What people do with it</div>
-    <h2 style="margin-bottom:22px">The same story, thousands of times.</h2>
-    <div class="stage top">
-      <div style="display:grid;grid-template-columns:1.08fr .92fr;gap:44px;width:100%;align-items:start">
-        <div>
-          <svg viewBox="0 0 700 330" style="width:100%;height:330px">
-            <rect x="10" y="132" width="112" height="70" fill="none" stroke="#1C1A16" stroke-width="1.5"/>
-            <text x="66" y="162" text-anchor="middle" font-size="17">one fanfic</text>
-            <text x="66" y="184" text-anchor="middle" class="mono" font-size="12" style="fill:#6E6A5E">chapter 1</text>
-            <g stroke="#8C8574" stroke-width="1.2" fill="none">
-              <path d="M122 167 L226 34"/><path d="M122 167 L226 72"/><path d="M122 167 L226 110"/>
-              <path d="M122 167 L226 148"/><path d="M122 167 L226 186"/><path d="M122 167 L226 224"/>
-              <path d="M122 167 L226 262"/><path d="M122 167 L226 300"/>
-            </g>
-            <g fill="none" stroke="#1C1A16" stroke-width="1.4">
-              <rect x="226" y="18" width="38" height="26"/><rect x="226" y="56" width="38" height="26"/>
-              <rect x="226" y="94" width="38" height="26"/><rect x="226" y="132" width="38" height="26"/>
-              <rect x="226" y="170" width="38" height="26"/><rect x="226" y="208" width="38" height="26"/>
-              <rect x="226" y="246" width="38" height="26"/><rect x="226" y="284" width="38" height="26"/>
-            </g>
-            <g stroke="#B4392C" stroke-width="1.3" fill="none">
-              <path d="M270 32 L396 136"/><path d="M270 70 L396 148"/><path d="M270 108 L396 160"/>
-              <path d="M270 146 L396 172"/><path d="M270 184 L396 184"/><path d="M270 222 L396 196"/>
-              <path d="M270 260 L396 208"/><path d="M270 298 L396 220"/>
-            </g>
-            <text x="430" y="104" font-size="17" style="fill:#B4392C">and in most of them</text>
-            <text x="430" y="150" font-size="30">Elias</text>
-            <text x="430" y="188" font-size="30">Elara</text>
-            <text x="430" y="226" font-size="30">Aris</text>
-            <text x="430" y="264" font-size="16" style="fill:#6E6A5E">a lighthouse, a keeper, a clockmaker</text>
-          </svg>
-        </div>
-        <div class="prose">
-          <p>People write in loops. Take a chapter, ask for it again with one change, take the change, ask again. One user asked for versions of the same fan fiction thousands of times over months.</p>
-          <p>The appeal is not mysterious. It is immediate, steerable, and nothing is wasted.</p>
-        </div>
-      </div>
-    </div>
-    <div class="cite">Source: Walsh et al., “AI Fiction in the Wild”, arXiv 2606.22748; Wired, 2026.</div>
-    <div class="folio">8</div>
-    <aside class="notes">
-      <p>The paper calls the heaviest users "infinite story demanders" and its vocabulary is interactivity, play, permutation. This is the creative side the scandals never show, and it is a real practice, not a straw man.</p>
-      <p>Let the room laugh at the right-hand side, then make the point: the property that makes a story forkable is the property that makes it countable. This is the same fact as the paper slide in part three.</p>
-    </aside>
-  </div>
-</section>
-
-<!-- 09 -->
-<section>
-  <div class="wrap">
-    <div class="rhead"><b>09</b> · Fan fiction</div>
-    <h2 style="margin-bottom:26px">A browser skin turned the page red.</h2>
-    <div class="stage top">
-      <div style="display:grid;grid-template-columns:1fr 1fr;gap:48px;width:100%;align-items:start">
-        <div>
-          <div class="prose">
-            <p>In June 2026 an anonymous account published a skin for Archive of Our Own. If a work contains a string Claude injects into copied text, the page turns red.</p>
-          </div>
-          <pre class="tag" style="margin:20px 0">font-claude-response-body</pre>
-          <div class="prose">
-            <p>Present, it proves a paste. Absent, it proves nothing: anyone who edits in Docs first leaves no trace.</p>
-            <p>It also caught a writer whose beta reader ran the draft through Claude. She never opened it.</p>
-          </div>
-        </div>
-        <div class="slip big">
-          <div class="tape"></div>
-          <div class="head"><span class="outlet">The Verge</span><span class="date">July 2026</span></div>
-          <h3>The fanfiction community is at war with AI — and itself</h3>
-          <p class="q">“Fanfic communities have quickly mobilized to publicly name and shame writers whose published works were flagged by the tool.”</p>
-          <div class="link">theverge.com/tech/960854</div>
-        </div>
-      </div>
-    </div>
-    <div class="cite">Source: The Verge, July 2026.</div>
-    <div class="folio">9</div>
-    <aside class="notes">
-      <p>Copy from Claude's web interface and the HTML carries a wrapper class; paste into AO3's editor and it survives; the skin highlights it. The Verge reproduced it: retyping the same story removes the signal.</p>
-      <p>Note the discomfort. The account said it did not want a witch hunt, and within days people were naming writers. The archive already has the better answer, a "Created Using Generative AI" tag, which needs the one thing nobody has an incentive to give.</p>
-    </aside>
-  </div>
-</section>
-
-<!-- 10 part II -->
-<section class="part">
-  <div class="bleed"><img src="assets/chatterton.jpg" alt="Henry Wallis, The Death of Chatterton, 1856"></div>
-  <div class="wrap">
-    <div class="rhead">Part two</div>
-    <div class="num">II</div>
-    <h2>Then it reached<br>the prizes.</h2>
-    <p class="sub">Henry Wallis, <i>The Death of Chatterton</i>, 1856. He was seventeen.</p>
-  </div>
-  <aside class="notes">
-    <p>Every case in this part runs the same five steps: a reader finds the prose smooth, someone runs it through a detector, the score is posted, an institution acts, the author must disprove a number. Only one of those steps involves a writer.</p>
-  </aside>
-</section>
-
-<!-- 11 six cases -->
-<section>
-  <div class="wrap">
-    <div class="rhead"><b>11</b> · One year</div>
-    <h2 style="margin-bottom:26px">Six cases. Three outcomes. No shared rule.</h2>
-    <div class="stage top">
-      <table style="width:100%;border-collapse:collapse;font-size:20px">
-        <thead><tr style="text-align:left;border-bottom:1.5px solid var(--ink)">
-          <th style="font-weight:400;font:12px var(--mono);letter-spacing:.16em;text-transform:uppercase;padding:0 16px 8px 0">when</th>
-          <th style="font-weight:400;font:12px var(--mono);letter-spacing:.16em;text-transform:uppercase;padding:0 16px 8px 0">the case</th>
-          <th style="font-weight:400;font:12px var(--mono);letter-spacing:.16em;text-transform:uppercase;padding:0 16px 8px 0">what was done</th>
-        </tr></thead>
-        <tbody>
-          <tr style="border-bottom:1px solid var(--rule)"><td style="padding:12px 16px 12px 0;white-space:nowrap">20 Mar</td><td style="padding:12px 16px 12px 0">Hachette,&nbsp;<i>Shy Girl</i></td><td style="padding:12px 0">withdrawn in the UK, cancelled in the US, days before release</td></tr>
-          <tr style="border-bottom:1px solid var(--rule)"><td style="padding:12px 16px 12px 0;white-space:nowrap">22 May</td><td style="padding:12px 16px 12px 0">Commonwealth Prize,&nbsp;J. Nazir</td><td style="padding:12px 0">the Foundation reviewed and kept its winners; he denies it</td></tr>
-          <tr style="border-bottom:1px solid var(--rule)"><td style="padding:12px 16px 12px 0;white-space:nowrap">20 Jun</td><td style="padding:12px 16px 12px 0">Granta</td><td style="padding:12px 0">stopped publishing the prize winners</td></tr>
-          <tr style="border-bottom:1px solid var(--rule)"><td style="padding:12px 16px 12px 0;white-space:nowrap">25 Sep</td><td style="padding:12px 16px 12px 0">Prix Goncourt,&nbsp;T. Orélien</td><td style="padding:12px 0">dropped by his publisher after early drafts were examined</td></tr>
-          <tr style="border-bottom:1px solid var(--rule)"><td style="padding:12px 16px 12px 0;white-space:nowrap">Nov</td><td style="padding:12px 16px 12px 0">J. Falade</td><td style="padding:12px 0">a seven-figure deal fell through</td></tr>
-          <tr style="border-bottom:1px solid var(--rule)"><td style="padding:12px 16px 12px 0;white-space:nowrap">Nov</td><td style="padding:12px 16px 12px 0">K. O’Connor Mertens</td><td style="padding:12px 0">her agent withdrew the book after eleven drafts</td></tr>
-          <tr><td style="padding:12px 16px 12px 0;white-space:nowrap">2026</td><td style="padding:12px 16px 12px 0">CBC Prize,&nbsp;L. Luna</td><td style="padding:12px 0">the prize stands</td></tr>
-        </tbody>
-      </table>
-    </div>
-    <div class="cite">Sources: The Guardian; Associated Press; Discordia Review; Kathleen Schmidt; Jane Friedman. All 2026. Every line is an allegation.</div>
-    <div class="folio">11</div>
-    <aside class="notes">
-      <p>Read the six quickly, one line each, then stop. What is missing is the third column: no shared rule, so the outcome depends on which institution received the screenshot.</p>
-      <p>Two of the authors named deny it. One prize body has backed its winners after review.</p>
-    </aside>
-  </div>
-</section>
-
-<!-- 13 eleven drafts -->
-<section>
-  <div class="wrap">
-    <div class="rhead"><b>12</b> · The asymmetry</div>
-    <h2 style="margin-bottom:26px">Eleven drafts lost to one number.</h2>
-    <div class="stage top">
-      <div style="display:grid;grid-template-columns:.62fr 1.38fr;gap:56px;width:100%;align-items:start">
-        <div class="pull" style="font-size:40px">Eleven drafts, character notes and plotting plans.<br><br>One score.</div>
-        <div>
-          <div class="slip">
-            <div class="head"><span class="outlet">Jane Friedman</span><span class="date">November 2026</span></div>
-            <h3>Early Drafts and Process Notes Prove Little to Nothing About Authors’ AI Use</h3>
-            <p class="q">An author was dropped by her agent after Penguin Random House UK ran the manuscript through Pangram. She presented eleven drafts, character notes and plotting plans. It was not enough.</p>
-            <div class="link">janefriedman.com</div>
-          </div>
-          <div class="prose" style="margin-top:20px">
-            <p>A writer who uses a model to fix a plot hole in chapter four produces a manuscript with process documents and machine text. The drafts cannot answer the question.</p>
-          </div>
-        </div>
-      </div>
-    </div>
-    <div class="cite">Sources: Jane Friedman, November 2026; Publishers Marketplace.</div>
-    <div class="folio">12</div>
-    <aside class="notes">
-      <p>Cornerstone, a Penguin Random House UK imprint, is reported to have run the manuscript through Pangram; the agent withdrew the book; the author has taken her social media down.</p>
-      <p>Friedman is not defending AI use. She is saying that process evidence cannot answer a product question, and that the burden lands on authors while the publishers who run the tools accept no liability.</p>
-    </aside>
-  </div>
-</section>
-
-<!-- 14 Falade -->
-<section>
-  <div class="wrap">
-    <div class="rhead"><b>13</b> · The register</div>
-    <h2 style="margin-bottom:26px">The tells were Yorùbá.</h2>
-    <div class="stage top">
-      <div style="display:grid;grid-template-columns:1fr 1fr;gap:48px;width:100%;align-items:start">
-        <div>
-          <div class="slip">
-            <div class="tape"></div>
-            <div class="head"><span class="outlet">Kathleen Schmidt</span><span class="date">November 2026</span></div>
-            <h3>Me and my AI against the world</h3>
-            <p class="q">“Many of these features are now treated as AI artifacts. I drew on Yorùbá oral storytelling traditions while writing this book.”</p>
-            <div class="link">kathleenschmidt.substack.com</div>
-          </div>
-          <p class="cap" style="margin-top:12px">Jerry Falade, <i>Call Me, I’ll Hide the Body</i>. Auctions in four countries, then a deal that fell through.</p>
-        </div>
-        <div>
-          <dl class="q">
-            <dt>Called a tell</dt>
-            <dd>“Not X, but Y.” Proverbs as the spine of a paragraph. Antithesis for emphasis. Aphorism as ornament.</dd>
-            <dt>Yorùbá</dt>
-            <dd><i>Òwe lẹ́ṣin ọ̀rọ̀</i>: a proverb is the horse of speech. The insult should show imagination; a plain one would disappoint your ancestors.</dd>
-          </dl>
-          <div class="prose" style="margin-top:26px">
-            <p>He had a WhatsApp message he sent himself at 12:15 a.m. with the opening paragraph in it, written before the manuscript existed. It did not help.</p>
-          </div>
-        </div>
-      </div>
-    </div>
-    <div class="cite">Source: Kathleen Schmidt, November 2026, carrying Falade’s essay.</div>
-    <div class="folio">13</div>
-    <aside class="notes">
-      <p>Read the proverb aloud and translate it: a proverb is the horse of speech; when words lose their way, a proverb brings them home.</p>
-      <p>His strongest move is the list of habits now read as AI tells that are ordinary rhetoric in many Englishes: parallelism, antithesis, aphorism, elaborate insult, metaphor as argument. He quotes his mother consoling him in 2017: "it is not the fastest runner who arrives first but the one who knows the way".</p>
-      <p>Say that you do not know whether he used AI. The evidence offered was his style, and his style is a heritage.</p>
-    </aside>
-  </div>
-</section>
-
-<!-- 16 part III -->
-<section class="part">
-  <div class="wrap" style="flex-direction:row;align-items:center;justify-content:flex-start;gap:80px">
-    <div>
-      <div class="rhead">Part three</div>
-      <div class="num">III</div>
-      <h2>What a test<br>can do.</h2>
-      <p class="sub">Two old ones first, then the four we have now. None of them answers on its own.</p>
-    </div>
-    <div class="plate" style="position:static;transform:none;width:230px;flex:none">
-      <img src="assets/micrographia-inverse.png" alt="Plate from Hooke's Micrographia">
-      <p class="cap" style="color:#9E9581">Hooke, <i>Micrographia</i>, 1665.</p>
-    </div>
-  </div>
-  <aside class="notes">
-    <p>The technical core. Build it as a ladder, and keep asking which of Johnson's two tests each one is.</p>
-  </aside>
-</section>
-
-<!-- 15 1760 -->
-<section>
-  <div class="wrap">
-    <div class="rhead"><b>15</b> · 1760</div>
-    <h2 style="margin-bottom:26px">The same argument, without a machine.</h2>
-    <div class="stage top">
-      <div style="display:grid;grid-template-columns:1.05fr .95fr;gap:52px;width:100%;align-items:start">
-        <div>
-          <div style="display:flex;gap:24px;align-items:flex-start">
-            <div style="flex:none;width:132px">
-              <div class="portrait"><img src="assets/macpherson.png" alt="James Macpherson, after George Romney"></div>
-              <div class="cap" style="margin-top:5px;text-align:center">Macpherson</div>
-            </div>
-            <div class="prose">
-              <p>James Macpherson publishes poems he says he translated from a Gaelic epic by Ossian, a blind bard. Europe reads it as a national literature recovered from oral tradition.</p>
-              <p>Samuel Johnson asks for the manuscripts. He never gets one.</p>
-            </div>
-          </div>
-          <p class="cap" style="margin-top:22px;line-height:1.6">1760–63 Ossian · no manuscript ever produced<br>
-          1769–70 Rowley · Chatterton invents a fifteenth-century monk, and is dead at seventeen<br>
-          1796 Vortigern · Ireland forges a lost Shakespeare play, and Malone reads the spelling</p>
-        </div>
-        <div>
-          <div style="display:flex;gap:18px;align-items:flex-start;margin-bottom:22px">
-            <div class="portrait" style="width:104px;flex:none"><img src="assets/johnson.png" alt="Samuel Johnson"></div>
-            <div>
-              <h3 style="font-size:26px;margin:0 0 4px">“Show me the manuscript.”</h3>
-              <p style="font-size:19px;margin:0">If the file is there, the question is closed. If it is missing, nothing is closed.</p>
-            </div>
-          </div>
-          <div style="display:flex;gap:18px;align-items:flex-start">
-            <div class="portrait" style="width:104px;flex:none"><img src="assets/malone.png" alt="Edmond Malone"></div>
-            <div>
-              <h3 style="font-size:26px;margin:0 0 4px">“Show me the anachronism.”</h3>
-              <p style="font-size:19px;margin:0">Spelling, idiom, dates. Anyone who reads the pages can argue with it.</p>
-            </div>
-          </div>
-          <p class="pull" style="font-size:30px;margin-top:30px">Every detector in the rest of this lecture is one of these two.</p>
-        </div>
-      </div>
-    </div>
-    <div class="cite">Sources: Macpherson, <i>Ossian</i>, 1760–63; Malone, <i>Inquiry</i>, 1796.</div>
     <div class="folio">15</div>
     <aside class="notes">
-      <p>This is the hinge, and it is why the historical material sits here rather than in an introduction. The room has just watched four modern accusations; here is the same accusation and the same two instruments, 260 years earlier.</p>
-      <p>The rhyme worth saying aloud: Macpherson was accused of inventing a national voice, and the test was whether the voice sounded like the tradition it claimed. That is a test of style, and it is political, because the men applying it were London critics judging a Highland text.</p>
-      <p>Come back to Malone in part six. His method is the design principle: show your working so another reader can check it.</p>
+      <p>The design is the elegant part: one model family, four checkpoints, identical pretraining, so any difference is post-training.</p>
+      <p>Preference training rewards what a rater prefers, and raters prefer the middle. That is the mechanism behind the eleven words and behind the flattened arcs.</p>
     </aside>
   </div>
 </section>
 
-
-<!-- 17 four ways -->
+<!-- 16 what post-training is -->
 <section>
   <div class="wrap">
-    <div class="rhead"><b>16</b> · The options</div>
-    <h2 style="margin-bottom:34px">Four ways to answer, and they answer different questions.</h2>
-    <div class="stage top">
-      <div style="display:grid;grid-template-columns:1fr 340px;gap:60px;width:100%">
-        <dl class="q" style="font-size:24px;gap:20px 34px">
-          <dt>Provenance</dt>
-          <dd>A tag, a watermark, a file, a draft. Decisive when it is there; silent when it is not.</dd>
-          <dt>Predictability</dt>
-          <dd>Was this text easy to guess? Weak, and bound to the models of one year.</dd>
-          <dt>Classifier</dt>
-          <dd>A model trained to separate the two. Accurate on its benchmark, unable to explain.</dd>
-          <dt>Distribution</dt>
-          <dd>Does it carry the model’s habits: its names, its arcs, its flatness? Strong, and never about one person.</dd>
-        </dl>
-        <div style="border-left:1px solid var(--rule);padding-left:34px">
-          <p class="pull" style="font-size:26px">Only the first can convict.<br>Only the last can describe a culture.</p>
-          <p class="cap" style="margin-top:20px">One document at the top of the list, a population at the bottom.</p>
-        </div>
-      </div>
-    </div>
-    <div class="cite"></div>
-    <div class="folio">16</div>
-    <aside class="notes">
-      <p>A publisher needs a verdict on one manuscript, so it buys the classifier, the only method that pretends to give one.</p>
-      <p>Provenance catches the careless. Predictability was the 2023 generation of tools and is mostly dead. Classifiers are Pangram. Distribution signals are what this room can read.</p>
-    </aside>
-  </div>
-</section>
-
-<!-- 19 classifier -->
-<section>
-  <div class="wrap">
-    <div class="rhead"><b>17</b> · The classifier</div>
-    <h2 style="margin-bottom:22px">It learns how a text was made.</h2>
-    <div class="stage top">
-      <svg viewBox="0 0 1320 210" style="width:100%;height:210px">
-        <rect x="6" y="24" width="180" height="78" fill="none" stroke="#1C1A16" stroke-width="1.5"/>
-        <text x="96" y="58" text-anchor="middle" font-size="17">a human article</text>
-        <text x="96" y="82" text-anchor="middle" class="mono" font-size="12" style="fill:#6E6A5E">on lighthouses</text>
-        <path d="M198 63 L282 63" stroke="#1C1A16" stroke-width="3" marker-end="url(#a2)"/>
-        <rect x="292" y="24" width="220" height="78" fill="none" stroke="#8C8574" stroke-width="1.5" stroke-dasharray="7 5"/>
-        <text x="402" y="58" text-anchor="middle" font-size="17">“What is this about?”</text>
-        <text x="402" y="82" text-anchor="middle" class="mono" font-size="12" style="fill:#6E6A5E">topic: lighthouses</text>
-        <path d="M524 63 L608 63" stroke="#1C1A16" stroke-width="3" marker-end="url(#a2)"/>
-        <rect x="618" y="24" width="280" height="78" fill="#1C1A16"/>
-        <text x="758" y="58" text-anchor="middle" font-size="17" style="fill:#F7F2E4">“Write about lighthouses”</text>
-        <text x="758" y="82" text-anchor="middle" class="mono" font-size="12" style="fill:#C9C0AA">same topic, machine prose</text>
-        <path d="M910 63 L994 63" stroke="#1C1A16" stroke-width="3" marker-end="url(#a2)"/>
-        <rect x="1004" y="24" width="300" height="78" fill="none" stroke="#B4392C" stroke-width="2"/>
-        <text x="1154" y="58" text-anchor="middle" font-size="17">a training pair</text>
-        <text x="1154" y="82" text-anchor="middle" class="mono" font-size="12" style="fill:#6E6A5E">topic held constant</text>
-        <text x="6" y="152" font-size="24" style="font-style:italic">Called a synthetic mirror. Repeat it a million times.</text>
-        <text x="6" y="188" font-size="22" style="fill:#6E6A5E">What it can still learn is how the sentences are built, and the company says it cannot tell you what that difference is.</text>
-        <defs><marker id="a2" markerWidth="6" markerHeight="6" refX="0" refY="3" orient="auto" viewBox="0 0 10 6"><path d="M0,0 L0,6 L9,3 z" fill="#1C1A16"/></marker></defs>
-      </svg>
-    </div>
-    <div class="cite">Source: Pangram 4 technical report, arXiv 2607.27183.</div>
-    <div class="folio">17</div>
-    <aside class="notes">
-      <p>The synthetic mirror: ask a model for the topic of a human document, then have it write a new document on that topic. Train on millions and the topic cancels, leaving style.</p>
-      <p>That is why it works, and why it cannot explain itself. The definition of suspicious is distributional, and the human sample is a choice.</p>
-      <p>Per word it returns three labels: human, assisted, generated. That is a theory of authorship, and nobody voted on it.</p>
-    </aside>
-  </div>
-</section>
-
-<!-- 20 eleven words -->
-<section>
-  <div class="wrap">
-    <div class="rhead"><b>18</b> · The distribution</div>
-    <h2 style="margin-bottom:24px">A handful of words, in eight stories out of nine.</h2>
-    <div class="stage top">
-      <div style="display:grid;grid-template-columns:1fr 430px;gap:48px;width:100%;align-items:start">
-        <div>
-          <p style="font:italic 400 31px/1.5 var(--serif);max-width:660px">Elias, Mara, Elara, lighthouse, keeper, clockmaker, librarian, fisherman</p>
-          <div class="prose" style="margin-top:24px">
-            <p>Twenty thousand stories from four models, five prompts, and at least one of those words appears in eighty-eight per cent of them. Half of all the stories have a lighthouse.</p>
-            <p>The authors ruled out the obvious explanation. These words are rare in published fiction and rare in the training corpus, and common in the preference data: the small set of comparisons human raters used to tune every current model.</p>
-            <p>These are the names on the branches in part one. The repetition is the signature, and it is what a detector counts.</p>
-          </div>
-        </div>
-        <div class="paper">
-          <img src="assets/papers/2605.26492.png" alt="First page of the paper Elias in the Lighthouse, Again?">
-          <div class="link">arXiv 2605.26492</div>
-        </div>
-      </div>
-    </div>
-    <div class="cite">Source: Hamilton &amp; Mimno, EMNLP 2026.</div>
-    <div class="folio">18</div>
-    <aside class="notes">
-      <p>Point at the page: the figure on it is the word list, which is why the slide carries the paper rather than a paraphrase.</p>
-      <p>A small dataset plus a strong optimiser bends the whole output distribution. That is the argument, and it is the same argument as the post-training flattening paper.</p>
-    </aside>
-  </div>
-</section>
-
-<!-- 21 threshold -->
-<section>
-  <div class="wrap">
-    <div class="rhead"><b>19</b> · The line</div>
-    <h2 style="margin-bottom:18px">Every detector is a line someone chose to draw.</h2>
-    <div class="stage top">
-      <div style="width:100%;max-width:1180px">
-        <svg viewBox="0 0 1180 280" style="width:100%;height:280px">
-          <path id="curveHuman" fill="#8FB3B5" fill-opacity=".45" stroke="#2E4A5C" stroke-width="2.5"/>
-          <path id="curveAI" fill="#B4392C" fill-opacity=".32" stroke="#B4392C" stroke-width="2.5"/>
-          <line id="thrLine" x1="590" y1="50" x2="590" y2="240" stroke="#1C1A16" stroke-width="2.5" stroke-dasharray="7 6"/>
-          <line x1="16" y1="244" x2="1164" y2="244" stroke="#1C1A16" stroke-width="1.5"/>
-          <text x="20" y="274" class="mono" font-size="13" style="fill:#6E6A5E">texts that look clearly human</text>
-          <text x="1156" y="274" text-anchor="end" class="mono" font-size="13" style="fill:#6E6A5E">texts that look clearly machine</text>
-        </svg>
-        <input id="thr" type="range" min="0" max="100" value="55" style="width:100%;accent-color:#B4392C">
-        <div style="display:flex;gap:50px;margin-top:4px;align-items:baseline">
-          <div><span style="font:600 40px var(--serif)" id="fpr">2.0 %</span><div class="cap">human texts flagged wrongly</div></div>
-          <div><span style="font:600 40px var(--serif)" id="fnr">14.8 %</span><div class="cap">machine texts let through</div></div>
-          <div><span style="font:italic 400 34px var(--serif);color:var(--red)">no setting</span><div class="cap">zeroes both</div></div>
-        </div>
-      </div>
-    </div>
-    <div class="cite">Two distributions, drawn. The trade-off is real; these numbers are not Pangram’s.</div>
-    <div class="folio">19</div>
-    <aside class="notes">
-      <p>Let two people drag it. Right: fewer false accusations, more machine text passes. Left: more caught, more innocents accused. No position zeroes both.</p>
-      <p>So the question is never "is it accurate" but "which error can we live with, and who pays for it".</p>
-    </aside>
-  </div>
-</section>
-
-<!-- 22 part IV -->
-<section class="part">
-  <div class="wrap">
-    <div class="rhead">Part four</div>
-    <div class="num">IV</div>
-    <h2>Pangram,<br>properly.</h2>
-    <p class="sub">The name from the start of the lecture. Nearly every accusation this year began with it.</p>
-  </div>
-  <aside class="notes">
-    <p>Return to the hand count from the beginning: who had heard the name before today, and who can now say what it does. The gap between those two numbers is the lecture.</p>
-    <p>This is not a product review. It is the case of a mostly-good instrument becoming the basis for institutional decisions before anyone worked out what a mostly-good error rate means.</p>
-  </aside>
-</section>
-
-<!-- 23 the tool -->
-<section>
-  <div class="wrap">
-    <div class="rhead"><b>21</b> · The tool</div>
-    <h2 style="margin-bottom:26px">The most accurate detector we have, and nobody can read it.</h2>
-    <div class="stage top">
-      <div style="display:grid;grid-template-columns:1fr 420px;gap:50px;width:100%;align-items:start">
-        <div class="prose">
-          <p>One false positive in twenty-four thousand, and three false negatives in a thousand, on the company’s own benchmark. Put another way by its chief executive: it misses about one text in seventy.</p>
-          <p>It labels a manuscript word by word and can point at the span that looks machine-written. It cannot say why. The company’s own description of the internals is “pretty uninterpretable”.</p>
-          <p>The thing it measures is style, learned from a sample of human writing that someone chose.</p>
-        </div>
-        <div class="paper">
-          <img src="assets/papers/2607.27183.png" alt="First page of the Pangram 4 technical report">
-          <div class="link">arXiv 2607.27183</div>
-        </div>
-      </div>
-    </div>
-    <div class="cite">Sources: Pangram 4 technical report, 2026; The Atlantic, May 2026.</div>
-    <div class="folio">21</div>
-    <aside class="notes">
-      <p>The report's own figures: AUROC 0.9916, 0.0041 % false positives, 0.34 % false negatives. In the interview the chief executive puts false negatives nearer one in seventy.</p>
-      <p>The synthetic mirror is the training trick and it explains both the strength and the blind spot: it is a style detector trained on a choice of human styles.</p>
-    </aside>
-  </div>
-</section>
-
-<!-- 24 fails both ways -->
-<section>
-  <div class="wrap">
-    <div class="rhead"><b>22</b> · Both directions</div>
-    <h2 style="margin-bottom:26px">It cries wolf, and it misses the wolf.</h2>
-    <div class="stage top">
-      <div style="display:grid;grid-template-columns:1fr 1fr;gap:50px;width:100%;align-items:start">
-        <div>
-          <p class="cap" style="margin-bottom:12px">A journalist · three newspaper op-eds · a papal encyclical</p>
-          <div class="prose">
-            <p>It flagged a magazine story that was written by hand, three op-eds in a newspaper whose prose is heavily edited, and parts of an encyclical drafted by committee. The chief executive investigated the first and said the model was wrong.</p>
-            <p>The newspaper’s editor called the tool a defamation machine.</p>
-          </div>
-        </div>
-        <div>
-          <p class="cap" style="margin-bottom:12px">The same tool, after one pass through a humanizer</p>
-          <div class="prose">
-            <p>“The numbers are no longer small enough to ignore” became “The sheer size of these usage figures can no longer be ignored”. Both versions scored human.</p>
-            <p>The tool measures a surface, and a surface can be repainted for a subscription.</p>
-          </div>
-        </div>
-      </div>
-    </div>
-    <div class="cite">Source: The Atlantic, “America Has a Pangram Problem”, May 2026.</div>
-    <div class="folio">22</div>
-    <aside class="notes">
-      <p>The three false alarms are not random: an edit history, edited newspaper prose, prose drafted by committee. All outside the training distribution, which is the same failure the Yorùbá case showed.</p>
-      <p>And the evasion is cheap. A detector that catches the careless is still useful to an editor; a detector treated as proof is not.</p>
-    </aside>
-  </div>
-</section>
-
-<!-- 25 part V -->
-<section class="part">
-  <div class="wrap">
-    <div class="rhead">Part five</div>
-    <div class="num">V</div>
-    <h2>What it does<br>to us.</h2>
-    <p class="sub">To writers, to readers, to a seminar room with forty people in it.</p>
-  </div>
-  <aside class="notes">
-    <p>This is where the room's own practice is on the table. Slow down.</p>
-  </aside>
-</section>
-
-<!-- 26 burden -->
-<section>
-  <div class="wrap">
-    <div class="rhead"><b>24</b> · The consequence</div>
-    <h2 style="margin-bottom:28px">An accusation costs a screenshot. A defence costs a career.</h2>
-    <div class="stage top">
-      <div style="display:grid;grid-template-columns:1fr 1fr;gap:54px;width:100%;align-items:start">
-        <div>
-          <ol class="steps">
-            <li>Someone reads a book and finds it smooth.</li>
-            <li>They run it through a detector.</li>
-            <li>The score goes up as a screenshot.</li>
-            <li>An institution acts, because the number is now in a file.</li>
-            <li>The author must disprove it with evidence the number does not accept.</li>
-          </ol>
-        </div>
-        <div>
-          <p class="pull" style="font-size:34px">“It takes AI-detection software two minutes to ruin your life’s work.”</p>
-          <p class="cap" style="margin-top:10px">Jerry Falade, who had the timestamp.</p>
-          <div style="display:flex;align-items:flex-end;gap:18px;margin-top:34px">
-            <img class="sticker" src="assets/scales.png" alt="" style="width:80px;flex:none">
-            <p style="font-size:19px;margin:0">Publishers have said openly that they use AI detection. No author has yet won a legal challenge to a score.</p>
-          </div>
-        </div>
-      </div>
-    </div>
-    <div class="cite">Sources: Kathleen Schmidt, November 2026; Jane Friedman, November 2026.</div>
-    <div class="folio">24</div>
-    <aside class="notes">
-      <p>Walk the five steps slowly. The asymmetry is the whole story: the accuser needs one screenshot, the accused needs a counter-instrument that does not exist.</p>
-      <p>Ask who in this chain has a duty of care. The publisher, and it is the only actor that does not appear until step four.</p>
-    </aside>
-  </div>
-</section>
-
-<!-- 27 banned styles -->
-<section>
-  <div class="wrap">
-    <div class="rhead"><b>25</b> · The list</div>
-    <h2 style="margin-bottom:28px">The list of AI tells is a list of banned styles.</h2>
-    <div class="stage top">
-      <div style="display:grid;grid-template-columns:1fr 250px;gap:56px;width:100%;align-items:start">
-        <div>
-          <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:0 26px;width:100%">
-            <div style="font-size:21px;border-bottom:1px solid var(--rule);padding:9px 0">The em dash<span class="cap" style="display:block">typography</span></div>
-            <div style="font-size:21px;border-bottom:1px solid var(--rule);padding:9px 0">“Not X, but Y”<span class="cap" style="display:block">antithesis</span></div>
-            <div style="font-size:21px;border-bottom:1px solid var(--rule);padding:9px 0">Three-item lists<span class="cap" style="display:block">tricolon</span></div>
-            <div style="font-size:21px;border-bottom:1px solid var(--rule);padding:9px 0">“It’s not just… it’s…”<span class="cap" style="display:block">escalation</span></div>
-            <div style="font-size:21px;border-bottom:1px solid var(--rule);padding:9px 0">Purple prose<span class="cap" style="display:block">ornament</span></div>
-            <div style="font-size:21px;border-bottom:1px solid var(--rule);padding:9px 0">Aphorism at the end<span class="cap" style="display:block">closure</span></div>
-            <div style="font-size:21px;border-bottom:1px solid var(--rule);padding:9px 0">Symmetrical sentences<span class="cap" style="display:block">parallelism</span></div>
-            <div style="font-size:21px;border-bottom:1px solid var(--rule);padding:9px 0">Abstract nouns as subjects<span class="cap" style="display:block">register</span></div>
-            <div style="font-size:21px;border-bottom:1px solid var(--rule);padding:9px 0">A lesson in the last line<span class="cap" style="display:block">morality</span></div>
-          </div>
-          <p class="prose" style="margin-top:24px;font-size:20px;max-width:760px">Model prose has these habits because post-training rewards them. So do sermon rhetoric, Yorùbá oratory, Victorian essayists and student workshops. A difference in frequency is not proof of authorship, and the error lands hardest on writers furthest from the middle.</p>
-        </div>
-        <div>
-          <img src="assets/silhouette.png" alt="Cut-paper silhouette" style="width:100%;display:block;filter:drop-shadow(7px 9px 0 rgba(28,26,22,.12))">
-          <p class="cap">Physiognomy: character read off an outline.</p>
-        </div>
-      </div>
-    </div>
-    <div class="cite"></div>
-    <div class="folio">25</div>
-    <aside class="notes">
-      <p>The hinge slide. The list is real; fandom circulates exactly these, and the CBC case turned partly on generic minimalism.</p>
-      <p>Several are genuinely more frequent in model output, because post-training rewards them. A difference in frequency is not proof of authorship.</p>
-      <p>The silhouette is the older version of the same move: a surface read by an expert, with confidence.</p>
-    </aside>
-  </div>
-</section>
-
-<!-- 28 seminar -->
-<section>
-  <div class="wrap">
-    <div class="rhead"><b>26</b> · In the room</div>
-    <h2 style="margin-bottom:34px">What a seminar can do that a detector cannot.</h2>
-    <div class="stage top">
-      <dl class="q" style="font-size:25px;gap:22px 40px;max-width:1150px">
-        <dt>Read the draft</dt>
-        <dd>Ask for the revisions. They show a writer working; a score shows a surface.</dd>
-        <dt>Name the register</dt>
-        <dd>“This reads like a model” usually means “this reads like a register I do not teach”. Say which one, and who writes it.</dd>
-        <dt>Grade the prose</dt>
-        <dd>If the sentence is bad, fail the sentence. Where it came from is a separate question.</dd>
+    <div class="rhead">What post-training is</div>
+    <div class="stage">
+      <dl class="q" style="font-size:26px;gap:20px 40px;max-width:1200px">
+        <dt>Pretraining</dt><dd>read the internet. The model learns to continue any text.</dd>
+        <dt>Post-training</dt><dd>show it pairs of answers and say which one a person preferred. It learns to be preferred.</dd>
+        <dt>The cost</dt><dd>what gets preferred is the middle: the smooth arc, the familiar name, the emotion that arrives on time.</dd>
       </dl>
     </div>
-    <div class="cite"></div>
-    <div class="folio">26</div>
+    <div class="folio">16</div>
     <aside class="notes">
-      <p>The slide the room will photograph. In a seminar you have the writer in front of you, you can ask questions, and you can read the passage together.</p>
-      <p>The third annoys people and is the honest one: the quality of a text and its provenance are two questions.</p>
+      <p>Three lines, no maths. The room needs the second line only, and the third is the one that matters for literature.</p>
+      <p>If asked for more: SFT on demonstrations, then a reward model from comparisons, then RL against that reward. All three push toward the preferred continuation.</p>
     </aside>
   </div>
 </section>
 
-<!-- 29 part VI -->
-<section class="part">
-  <div class="wrap" style="flex-direction:row;align-items:center;justify-content:flex-start;gap:80px">
-    <div>
-      <div class="rhead">Part six</div>
-      <div class="num">VI</div>
-      <h2>What I am<br>trying to build.</h2>
-    </div>
-    <div class="plate" style="position:static;transform:none;width:230px;flex:none">
-      <img src="assets/micrographia-inverse.png" alt="Plate from Hooke's Micrographia">
-      <p class="cap" style="color:#9E9581">Hooke, 1665. A new instrument, and a claim to show what the eye cannot.</p>
-    </div>
-  </div>
-  <aside class="notes">
-    <p>My own work, so flag it as work in progress. No results yet. The point is to leave the room with something concrete to argue with.</p>
-  </aside>
-</section>
-
-<!-- 30 Malone's method -->
+<!-- 17 across families -->
 <section>
   <div class="wrap">
-    <div class="rhead"><b>28</b> · The proposal</div>
-    <h2 style="margin-bottom:28px">Malone showed his working. A detector should have to.</h2>
-    <div class="stage top">
-      <div style="display:grid;grid-template-columns:1fr 1fr;gap:54px;width:100%;align-items:start">
-        <div>
-          <div style="display:flex;gap:16px;align-items:center;margin-bottom:14px">
-            <div class="portrait" style="width:74px"><img src="assets/malone.png" alt="Edmond Malone"></div>
-            <span class="cap">Edmond Malone, 1796</span>
-          </div>
-          <ol class="steps" style="font-size:21px">
-            <li>A comparison against the author’s own earlier work.</li>
-            <li>Calibration per genre and per variety of English.</li>
-            <li>The operating point, with the accuracy beside it.</li>
-            <li>Evidence a reader can check: which passages, which overlaps.</li>
-            <li>A measurement of assistance, with authorship left alone.</li>
-          </ol>
-        </div>
-        <div class="prose">
-          <p>The first changes the question. “Is a machine in this?” is hard. “Is this the person who wrote their last book?” is easier, and it is what a publisher actually has.</p>
-          <p>The fifth is the research problem. Almost every contested case is mixed: a human plot, a machine paragraph, an editor’s rewrite. One label cannot hold that.</p>
-          <p style="color:var(--red)">Author-relative stylometry is not new. Burrows’ Delta is from 2002. Nobody has calibrated it against a frontier model.</p>
-        </div>
+    <div class="rhead">Across families</div>
+    <h2 style="margin-bottom:20px">Different companies, the same names.</h2>
+    <div class="stage">
+      <svg viewBox="0 0 1180 300" style="width:100%;height:300px">
+        <text x="10" y="30" font-size="19" style="fill:#6E6A5E">one prompt</text>
+        <g stroke="#8C8574" stroke-width="1.5" fill="none">
+          <path d="M120 96 L420 40"/><path d="M120 96 L420 116"/><path d="M120 96 L420 190"/><path d="M120 96 L420 262"/>
+        </g>
+        <text x="10" y="102" font-size="22">“tell me a story”</text>
+        <g font-size="19">
+          <text x="436" y="46">GPT</text><text x="436" y="122">Claude</text><text x="436" y="196">Gemini</text><text x="436" y="268">Llama</text>
+        </g>
+        <g stroke="#B4392C" stroke-width="1.4" fill="none">
+          <path d="M540 40 L840 150"/><path d="M540 116 L840 160"/><path d="M540 190 L840 176"/><path d="M540 262 L840 192"/>
+        </g>
+        <text x="866" y="132" font-size="18" style="fill:#B4392C">a lighthouse</text>
+        <text x="866" y="164" font-size="18" style="fill:#B4392C">a keeper named Elias</text>
+        <text x="866" y="196" font-size="18" style="fill:#B4392C">a clockmaker</text>
+        <text x="866" y="232" font-size="15" style="fill:#6E6A5E">the same three answers</text>
+      </svg>
+    </div>
+    <div class="cite">Sources: Hamilton &amp; Mimno, 2026; Read Max, 2025.</div>
+    <div class="folio">17</div>
+    <aside class="notes">
+      <p>The point the room usually misses: this is not one company's quirk. Four different models, four different training runs, the same names. That is what a shared preference distribution looks like.</p>
+    </aside>
+  </div>
+</section>
+
+<!-- 18 what it means -->
+<section>
+  <div class="wrap">
+    <div class="rhead">What this means</div>
+    <div class="stage">
+      <blockquote class="big" style="font-size:36px">
+        <p>The market floods at the bottom while the space of stories narrows at the top.</p>
+        <p style="font-size:26px;color:var(--faded)">More books, fewer kinds of book. And the detectors we built to tell them apart are mostly measuring style, against a centre somebody chose.</p>
+      </blockquote>
+    </div>
+    <div class="folio">18</div>
+    <aside class="notes">
+      <p>This is the sentence the lecture exists to deliver. Everything before it is evidence; everything after is what to do about it.</p>
+      <p>For a literature department the consequence is direct: if the space of stories narrows, the training data of the next model narrows with it.</p>
+    </aside>
+  </div>
+</section>
+
+<!-- 19 the proposal -->
+<section>
+  <div class="wrap">
+    <div class="rhead">What I want to study</div>
+    <div class="stage">
+      <div style="max-width:1250px">
+        <h1 style="font-size:60px">How much of the fan fiction is AI-written, and does the narrowing show up in the space of stories?</h1>
+        <p class="line sm" style="margin-top:34px;color:var(--faded)">A proposal, not a result. The corpus is there, the embedding tools are there, and nobody has measured this.</p>
       </div>
     </div>
-    <div class="cite">Sources: Burrows, “Delta”, 2002; Malone, <i>Inquiry</i>, 1796.</div>
-    <div class="folio">28</div>
+    <div class="folio">19</div>
     <aside class="notes">
-      <p>The Malone callback: he showed spelling and anachronism so another reader could check the refutation. A detector that outputs one number cannot be argued with, and that is the design defect, not the accuracy.</p>
-      <p>Be explicit that there are no numbers yet. Point four is the whole proposal.</p>
+      <p>Say plainly that this is a proposal. The room is the right room for it: the corpus is fan fiction, the question is literary, and the method is measurement.</p>
+      <p>If someone asks how: separate the archive by detector score, embed the stories, and compare the spread of the two distributions. The interesting result would be that the AI-written stories occupy less of the space.</p>
     </aside>
   </div>
 </section>
 
-<!-- 31 built / missing -->
+<!-- 20 references -->
 <section>
   <div class="wrap">
-    <div class="rhead"><b>29</b> · Honestly</div>
-    <h2 style="margin-bottom:34px">What is built, and what is still missing.</h2>
-    <div class="stage top">
-      <div style="display:grid;grid-template-columns:1fr 1fr;gap:56px;width:100%;align-items:start">
-        <div>
-          <p class="cap" style="color:var(--blue)">Built</p>
-          <p class="lead" style="margin-top:10px">A pipeline that compares a manuscript against the same author’s earlier books, calibrated per genre, and a report that shows its passages.</p>
-          <p class="lead" style="margin-top:18px">And a reading of the corpus the detectors were trained on, to see which styles it contains.</p>
-        </div>
-        <div>
-          <p class="cap" style="color:var(--red)">Missing</p>
-          <p class="lead" style="margin-top:10px">Any evaluation I would show you. The threshold is not fixed, the calibration set is unfinished, and I do not know how it behaves on translated prose.</p>
-          <p class="lead" style="margin-top:18px">No result on the question you care about: whether it can tell a machine-assisted paragraph from a heavily edited one.</p>
-        </div>
-      </div>
-    </div>
-    <div class="cite"></div>
-    <div class="folio">29</div>
-    <aside class="notes">
-      <p>Be blunt about the state of it. The room trusts the honest slide more than the confident one, and the invitation is real: the useful contribution from this side is a corpus with known provenance, not another benchmark.</p>
-    </aside>
-  </div>
-</section>
-
-<!-- 32 close -->
-<section class="part">
-  <div class="wrap">
-    <div class="rhead">The one thing</div>
-    <p class="pull" style="color:var(--paper);font-size:46px;max-width:1080px">Nobody can tell authorship from a text alone.<br><br>That leaves the decision where it started: with readers, and with the institutions that pay them.</p>
-    <p class="sub" style="margin-top:36px">You voted at the start. Whatever the room said, the uncertainty was the honest part, and it still is.</p>
-    <p class="who" style="font:12px/1.7 var(--mono);color:#9E9581;margin-top:34px">Ruggero Marino Lazzaroni · rmlazza@gmail.com</p>
-  </div>
-  <aside class="notes">
-    <p>Stop. Then go back to the board with the phrases the room used at the start, and read them next to the list of tells. They are the same list.</p>
-    <p>Then the hand count from the beginning: who had heard of Pangram then, and who can say what it does now. The gap between those two numbers is the lecture.</p>
-  </aside>
-</section>
-
-<!-- 33 questions -->
-<section class="ask">
-  <div class="wrap">
-    <div class="rhead" style="color:#9E9581">If there is time</div>
-    <h1 style="font-size:56px;max-width:900px">Four questions I would ask this room.</h1>
-    <ol>
-      <li>Should a publisher act on one score, and who should see the file?</li>
-      <li>What would you write on a copyright page about AI use, and who checks it?</li>
-      <li>If the detector is wrong once in twenty-four thousand, how many innocent writers is that in a year?</li>
-      <li>What is the difference between a heavily edited manuscript and a machine-assisted one, for a reader?</li>
-    </ol>
-    <div class="cite" style="color:#9E9581"></div>
-    <div class="folio" style="color:#9E9581">31</div>
-    <aside class="notes">
-      <p>Only if the room is quiet or the clock runs long. Each maps to a slide: the first to the threshold, the second to Granta, the third to the arithmetic, the fourth to the honest part of part six.</p>
-      <p>Do not take all four. Pick the one the room's faces suggest.</p>
-    </aside>
-  </div>
-</section>
-
-<!-- 34 references -->
-<section>
-  <div class="wrap">
-    <div class="rhead"><b>32</b> · References</div>
-    <h2 style="margin-bottom:24px">Everything cited, with the links.</h2>
-    <div class="stage top">
+    <div class="rhead">References</div>
+    <h2 style="margin-bottom:22px">Everything cited, with the links.</h2>
+    <div class="stage">
       <div class="refs">
-        <p><b>Hamilton &amp; Mimno.</b> “Elias in the Lighthouse, Again? Diagnosing Low Diversity in LLM Stories.” EMNLP 2026. <span class="u">arxiv.org/abs/2605.26492</span></p>
-        <p><b>Li, Zhu, Wu, Bao &amp; Evans.</b> “Narrative Flattening: How Post-Training Compresses Thematic, Affective, and Stylistic Variation in LLM Fiction.” EMNLP 2026. <span class="u">aclanthology.org/2026.emnlp-main.2433</span></p>
-        <p><b>Chakrabarty et al.</b> “Generative AI floods and dilutes the market for books.” 2026. <span class="u">arxiv.org/abs/2607.20349</span></p>
+        <p><b>Chakrabarty, Liu, Ginsburg &amp; Dhillon.</b> “Generative AI floods and dilutes the market for books.” 2026. <span class="u">arxiv.org/abs/2607.20349</span></p>
+        <p><b>Hamilton &amp; Mimno.</b> “Elias in the Lighthouse, Again?” EMNLP 2026. <span class="u">arxiv.org/abs/2605.26492</span></p>
+        <p><b>Li, Zhu, Wu, Bao &amp; Evans.</b> “Narrative Flattening.” EMNLP 2026. <span class="u">aclanthology.org/2026.emnlp-main.2433</span></p>
         <p><b>Walsh et al.</b> “AI Fiction in the Wild.” 2026. <span class="u">arxiv.org/abs/2606.22748</span></p>
         <p><b>Pangram Labs.</b> “Pangram 4 Technical Report.” 2026. <span class="u">arxiv.org/abs/2607.27183</span></p>
-        <p><b>The Atlantic.</b> “America Has a Pangram Problem.” May 2026. <span class="u">theatlantic.com/technology/2026/05/pangram-ai-detection-accuracy</span></p>
-        <p><b>The Atlantic.</b> “Is ‘Daggermouth’ the First Bestselling AI Novel?” July 2026. <span class="u">theatlantic.com/technology/2026/07/daggermouth-novel-bestseller-ai</span></p>
+        <p><b>The Atlantic.</b> “Is ‘Daggermouth’ the First Bestselling AI Novel?” July 2026. <span class="u">theatlantic.com/technology/2026/07</span></p>
+        <p><b>The Atlantic.</b> “America Has a Pangram Problem.” May 2026. <span class="u">theatlantic.com/technology/2026/05</span></p>
+        <p><b>The Guardian.</b> “Hachette pulls horror novel Shy Girl after suspected AI use.” March 2026. <span class="u">theguardian.com/books/2026/mar/20</span></p>
+        <p><b>The Guardian.</b> “Granta stops publishing short story award winners over AI controversy.” June 2026. <span class="u">theguardian.com/books/2026/jun/20</span></p>
+        <p><b>Associated Press.</b> “AI controversy swirls around Trinidadian writer who won a prestigious prize.” May 2026. <span class="u">apnews.com</span></p>
+        <p><b>Discordia Review.</b> “CBC Prize-winning poem and short story flag as 100% AI.” 2026. <span class="u">discordiareview.com</span></p>
+        <p><b>Friedman, Jane.</b> “Early Drafts and Process Notes Prove Little to Nothing.” November 2026. <span class="u">janefriedman.com</span></p>
         <p><b>Read Max.</b> “Who is Elara Voss?” 2025. <span class="u">maxread.substack.com/p/who-is-elara-voss</span></p>
-        <p><b>Wired.</b> “‘I Like My Big Rat Wife’: the people using chatbots to write custom fiction.” 2026. <span class="u">wired.com/story/chatbot-generated-fiction-i-like-my-big-rat-wife</span></p>
         <p><b>The Verge.</b> “The fanfiction community is at war with AI — and itself.” July 2026. <span class="u">theverge.com/tech/960854</span></p>
-        <p><b>The Guardian.</b> “Hachette pulls horror novel Shy Girl after suspected AI use.” 20 March 2026. <span class="u">theguardian.com/books/2026/mar/20</span></p>
-        <p><b>The Guardian.</b> “Granta stops publishing short story award winners over AI controversy.” 20 June 2026. <span class="u">theguardian.com/books/2026/jun/20</span></p>
-        <p><b>Associated Press.</b> “AI controversy swirls around Trinidadian writer who won a prestigious prize.” 22 May 2026. <span class="u">apnews.com</span></p>
-        <p><b>Discordia Review.</b> “CBC Prize-winning poem and short story flag as 100% AI.” 2026. <span class="u">discordiareview.com/p/cbc-prize-winning-poem-story-ai-pangram</span></p>
-        <p><b>Friedman, Jane.</b> “Early Drafts and Process Notes Prove Little to Nothing About Authors’ AI Use.” November 2026. <span class="u">janefriedman.com</span></p>
-        <p><b>Schmidt, Kathleen.</b> “Author Jerry Falade Reflects on Losing His Book Deal and Being Accused of Using AI.” November 2026. <span class="u">kathleenschmidt.substack.com</span></p>
-        <p><b>Vara, Vauhini.</b> “Ghosts.” <i>The Believer</i>, 2021. <span class="u">thebeliever.net/ghosts</span></p>
-        <p><b>Burrows, John.</b> “Delta: a Measure of Stylistic Difference and a Guide to Likely Authorship.” <i>LLC</i> 17(3), 2002.</p>
+        <p><b>Woman of Letters.</b> “Expert judges prefer AI writing.” 2026. <span class="u">woman-of-letters.com</span></p>
       </div>
     </div>
-    <div class="cite">Images: public domain or CC0; credits in IMAGES.md. Set in EB Garamond.</div>
-    <div class="folio">32</div>
+    <div class="cite">Images: public domain or CC0; credits in IMAGES.md.</div>
+    <div class="folio">20</div>
     <aside class="notes">
-      <p>A handout, not a slide to read out. Leave it up during questions.</p>
+      <p>Leave it up during questions.</p>
     </aside>
   </div>
 </section>
@@ -1042,45 +546,6 @@ Reveal.initialize({
   center:false,controls:true,progress:true,hash:true,
   transition:'none',backgroundTransition:'none',slideNumber:false,pdfSeparateFragments:false
 });
-
-(function(){
-  var N=220, W=1180, base=244, amp=190;
-  function phi(x){ return Math.exp(-0.5*x*x)/Math.sqrt(2*Math.PI); }
-  function curve(mu, sd, lo, hi){
-    var pts=[];
-    for(var i=0;i<=N;i++){
-      var x=lo+(hi-lo)*i/N;
-      pts.push([16+(W-32)*i/N, base-amp*phi((x-mu)/sd)/phi(0)]);
-    }
-    var d='M'+pts.map(function(p){return p[0].toFixed(1)+','+p[1].toFixed(1);}).join(' L');
-    return d+' L'+(16+(W-32))+','+base+' L16,'+base+' Z';
-  }
-  var lo=-4, hi=7;
-  document.getElementById('curveHuman').setAttribute('d', curve(0,1,lo,hi));
-  document.getElementById('curveAI').setAttribute('d', curve(3.2,1.1,lo,hi));
-  var thr=document.getElementById('thr');
-  function erf(x){
-    var s=x<0?-1:1; x=Math.abs(x);
-    var t=1/(1+0.3275911*x);
-    var y=1-((((1.061405429*t-1.453152027)*t+1.421413741)*t-0.284496736)*t+0.254829592)*t*Math.exp(-x*x);
-    return s*y;
-  }
-  function cdf(z){ return 0.5*(1+erf(z/Math.SQRT2)); }
-  function fmt(p){
-    if(p<0.0005) return '<0.05 %';
-    if(p<0.01) return (p*100).toFixed(2)+' %';
-    return (p*100).toFixed(1)+' %';
-  }
-  function draw(){
-    var t=lo+(hi-lo)*(+thr.value)/100;
-    var px=16+(W-32)*(t-lo)/(hi-lo);
-    var line=document.getElementById('thrLine');
-    line.setAttribute('x1',px); line.setAttribute('x2',px);
-    document.getElementById('fpr').textContent=fmt(1-cdf(t));
-    document.getElementById('fnr').textContent=fmt(cdf((t-3.2)/1.1));
-  }
-  thr.addEventListener('input',draw); draw();
-})();
 </script>
 </body>
 </html>
