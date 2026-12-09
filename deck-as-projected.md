@@ -25,14 +25,28 @@ arXiv 2607.20349 · Chakrabarty, Liu, Ginsburg & Dhillon
 4
 
 ===== SLIDE 5 =====
+What we learn from it
+A fifth of the catalogue, an eighth of the sales.
+Books without machine text are 63 % of titles and 72 % of sales. Books with it: 20 % of titles, 12 % of sales.
+Chakrabarty et al., Fig. 1c, arXiv 2607.20349.
+5
+
+===== SLIDE 6 =====
+The same paper, the growth
+New books appear faster than sales or revenue.
+Released books 38.3×, selling books 19.2×, revenue 8.9×, sales 7.3×, 2023 to 2026.
+Chakrabarty et al., Fig. 3a, arXiv 2607.20349.
+6
+
+===== SLIDE 7 =====
 The write-up
 The Atlantic July 2026
 Is “Daggermouth” the First Bestselling AI Novel?
 “Within a few years AI fiction has gone from slop nobody would buy to a seven-figure deal.”
 theatlantic.com/technology/2026/07
-5
+7
 
-===== SLIDE 6 =====
+===== SLIDE 8 =====
 Daggermouth
 “The suggestion that I used generative AI to write Daggermouth is wholly untrue.”
 She says the tool is unreliable, and that accusations have consequences. Her publisher says the book went through the usual editorial process.
@@ -40,25 +54,18 @@ Chapter 27 the overlap
 “They collapsed together, a tangle of sweat-slicked limbs and racing hearts.”
 The same sentence is in a self-published ebook by a different author.
 Sources: The Atlantic, July 2026; Chakrabarty et al., arXiv 2607.20349.
-6
+8
 
-===== SLIDE 7 =====
-What we learn from it
-A fifth of the catalogue, an eighth of the sales.
-Books without machine text are 63 % of titles and 72 % of sales. Books with it: 20 % of titles, 12 % of sales.
-Chakrabarty et al., Fig. 1c, arXiv 2607.20349.
-7
-
-===== SLIDE 8 =====
+===== SLIDE 9 =====
 The deal
 Jane Friedman November 2026
 Early Drafts and Process Notes Prove Little to Nothing About Authors’ AI Use
 janefriedman.com
 An author was dropped by her agent after Penguin Random House UK ran the manuscript through Pangram. Eleven drafts, character notes, plotting plans.
 Sources: Jane Friedman, November 2026; Publishers Marketplace.
-8
+9
 
-===== SLIDE 9 =====
+===== SLIDE 10 =====
 Fan fiction
 Readers policing their own archive.
 font-claude-response-body
@@ -72,9 +79,9 @@ theverge.com/tech/960854
 The New York Times 30 July 2026
 When A.I. Invaded ‘Heated Rivalry’ Fan Fiction, the Meltdown Was Epic
 Sources: The Verge, July 2026; The New York Times, 30 July 2026; 404 Media, 2026.
-9
+10
 
-===== SLIDE 10 =====
+===== SLIDE 11 =====
 The prizes
 Then someone won a prize.
 Discordia Review 2026
@@ -87,9 +94,9 @@ Associated Press 22 May 2026
 AI controversy swirls around Trinidadian writer who won a prestigious prize
 The Foundation reviewed and kept its winners. He denies it.
 Sources: Discordia Review; The Guardian; Associated Press. All 2026. These are allegations, not findings.
-10
+11
 
-===== SLIDE 11 =====
+===== SLIDE 12 =====
 1760
 This already happened once.
 Macpherson
@@ -101,9 +108,9 @@ Malone
 “Show me the anachronism.” Spelling, idiom, dates. Anyone who reads the pages can argue with it.
 The test was whether it sounded like the tradition it claimed. That is a test of style, applied by critics in London to a text from the Highlands.
 Sources: Macpherson, Ossian , 1760–63; Johnson, A Journey to the Western Islands , 1775; Malone, Inquiry , 1796.
-11
+12
 
-===== SLIDE 12 =====
+===== SLIDE 13 =====
 Pangram
 Almost perfect.
 1 in 24,000 human texts wrongly flagged.
@@ -112,9 +119,9 @@ Almost perfect.
 On its own terms it is the best instrument we have.
 arXiv 2607.27183 · Pangram Labs
 Pangram 4 technical report, 2026. The benchmark is the company’s.
-12
+13
 
-===== SLIDE 13 =====
+===== SLIDE 14 =====
 Pangram
 And not interpretable.
 It labels a manuscript word by word: human, assisted, generated. It can point at the span that looks machine-written.
@@ -124,9 +131,9 @@ America Has a Pangram Problem
 “A detector that is mostly reliable might in some ways be more dangerous than a broken one.”
 theatlantic.com/technology/2026/05/pangram-ai-detection-accuracy
 The Atlantic, May 2026; Pangram 4 technical report, 2026.
-13
+14
 
-===== SLIDE 14 =====
+===== SLIDE 15 =====
 The uncomfortable version
 Either the tool is right, and a machine won a literary prize.
 Or the tool is wrong, and the jury preferred machine prose to the human prose in front of it.
@@ -135,23 +142,12 @@ Woman of Letters 2026
 Expert judges prefer AI writing
 “If that was true, then it would indicate that AI is now the equal of a skilled human being when it comes to writing fiction and poetry.”
 woman-of-letters.com/p/expert-judges-prefer-ai-writers-over
-14
-
-===== SLIDE 15 =====
-And it will get weirder
-It is going
-to get weirder.
 15
 
 ===== SLIDE 16 =====
-The same words
-Twenty thousand stories, eleven words.
-Elias, Mara, Elara, lighthouse, keeper, clockmaker, librarian
-At least one of them in eighty-eight per cent of the stories. Half of all the stories have a lighthouse.
-Rare in published fiction. Rare in the training data. Common in the preference data.
-arXiv 2605.26492 · Hamilton & Mimno, EMNLP 2026
-404 Media 2026
-Chatbots keep telling stories about lighthouse keeper “Elias Thorne”
+And it will get weirder
+It is going
+to get weirder.
 16
 
 ===== SLIDE 17 =====
@@ -162,48 +158,76 @@ Who is Elara Voss?
 “There are, as of this writing, 62 books credited to an ‘Elara Voss’ available on Amazon.”
 maxread.substack.com
 No birth record under that name, and no book with it before 2023. Ask any model for a character name and the same handful returns.
+Source: Max Read, “Who is Elara Voss?”, 2025.
 17
 
 ===== SLIDE 18 =====
-The narrowing
-Post-training compresses the range.
-Four checkpoints of one 32B model. The only difference is post-training. Every step flattened thematic movement, emotion and style — and it flattens professional literary fiction most.
-The gap is widest against The New Yorker , narrowest against web fiction.
-Li et al., EMNLP 2026 · 2026.emnlp-main.2433
+The same words
+Twenty thousand stories, eleven words.
+Elias, Mara, Elara, lighthouse, keeper, clockmaker, librarian
+At least one of them in eighty-eight per cent of the stories. Half of all the stories have a lighthouse.
+Rare in published fiction. Rare in the training data. Common in the preference data.
+arXiv 2605.26492 · Hamilton & Mimno, EMNLP 2026
+404 Media 2026
+Chatbots keep telling stories about lighthouse keeper “Elias Thorne”
 18
 
 ===== SLIDE 19 =====
-The mechanism
-What post-training is.
-Pretraining read the internet. The model learns to continue any text.
-Post-training show it pairs of answers and say which one a person preferred. It learns to be preferred.
-The cost what gets preferred is the middle: the smooth arc, the familiar name, the emotion that arrives on time.
+The words, counted
+Nine hundred times more often than in published fiction.
+Each row is a word the model keeps reaching for. Ours, then four reference corpora: published literature, pre- and post-training web text, and fiction.
+“Elias”, 2,428 times in their corpus, 2.7 per million in published literature.
+Hamilton & Mimno, Table 1, EMNLP 2026.
 19
 
 ===== SLIDE 20 =====
 Across families
 Different companies, the same names.
-Every dot a story, clustered by topic. Click: the lighthouse stories, in red.
-The word “Elias” appears 52.7 times per million in this model’s stories, 2.7 in a corpus of published literature.
-Only 3.8 % of the stories the model met in training left the mark, and that was enough.
-Hamilton & Mimno, Fig. 3 and §5, EMNLP 2026.
+Every dot a story, clustered by topic.
+Four models, four separate training runs, and the same names at the top of the list in each: Elias, Elara, lighthouse, keeper.
+“Elias” appears 52.7 times per million in the model’s stories, 2.7 in a corpus of published literature.
+Only 3.8 % of the stories it met in training carried the mark, and that was enough.
+Hamilton & Mimno, Fig. 3, Table 1 and §5, EMNLP 2026.
 20
 
 ===== SLIDE 21 =====
-What this means
-The market floods at the bottom while the space of stories narrows at the top.
-More books, fewer kinds of book. And the detectors we built to tell them apart are mostly measuring style, against a centre somebody chose.
+The narrowing
+Post-training compresses the range.
+Four checkpoints of one 32B model. The only difference is post-training. Every step flattened thematic movement, emotion and style — and it flattens professional literary fiction most.
+The gap is widest against The New Yorker , narrowest against web fiction.
+Li et al., EMNLP 2026 · 2026.emnlp-main.2433
 21
 
 ===== SLIDE 22 =====
+The same measurement, drawn
+Each training stage pushes the peak left.
+Mean values 0.104, 0.096, 0.089, 0.081. Each stage makes the topic jumps smaller and more uniform.
+Li et al., Fig. 2b, EMNLP 2026.
+22
+
+===== SLIDE 23 =====
+The mechanism
+What post-training is.
+Pretraining read the internet. The model learns to continue any text.
+Post-training show it pairs of answers and say which one a person preferred. It learns to be preferred.
+The cost what gets preferred is the middle: the smooth arc, the familiar name, the emotion that arrives on time.
+23
+
+===== SLIDE 24 =====
+What this means
+The market floods at the bottom while the space of stories narrows at the top.
+More books, fewer kinds of book. And the detectors we built to tell them apart are mostly measuring style, against a centre somebody chose.
+24
+
+===== SLIDE 25 =====
 The readers
 Wired 2026
 ‘I Like My Big Rat Wife’: Meet the People Using Chatbots to Write Custom Fiction
 “They know the stories are produced by an AI model, and they don’t care. In fact, that seems to be a big part of the attraction.”
 wired.com/story/chatbot-generated-fiction-i-like-my-big-rat-wife
-22
+25
 
-===== SLIDE 23 =====
+===== SLIDE 26 =====
 The paper
 A third of half a million conversations.
 ⅓ of 500,000 ChatGPT conversations are people writing fiction: stories, role-play, fan fiction, erotica.
@@ -214,40 +238,42 @@ Browse the stories yourself:
 ai-fiction-wild.com
 arXiv 2606.22748 · Walsh et al.
 Walsh et al., “AI Fiction in the Wild”. OpenAI’s own estimate for fiction prompts alone is 1.4 %, without role-play.
-23
+26
 
-===== SLIDE 24 =====
+===== SLIDE 27 =====
 One reader, three days
 She kept the story, and changed it.
 One writer’s edits to the same prompt over nine days.
 A magical scarf. School changed to Fresno. A father brought back, then a killer revealed.
 This is what revision looks like when the writer is also the reader, and the machine does the pages.
 Walsh et al., Fig. 1, arXiv 2606.22748.
-24
+27
 
-===== SLIDE 25 =====
+===== SLIDE 28 =====
+The scale
+⅓
+of half a million conversations are people writing fiction.
+2 %
+of the users account for over 70 % of it.
+Walsh et al., arXiv 2606.22748.
+28
+
+===== SLIDE 29 =====
 The same dataset, one level down
 Every path at once.
 “In all fiction, when a man is faced with alternatives he chooses one at the expense of the others. In the almost unfathomable Ts’ui Pên, he chooses — simultaneously — all of them.”
 Borges, The Garden of Forking Paths , 1941
 24,291 edit trees from 275,635 story prompts, all of it WildChat. Most edits change the plot; characters get the attention.
 Antoniak, Benedict, Walsh & Deshmukh, COLM 2026
-25
+29
 
-===== SLIDE 26 =====
-The same measurement, drawn
-Each training stage pushes the peak left.
-Mean values 0.104, 0.096, 0.089, 0.081. Each stage makes the topic jumps smaller and more uniform.
-Li et al., Fig. 2b, EMNLP 2026.
-26
-
-===== SLIDE 27 =====
+===== SLIDE 30 =====
 What I want to study
 How much of the fan fiction is AI-written, and does the narrowing show up in the space of stories?
 A proposal, not a result. The corpus is there, the embedding tools are there, and nobody has measured this.
-27
+30
 
-===== SLIDE 28 =====
+===== SLIDE 31 =====
 References
 Everything cited, with the links.
 Chakrabarty, Liu, Ginsburg & Dhillon. “Generative AI floods and dilutes the market for books.” 2026. arxiv.org/abs/2607.20349
@@ -270,4 +296,4 @@ The New York Times. “When A.I. Invaded ‘Heated Rivalry’ Fan Fiction.” 30
 404 Media. “Chatbots Keep Telling Stories About Lighthouse Keeper ‘Elias Thorne’.” 2026. 404media.co
 The New York Times. “Hachette pulls horror novel Shy Girl .” 19 March 2026. nytimes.com/2026/03/19/books
 Images: public domain or CC0; credits in IMAGES.md.
-28
+31
