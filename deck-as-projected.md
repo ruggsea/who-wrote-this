@@ -175,8 +175,8 @@ Li et al., EMNLP 2026 · 2026.emnlp-main.2433
 18
 
 ===== SLIDE 19 =====
-Post-training
-Two lines, and then the cost.
+The mechanism
+What post-training is.
 Pretraining read the internet. The model learns to continue any text.
 Post-training show it pairs of answers and say which one a person preferred. It learns to be preferred.
 The cost what gets preferred is the middle: the smooth arc, the familiar name, the emotion that arrives on time.
