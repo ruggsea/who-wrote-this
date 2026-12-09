@@ -94,10 +94,11 @@ Sources: Discordia Review; The Guardian; Associated Press. All 2026. These are a
 The uncomfortable version
 Either the tool is right, and a machine won a literary prize.
 Or the tool is wrong, and the jury preferred machine prose to the human prose in front of it.
-Which raises the possibility nobody in publishing wants to say out loud: the models may simply be good at this now.
+So: the models may be good at this now.
 Woman of Letters 2026
 Expert judges prefer AI writing
-woman-of-letters.com
+“If that was true, then it would indicate that AI is now the equal of a skilled human being when it comes to writing fiction and poetry.”
+woman-of-letters.com/p/expert-judges-prefer-ai-writers-over
 11
 
 ===== SLIDE 12 =====
